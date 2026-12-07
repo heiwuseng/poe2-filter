@@ -1,0 +1,2248 @@
+{
+ "id": "nihong",
+ "name": "霓虹",
+ "version": "0.3.0",
+ "author": "黑武僧",
+ "mood": "夜店灯牌：值钱的三档灯亮着，不值钱的三档灯没开",
+ "roles": {
+  "A0": {
+   "why": "最值钱：整块亮粉灯箱",
+   "tx": [
+    30,
+    6,
+    24
+   ],
+   "bk": [
+    255,
+    72,
+    178,
+    255
+   ],
+   "bd": [
+    255,
+    214,
+    240
+   ],
+   "fs": 45
+  },
+  "UNIQUE_HI": {
+   "why": "值钱传奇：整块橙色灯箱（0.32：和最值钱的通货同一道框、同一种光柱、同一个字号）",
+   "tx": [
+    30,
+    12,
+    4
+   ],
+   "bk": [
+    255,
+    146,
+    48,
+    255
+   ],
+   "bd": [
+    255,
+    214,
+    240
+   ],
+   "fs": 45
+  },
+  "EXC_TOP": {
+   "why": "顶级卓越：带一点玫瑰的深底、亮玫瑰框（0.32：和最值钱的通货同一道框、同一种光柱、同一个字号）",
+   "tx": [
+    246,
+    246,
+    255
+   ],
+   "bk": [
+    44,
+    58,
+    67,
+    245
+   ],
+   "bd": [
+    255,
+    214,
+    240
+   ],
+   "fs": 45
+  },
+  "HL": {
+   "why": "用户高亮：整块填青莲（每套都一样）",
+   "tx": [
+    36,
+    22,
+    50
+   ],
+   "bk": [
+    204,
+    176,
+    240,
+    255
+   ],
+   "bd": [
+    242,
+    230,
+    252
+   ],
+   "fs": 45
+  },
+  "A1": {
+   "why": "很值钱：白色灯箱（整块冷白、深紫字、粉框）",
+   "tx": [
+    40,
+    12,
+    44
+   ],
+   "bk": [
+    236,
+    232,
+    250,
+    255
+   ],
+   "bd": [
+    255,
+    124,
+    206
+   ],
+   "fs": 42
+  },
+  "GEM_FILL": {
+   "why": "值钱宝石：青色灯管、深青底",
+   "tx": [
+    84,
+    255,
+    230
+   ],
+   "bk": [
+    6,
+    40,
+    40,
+    245
+   ],
+   "bd": [
+    84,
+    255,
+    230
+   ],
+   "fs": 42
+  },
+  "VAAL_HI": {
+   "why": "值钱腐化：深红底近白字、红框",
+   "tx": [
+    255,
+    222,
+    228
+   ],
+   "bk": [
+    150,
+    8,
+    36,
+    245
+   ],
+   "bd": [
+    255,
+    72,
+    102
+   ],
+   "fs": 42
+  },
+  "VAAL_DOUBLE": {
+   "why": "双瓦装备：腐化的深红底、近白字、浅黄框",
+   "tx": [
+    255,
+    222,
+    228
+   ],
+   "bk": [
+    150,
+    8,
+    36,
+    245
+   ],
+   "bd": [
+    220,
+    204,
+    80
+   ],
+   "fs": 42
+  },
+  "KEY_GREEN": {
+   "why": "金银钥匙：带一点绿的深底、苔绿字",
+   "tx": [
+    196,
+    255,
+    160
+   ],
+   "bk": [
+    34,
+    44,
+    46,
+    242
+   ],
+   "bd": [
+    80,
+    200,
+    120
+   ],
+   "fs": 42
+  },
+  "LOGBOOK_HI": {
+   "why": "高物等日志：带一点绿的深底、翠绿字",
+   "tx": [
+    130,
+    250,
+    170
+   ],
+   "bk": [
+    38,
+    53,
+    52,
+    242
+   ],
+   "bd": [
+    80,
+    200,
+    120
+   ],
+   "fs": 42
+  },
+  "EXC_FRAME": {
+   "why": "卓越（只写框）：深底玫瑰框",
+   "tx": null,
+   "bk": [
+    18,
+    10,
+    26,
+    230
+   ],
+   "bd": [
+    150,
+    250,
+    232
+   ],
+   "fs": 42
+  },
+  "NAMED_FRAME": {
+   "why": "具名装备（只写框）：深底藕荷框",
+   "tx": null,
+   "bk": [
+    18,
+    10,
+    26,
+    230
+   ],
+   "bd": [
+    222,
+    176,
+    255
+   ],
+   "fs": 42
+  },
+  "UNMATCHED": {
+   "why": "没被任何规则管到的东西：整块浅绿提醒（新东西别漏看）",
+   "tx": [
+    10,
+    40,
+    24
+   ],
+   "bk": [
+    140,
+    255,
+    196,
+    255
+   ],
+   "bd": [
+    10,
+    40,
+    24
+   ],
+   "fs": 42
+  },
+  "A2": {
+   "why": "值钱：粉色灯管（粉字粉框，底子透出粉光）",
+   "tx": [
+    255,
+    176,
+    228
+   ],
+   "bk": [
+    108,
+    22,
+    88,
+    250
+   ],
+   "bd": [
+    255,
+    124,
+    206
+   ],
+   "fs": 39
+  },
+  "RARE_HI": {
+   "why": "值得看的稀有：黄色灯管",
+   "tx": [
+    255,
+    240,
+    104
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    236
+   ],
+   "bd": [
+    255,
+    240,
+    104
+   ],
+   "fs": 39
+  },
+  "UNIQUE_MID": {
+   "why": "稍凸显的传奇：带一点橙的深底、传奇橙字",
+   "tx": [
+    255,
+    162,
+    72
+   ],
+   "bk": [
+    56,
+    34,
+    33,
+    240
+   ],
+   "bd": [
+    255,
+    162,
+    72
+   ],
+   "fs": 39
+  },
+  "EXC_MID": {
+   "why": "卓越：带一点玫瑰的深底",
+   "tx": [
+    236,
+    236,
+    255
+   ],
+   "bk": [
+    31,
+    34,
+    47,
+    236
+   ],
+   "bd": [
+    150,
+    250,
+    232
+   ],
+   "fs": 39
+  },
+  "SPECIAL": {
+   "why": "特殊首饰：淡紫字紫框",
+   "tx": [
+    222,
+    176,
+    255
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    236
+   ],
+   "bd": [
+    222,
+    176,
+    255
+   ],
+   "fs": 39
+  },
+  "ORIGIN": {
+   "why": "起源之树：淡苔绿字",
+   "tx": [
+    196,
+    255,
+    160
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    236
+   ],
+   "bd": [
+    196,
+    255,
+    160
+   ],
+   "fs": 39
+  },
+  "TABLET": {
+   "why": "石板：荧光绿",
+   "tx": [
+    172,
+    255,
+    104
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    236
+   ],
+   "bd": [
+    172,
+    255,
+    104
+   ],
+   "fs": 39
+  },
+  "RARE_JEWEL": {
+   "why": "稀有失落珠宝：浅黄字绿框",
+   "tx": [
+    255,
+    240,
+    104
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    80,
+    200,
+    120
+   ],
+   "fs": 39
+  },
+  "CHANCE_BASE": {
+   "why": "机会石底子：陶色字陶框",
+   "tx": [
+    255,
+    196,
+    168
+   ],
+   "bk": [
+    56,
+    40,
+    49,
+    240
+   ],
+   "bd": [
+    220,
+    140,
+    110
+   ],
+   "fs": 39
+  },
+  "A3": {
+   "why": "一般：紫色灯管调暗（灰紫字、细灰紫框，底子不透光）",
+   "tx": [
+    186,
+    166,
+    222
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    108,
+    92,
+    146
+   ],
+   "fs": 35
+  },
+  "UNIQUE": {
+   "why": "传奇：橙色灯管",
+   "tx": [
+    255,
+    162,
+    72
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    236
+   ],
+   "bd": [
+    255,
+    162,
+    72
+   ],
+   "fs": 35
+  },
+  "EXC": {
+   "why": "卓越：冷白字、薄荷框",
+   "tx": [
+    236,
+    236,
+    255
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    236
+   ],
+   "bd": [
+    150,
+    250,
+    232
+   ],
+   "fs": 35
+  },
+  "GEM": {
+   "why": "宝石：青字",
+   "tx": [
+    112,
+    236,
+    220
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "fs": 35
+  },
+  "MAGIC": {
+   "why": "魔法：电蓝灯管",
+   "tx": [
+    112,
+    162,
+    255
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    236
+   ],
+   "bd": [
+    112,
+    162,
+    255
+   ],
+   "fs": 35
+  },
+  "INCUBATOR": {
+   "why": "孕育赠礼：冰灰字钢框",
+   "tx": [
+    214,
+    226,
+    250
+   ],
+   "bk": [
+    34,
+    30,
+    50,
+    236
+   ],
+   "bd": [
+    130,
+    150,
+    200
+   ],
+   "fs": 35
+  },
+  "LOGBOOK": {
+   "why": "密藏日志：翠绿字",
+   "tx": [
+    130,
+    250,
+    170
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    238
+   ],
+   "bd": [
+    80,
+    200,
+    120
+   ],
+   "fs": 35
+  },
+  "MAGIC_JEWEL": {
+   "why": "魔法失落珠宝：魔法色字绿框",
+   "tx": [
+    112,
+    162,
+    255
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    80,
+    200,
+    120
+   ],
+   "fs": 35
+  },
+  "VAAL_RARE": {
+   "why": "纯腐化稀有：暗一点的深红底、近白字、浅黄框",
+   "tx": [
+    255,
+    222,
+    228
+   ],
+   "bk": [
+    124,
+    8,
+    34,
+    240
+   ],
+   "bd": [
+    220,
+    204,
+    80
+   ],
+   "fs": 35
+  },
+  "RARE_BASE": {
+   "why": "稀有底子：黄字暗框",
+   "tx": [
+    240,
+    226,
+    124
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    130,
+    120,
+    60
+   ],
+   "fs": 35
+  },
+  "QUALITY_KEEP": {
+   "why": "高品质保留（药剂、护符）：带一点蓝的深底、浅蓝字",
+   "tx": [
+    200,
+    220,
+    255
+   ],
+   "bk": [
+    39,
+    43,
+    76,
+    240
+   ],
+   "bd": [
+    90,
+    136,
+    240
+   ],
+   "fs": 35
+  },
+  "NORMAL_KEEP": {
+   "why": "白装首饰保留：灰字浅黄框",
+   "tx": [
+    200,
+    196,
+    212
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    226
+   ],
+   "bd": [
+    220,
+    204,
+    80
+   ],
+   "fs": 35
+  },
+  "ILVL_FRAME": {
+   "why": "高物等装备（只写框）：深底浅黄框",
+   "tx": null,
+   "bk": [
+    18,
+    10,
+    26,
+    230
+   ],
+   "bd": [
+    220,
+    204,
+    80
+   ],
+   "fs": 35
+  },
+  "A4": {
+   "why": "便宜：灯没开——暗灰字没框",
+   "tx": [
+    146,
+    142,
+    156
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    234
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    234
+   ],
+   "fs": 32
+  },
+  "MAGIC_BASE": {
+   "why": "魔法底子：电蓝字暗框",
+   "tx": [
+    132,
+    172,
+    255
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    60,
+    80,
+    160
+   ],
+   "fs": 32
+  },
+  "NORMAL_BASE": {
+   "why": "白装底子：灰字",
+   "tx": [
+    196,
+    192,
+    208
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    222
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    222
+   ],
+   "fs": 32
+  },
+  "FLASK_UNID": {
+   "why": "未鉴定好药剂：深底灰字蓝框",
+   "tx": [
+    200,
+    196,
+    212
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    222
+   ],
+   "bd": [
+    90,
+    136,
+    240
+   ],
+   "fs": 32
+  },
+  "GEM_LOW": {
+   "why": "一般宝石：深底宝石色字（0.28：字压暗、去框，给宝石第 4 档让出一级）",
+   "tx": [
+    53,
+    228,
+    206
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "fs": 30
+  },
+  "BASE_FRAME": {
+   "why": "一般装备（只写框）：细灰框",
+   "tx": null,
+   "bk": null,
+   "bd": [
+    90,
+    80,
+    110
+   ],
+   "fs": 32
+  },
+  "VAAL_MAGIC": {
+   "why": "纯腐化魔法：暗一点的深红底、近白字、蓝框",
+   "tx": [
+    255,
+    222,
+    228
+   ],
+   "bk": [
+    124,
+    8,
+    34,
+    240
+   ],
+   "bd": [
+    90,
+    136,
+    240
+   ],
+   "fs": 32
+  },
+  "GOLD_COIN": {
+   "why": "金币：暗金字",
+   "tx": [
+    236,
+    214,
+    120
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    212
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    212
+   ],
+   "fs": 32
+  },
+  "A5": {
+   "why": "最便宜：灯没开——更暗的小字没框",
+   "tx": [
+    122,
+    118,
+    132
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    240
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    240
+   ],
+   "fs": 30
+  },
+  "MAGIC_LOW": {
+   "why": "魔法护符：深底魔法色字",
+   "tx": [
+    112,
+    162,
+    255
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    222
+   ],
+   "bd": [
+    60,
+    80,
+    160
+   ],
+   "fs": 30
+  },
+  "NORMAL_LOW": {
+   "why": "白装护符：深底灰字蓝框",
+   "tx": [
+    200,
+    196,
+    212
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    222
+   ],
+   "bd": [
+    60,
+    80,
+    160
+   ],
+   "fs": 30
+  },
+  "UNIQUE_T1": {
+   "why": "传奇第 1 档：深橙块、浅橙字、传奇橙框（比值钱传奇那块暗一档）",
+   "tx": [
+    253,
+    209,
+    166
+   ],
+   "bk": [
+    99,
+    56,
+    33,
+    250
+   ],
+   "bd": [
+    255,
+    146,
+    48
+   ],
+   "fs": 42
+  },
+  "UNIQUE_T4": {
+   "why": "传奇第 4 档：传奇橙字压暗、没框（比传奇轻）",
+   "tx": [
+    237,
+    165,
+    95
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    238
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    238
+   ],
+   "fs": 32
+  },
+  "UNIQUE_T5": {
+   "why": "传奇第 5 档：传奇里最轻——更暗的橙字、没框，还认得出是传奇",
+   "tx": [
+    218,
+    162,
+    108
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    238
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    238
+   ],
+   "fs": 30
+  },
+  "GEM_T2": {
+   "why": "宝石第 2 档：宝石字提亮、亮宝石框（比宝石重，比值钱宝石轻）",
+   "tx": [
+    101,
+    244,
+    224
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    84,
+    255,
+    230
+   ],
+   "fs": 39
+  },
+  "GEM_T4": {
+   "why": "宝石第 4 档：宝石字压暗一点、暗框（比一般宝石重，比宝石轻）",
+   "tx": [
+    83,
+    232,
+    213
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    50,
+    140,
+    130
+   ],
+   "fs": 32
+  },
+  "GOLD_HI": {
+   "why": "金币大堆：金币字提亮、一道细框（比金币重）",
+   "tx": [
+    239,
+    221,
+    144
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    212
+   ],
+   "bd": [
+    160,
+    143,
+    87
+   ],
+   "fs": 35
+  },
+  "GOLD_LOW": {
+   "why": "零星金币：金币字褪成土灰、没框（比金币轻；和最轻的传奇分开）",
+   "tx": [
+    217,
+    204,
+    147
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    234
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    234
+   ],
+   "fs": 30
+  },
+  "FLASK_LOW": {
+   "why": "开荒红蓝药「还能凑合」：灰字压暗、没框（比未鉴定好药剂轻）",
+   "tx": [
+    171,
+    166,
+    182
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "fs": 30
+  },
+  "RARE_LOW": {
+   "why": "黄装阶级 3 和其余黄装：稀有黄字压暗、没框（比稀有底子轻）",
+   "tx": [
+    235,
+    216,
+    78
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    232
+   ],
+   "fs": 32
+  },
+  "HIDDEN": {
+   "why": "藏起来的东西：18 号、淡灰字、一层很薄的暗底、没框（按住 Alt 显出来也不吵，亮地面上也找得到；接口约定 0.32）",
+   "tx": [
+    146,
+    142,
+    156,
+    210
+   ],
+   "bk": [
+    18,
+    10,
+    26,
+    130
+   ],
+   "bd": [
+    18,
+    10,
+    26,
+    0
+   ],
+   "fs": 18
+  }
+ },
+ "waystone": {
+  "bk": [
+   18,
+   10,
+   26,
+   242
+  ],
+  "text_by_old_text": {
+   "255 0 0": [
+    255,
+    124,
+    206
+   ],
+   "255 128 192": [
+    210,
+    168,
+    255
+   ],
+   "237 222 16": [
+    208,
+    192,
+    236
+   ],
+   "255 255 255": [
+    146,
+    136,
+    170
+   ]
+  },
+  "border_by_old_border": {
+   "237 222 16": [
+    255,
+    240,
+    104
+   ],
+   "46 194 194": [
+    112,
+    162,
+    255
+   ],
+   "255 255 255": [
+    150,
+    146,
+    162
+   ]
+  },
+  "fs_by_old_fs": {
+   "38": 32,
+   "40": 35,
+   "42": 39,
+   "45": 42
+  }
+ },
+ "effect_by_role": {
+  "A0": {
+   "Red": "Pink",
+   "Green": "Pink",
+   "Blue": "Pink",
+   "Brown": "Pink",
+   "White": "Pink",
+   "Yellow": "Pink",
+   "Cyan": "Pink",
+   "Grey": "Pink",
+   "Orange": "Pink",
+   "Pink": "Pink",
+   "Purple": "Pink"
+  },
+  "A1": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "A2": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "A3": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "UNIQUE_HI": {
+   "Red": "Pink",
+   "Green": "Pink",
+   "Blue": "Pink",
+   "Brown": "Pink",
+   "White": "Pink",
+   "Yellow": "Pink",
+   "Cyan": "Pink",
+   "Grey": "Pink",
+   "Orange": "Pink",
+   "Pink": "Pink",
+   "Purple": "Pink"
+  },
+  "GEM_FILL": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "EXC_TOP": {
+   "Red": "Pink",
+   "Green": "Pink",
+   "Blue": "Pink",
+   "Brown": "Pink",
+   "White": "Pink",
+   "Yellow": "Pink",
+   "Cyan": "Pink",
+   "Grey": "Pink",
+   "Orange": "Pink",
+   "Pink": "Pink",
+   "Purple": "Pink"
+  },
+  "GEM_T2": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "UNIQUE_T1": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "VAAL_HI": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "VAAL_DOUBLE": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "KEY_GREEN": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "LOGBOOK_HI": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "EXC_FRAME": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "NAMED_FRAME": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "RARE_HI": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "UNIQUE_MID": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "EXC_MID": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "SPECIAL": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "ORIGIN": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "TABLET": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "RARE_JEWEL": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "CHANCE_BASE": {
+   "Red": "Purple Temp",
+   "Green": "Purple Temp",
+   "Blue": "Purple Temp",
+   "Brown": "Purple Temp",
+   "White": "Purple Temp",
+   "Yellow": "Purple Temp",
+   "Cyan": "Purple Temp",
+   "Grey": "Purple Temp",
+   "Orange": "Purple Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Purple Temp"
+  },
+  "UNIQUE": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "EXC": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "GEM": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "MAGIC": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "INCUBATOR": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "LOGBOOK": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "MAGIC_JEWEL": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "VAAL_RARE": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "RARE_BASE": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "QUALITY_KEEP": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "NORMAL_KEEP": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "ILVL_FRAME": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "A4": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "MAGIC_BASE": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "NORMAL_BASE": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "FLASK_UNID": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "GEM_LOW": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "BASE_FRAME": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "VAAL_MAGIC": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "GOLD_COIN": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "A5": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "MAGIC_LOW": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "NORMAL_LOW": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "UNIQUE_T4": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "UNIQUE_T5": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "GEM_T4": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "GOLD_HI": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "GOLD_LOW": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "FLASK_LOW": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "RARE_LOW": {
+   "Red": "Grey Temp",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Grey Temp",
+   "Purple": "Grey Temp"
+  },
+  "WAYSTONE": {
+   "Red": "Purple",
+   "Green": "Grey Temp",
+   "Blue": "Grey Temp",
+   "Brown": "Grey Temp",
+   "White": "Grey Temp",
+   "Yellow": "Grey Temp",
+   "Cyan": "Grey Temp",
+   "Grey": "Grey Temp",
+   "Orange": "Grey Temp",
+   "Pink": "Purple Temp",
+   "Purple": "Grey Temp"
+  }
+ },
+ "icon_color_by_role": {
+  "A0": {
+   "Red": "Pink",
+   "Green": "Pink",
+   "Blue": "Pink",
+   "Brown": "Pink",
+   "White": "Pink",
+   "Yellow": "Pink",
+   "Cyan": "Pink",
+   "Grey": "Pink",
+   "Orange": "Pink",
+   "Pink": "Pink",
+   "Purple": "Pink"
+  },
+  "A1": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "A2": {
+   "Pink": "Purple",
+   "White": "Purple",
+   "Orange": "Purple"
+  },
+  "UNIQUE_HI": {
+   "Red": "Pink",
+   "Green": "Pink",
+   "Blue": "Pink",
+   "Brown": "Pink",
+   "White": "Pink",
+   "Yellow": "Pink",
+   "Cyan": "Pink",
+   "Grey": "Pink",
+   "Orange": "Pink",
+   "Pink": "Pink",
+   "Purple": "Pink"
+  },
+  "GEM_FILL": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "A3": {
+   "Orange": "Grey",
+   "Pink": "Purple"
+  },
+  "EXC_TOP": {
+   "Red": "Pink",
+   "Green": "Pink",
+   "Blue": "Pink",
+   "Brown": "Pink",
+   "White": "Pink",
+   "Yellow": "Pink",
+   "Cyan": "Pink",
+   "Grey": "Pink",
+   "Orange": "Pink",
+   "Pink": "Pink",
+   "Purple": "Pink"
+  },
+  "GEM_T2": {
+   "Orange": "Cyan",
+   "Pink": "Cyan"
+  },
+  "UNIQUE_T1": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "HL": {
+   "Pink": "Purple"
+  },
+  "VAAL_HI": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "VAAL_DOUBLE": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "KEY_GREEN": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "LOGBOOK_HI": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "EXC_FRAME": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "NAMED_FRAME": {
+   "Red": "Purple",
+   "Green": "Purple",
+   "Blue": "Purple",
+   "Brown": "Purple",
+   "White": "Purple",
+   "Yellow": "Purple",
+   "Cyan": "Purple",
+   "Grey": "Purple",
+   "Orange": "Purple",
+   "Pink": "Purple",
+   "Purple": "Purple"
+  },
+  "UNMATCHED": {
+   "Pink": "Purple"
+  },
+  "RARE_HI": {
+   "Pink": "Purple"
+  },
+  "UNIQUE_MID": {
+   "Pink": "Purple"
+  },
+  "EXC_MID": {
+   "Pink": "Purple"
+  },
+  "SPECIAL": {
+   "Pink": "Purple"
+  },
+  "ORIGIN": {
+   "Pink": "Purple"
+  },
+  "TABLET": {
+   "Pink": "Purple"
+  },
+  "RARE_JEWEL": {
+   "Pink": "Purple"
+  },
+  "CHANCE_BASE": {
+   "Pink": "Purple"
+  },
+  "UNIQUE": {
+   "Pink": "Purple"
+  },
+  "EXC": {
+   "Pink": "Purple"
+  },
+  "GEM": {
+   "Pink": "Purple"
+  },
+  "MAGIC": {
+   "Pink": "Purple"
+  },
+  "INCUBATOR": {
+   "Pink": "Purple"
+  },
+  "LOGBOOK": {
+   "Pink": "Purple"
+  },
+  "MAGIC_JEWEL": {
+   "Pink": "Purple"
+  },
+  "VAAL_RARE": {
+   "Pink": "Purple"
+  },
+  "RARE_BASE": {
+   "Pink": "Purple"
+  },
+  "QUALITY_KEEP": {
+   "Pink": "Purple"
+  },
+  "NORMAL_KEEP": {
+   "Pink": "Purple"
+  },
+  "ILVL_FRAME": {
+   "Pink": "Purple"
+  },
+  "A4": {
+   "Pink": "Purple"
+  },
+  "MAGIC_BASE": {
+   "Pink": "Purple"
+  },
+  "NORMAL_BASE": {
+   "Pink": "Purple"
+  },
+  "FLASK_UNID": {
+   "Pink": "Purple"
+  },
+  "GEM_LOW": {
+   "Pink": "Purple"
+  },
+  "BASE_FRAME": {
+   "Pink": "Purple"
+  },
+  "VAAL_MAGIC": {
+   "Pink": "Purple"
+  },
+  "GOLD_COIN": {
+   "Pink": "Purple"
+  },
+  "A5": {
+   "Pink": "Purple"
+  },
+  "MAGIC_LOW": {
+   "Pink": "Purple"
+  },
+  "NORMAL_LOW": {
+   "Pink": "Purple"
+  },
+  "UNIQUE_T4": {
+   "Pink": "Purple"
+  },
+  "UNIQUE_T5": {
+   "Pink": "Purple"
+  },
+  "GEM_T4": {
+   "Pink": "Purple"
+  },
+  "GOLD_HI": {
+   "Pink": "Purple"
+  },
+  "GOLD_LOW": {
+   "Pink": "Purple"
+  },
+  "FLASK_LOW": {
+   "Pink": "Purple"
+  },
+  "RARE_LOW": {
+   "Pink": "Purple"
+  },
+  "WAYSTONE": {
+   "Red": "Purple",
+   "Pink": "Purple"
+  }
+ },
+ "fs_sets": {
+  "quiet": {
+   "name": "安静",
+   "fs": {
+    "A0": 45,
+    "UNIQUE_HI": 45,
+    "EXC_TOP": 45,
+    "HL": 45,
+    "A1": 41,
+    "GEM_FILL": 41,
+    "VAAL_HI": 41,
+    "VAAL_DOUBLE": 41,
+    "KEY_GREEN": 41,
+    "LOGBOOK_HI": 41,
+    "EXC_FRAME": 41,
+    "NAMED_FRAME": 41,
+    "UNMATCHED": 41,
+    "A2": 37,
+    "RARE_HI": 37,
+    "UNIQUE_MID": 37,
+    "EXC_MID": 37,
+    "SPECIAL": 37,
+    "ORIGIN": 37,
+    "TABLET": 37,
+    "RARE_JEWEL": 37,
+    "CHANCE_BASE": 37,
+    "A3": 33,
+    "UNIQUE": 33,
+    "EXC": 33,
+    "GEM": 33,
+    "MAGIC": 33,
+    "INCUBATOR": 33,
+    "LOGBOOK": 33,
+    "MAGIC_JEWEL": 33,
+    "VAAL_RARE": 33,
+    "RARE_BASE": 33,
+    "QUALITY_KEEP": 33,
+    "NORMAL_KEEP": 33,
+    "ILVL_FRAME": 33,
+    "A4": 30,
+    "MAGIC_BASE": 30,
+    "NORMAL_BASE": 30,
+    "FLASK_UNID": 30,
+    "GEM_LOW": 27,
+    "BASE_FRAME": 30,
+    "VAAL_MAGIC": 30,
+    "GOLD_COIN": 30,
+    "A5": 27,
+    "MAGIC_LOW": 27,
+    "NORMAL_LOW": 27,
+    "UNIQUE_T1": 41,
+    "UNIQUE_T4": 30,
+    "UNIQUE_T5": 27,
+    "GEM_T2": 37,
+    "GEM_T4": 30,
+    "GOLD_HI": 33,
+    "GOLD_LOW": 27,
+    "FLASK_LOW": 27,
+    "RARE_LOW": 30,
+    "HIDDEN": 18
+   },
+   "waystone_fs_by_old_fs": {
+    "38": 30,
+    "40": 33,
+    "42": 37,
+    "45": 41
+   }
+  }
+ },
+ "beam_bands": {
+  "top": "Pink",
+  "high": "Purple",
+  "valuable": "Purple Temp",
+  "normal": "Grey Temp"
+ }
+}
