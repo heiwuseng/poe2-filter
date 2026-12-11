@@ -1,16 +1,16 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-11T08:42:30Z",
+  "generated": "2026-12-11T11:35:48Z",
   "app": {
-    "version": "1.0.9",
-    "page": "https://github.com/heiwuseng/poe2-filter/releases"
+    "version": "1.0.10",
+    "page": "https://cnb.cool/heixiaoseng/filter/-/releases"
   },
   "data": [
     {
       "kind": "library",
       "id": "hws",
-      "rev": 3,
+      "rev": 4,
       "minApp": "1.0.0",
       "packages": [
         "zh",
@@ -19,14 +19,14 @@
         "ja",
         "ko"
       ],
-      "path": "data/library_r3.json",
-      "size": 2248591,
-      "sha256": "4fa6eb802e6ce7ac43ea2b2f0bb4c28858f5df470beba171ec4151d2479593e6"
+      "path": "data/library_r4.json",
+      "size": 2289174,
+      "sha256": "f5ba03962ce5440f1fe8aefb3cba59a8014ee9ef689d4af09babd94de3a5d338"
     },
     {
       "kind": "catalog",
       "id": "items",
-      "rev": 3,
+      "rev": 4,
       "minApp": "1.0.2",
       "packages": [
         "zh",
@@ -35,211 +35,25 @@
         "ja",
         "ko"
       ],
-      "path": "data/catalog_r3.json",
-      "size": 471317,
-      "sha256": "e6a0106bc295519ec43e397bdc9fcda6e14af187ff666e88c15c24cddc9c401a"
+      "path": "data/catalog_r4.json",
+      "size": 1062766,
+      "sha256": "bd21f62ce3845f8ea3ee80710f591d09ce007669230dd5140e4b45071f9919b6"
     },
     {
-      "kind": "i18n",
-      "id": "en",
-      "rev": 1,
-      "path": "data/i18n/en-r1.json",
-      "size": 92248,
-      "sha256": "372e1f20995c023ded0be4549037d24cdac8af459014114a8f4ac7c42ce959b1",
+      "kind": "prices",
+      "id": "snapshot",
+      "rev": 4,
+      "minApp": "1.0.0",
       "packages": [
         "zh",
+        "global",
+        "en",
         "ja",
         "ko"
-      ]
-    },
-    {
-      "kind": "i18n",
-      "id": "ja",
-      "rev": 1,
-      "path": "data/i18n/ja-r1.json",
-      "size": 110340,
-      "sha256": "9760abca57da461bbccdad3d597b1f3387dae3533e492d7ddf536db13b31c0e2",
-      "packages": [
-        "ja"
-      ]
-    },
-    {
-      "kind": "i18n",
-      "id": "ko",
-      "rev": 1,
-      "path": "data/i18n/ko-r1.json",
-      "size": 105202,
-      "sha256": "a20d61deb310fc8dbaf60270bc167930a37490a5d8560af6e9b0931df7dad605",
-      "packages": [
-        "ko"
-      ]
-    },
-    {
-      "kind": "i18n",
-      "id": "zh-TW",
-      "rev": 1,
-      "path": "data/i18n/zh-TW-r1.json",
-      "size": 91709,
-      "sha256": "6867f04c767cb4237451d3fde16a71751e3802cfa5da1d6f37640b2666586a5d",
-      "packages": [
-        "zh"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "bingfeng",
-      "rev": 1,
-      "path": "data/skins/bingfeng-r1.json",
-      "size": 35125,
-      "sha256": "2580464d1a560ea15441ba5f7620902f50ad0cef38a8f504e8978369232a8269",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "jieji",
-      "rev": 1,
-      "path": "data/skins/jieji-r1.json",
-      "size": 44743,
-      "sha256": "7c365959cb854d90b979c180711ed33a9c1534649b8ce8088bbf022d0f366cf8",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "jijian",
-      "rev": 1,
-      "path": "data/skins/jijian-r1.json",
-      "size": 35464,
-      "sha256": "399cc706a94a105a0f3b508814a281506f6d5dc94acb04f5bbce552873ccaa43",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "luhuo",
-      "rev": 1,
-      "path": "data/skins/luhuo-r1.json",
-      "size": 46386,
-      "sha256": "77469befa7ddceaec11ae1712af6b4193b68b83d442126bd7d5950867980e466",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "mojin-new",
-      "rev": 1,
-      "path": "data/skins/mojin-new-r1.json",
-      "size": 35778,
-      "sha256": "a91d9a2da8ae4493417db6faf38b98db5fff46ad0d13e9bd029b49ef47bba017",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "mojin",
-      "rev": 1,
-      "path": "data/skins/mojin-r1.json",
-      "size": 12986,
-      "sha256": "d7c13b25cc1e214c9a845bfa2ed52dde3d107608c127fee0672dd3f0fd851012",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "nihong",
-      "rev": 1,
-      "path": "data/skins/nihong-r1.json",
-      "size": 35629,
-      "sha256": "597a94474d9b2c6098fe3451db3f1256b841bf792546ae59ed41d1e9343cec9a",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "qinglv",
-      "rev": 1,
-      "path": "data/skins/qinglv-r1.json",
-      "size": 45358,
-      "sha256": "97f62ec1c0f0355f4be42d372e0d7c0bd7bbd8203b6d35bed5c98818fc4c1228",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "qingtao",
-      "rev": 1,
-      "path": "data/skins/qingtao-r1.json",
-      "size": 35678,
-      "sha256": "cb294258ab1c61c69a8d012b7d7977ed2ddf893b31dfdcdbd2392b70ef3dff6e",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "tangguo",
-      "rev": 1,
-      "path": "data/skins/tangguo-r1.json",
-      "size": 35474,
-      "sha256": "0919376b57859719a8c73abd26330b3268598f2e846a6fe6ae222dd40ad3c675",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "yinyan",
-      "rev": 1,
-      "path": "data/skins/yinyan-r1.json",
-      "size": 35300,
-      "sha256": "3e4ad485609e05f3037eb0367445581fe3135e8a7359e78cf9c9d3412b4678f9",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
-    },
-    {
-      "kind": "skin",
-      "id": "zhusha",
-      "rev": 1,
-      "path": "data/skins/zhusha-r1.json",
-      "size": 35168,
-      "sha256": "bc496d1909403c73ba0db61eae13ed9a9f15c26a86641fcca09ea2d71cdd4f70",
-      "packages": [
-        "zh",
-        "ja",
-        "ko"
-      ]
+      ],
+      "path": "data/prices_r4.json",
+      "size": 353476,
+      "sha256": "f7ccafb88d1c3f26831ff19b232b2c7c23d2b178909296e4ddb22022192ee611"
     }
   ]
 }

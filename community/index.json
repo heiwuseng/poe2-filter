@@ -1,7 +1,7 @@
 {
   "format": "hws-community",
   "formatVersion": 1,
-  "updatedAt": "2026-12-10T18:08:00Z",
+  "updatedAt": "2026-12-11T11:55:00Z",
   "rotateEveryDays": 5,
   "nextRotateDate": "2026-12-15",
   "wechatExpiresDate": "2026-12-15",
@@ -33,5 +33,33 @@
     "path": "community/qq-qr.jpg",
     "size": 67988,
     "sha256": "e8a9394de3ed961b71377897521db8e5fe70e309feead7ea46a404de9273e6ee"
+  },
+  "partner": {
+    "enabled": true,
+    "id": "qiandao-202612",
+    "brand": "千岛集市",
+    "entry": {
+      "enabled": true,
+      "label": "千岛集市 · 通货查价",
+      "badge": "官方合作",
+      "url": "https://qiandao.com/currency/currency-zone?islandId=301000&utm=heiwuseng_promo"
+    },
+    "banner": {
+      "enabled": true,
+      "tag": "官方合作推荐",
+      "title": "千岛《流放之路2降临》通货交易专区 · 实时神圣比例与担保秒发",
+      "subtitle": "开荒查通货实时汇率、买崇高/神圣/工匠石，点此直达千岛流放2专区",
+      "cta": "去千岛通货专区 →",
+      "url": "https://qiandao.com/currency/currency-zone?islandId=301000&utm=heiwuseng_promo"
+    },
+    "priceApi": {
+      "enabled": false,
+      "provider": "千岛实时物价",
+      "cnSummaryUrl": ""
+    }
+  },
+  "telemetry": {
+    "enabled": false,
+    "endpoint": ""
   }
 }
