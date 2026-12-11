@@ -1,0 +1,83 @@
+{
+  "format": "hws-templates",
+  "formatVersion": 1,
+  "generated": "2026-12-10T17:22:14Z",
+  "templates": [
+    {
+      "id": "tpl-custom-fullshow",
+      "name": "自定义全显零屏蔽底板",
+      "enName": "Pure Zero-Hide Custom Base",
+      "author": "黑小僧官方精选",
+      "tags": [
+        "自定义底板",
+        "100%全显示",
+        "零默认屏蔽"
+      ],
+      "desc": "完全不替玩家屏蔽任何一件物品（0 隐藏）：全部通货、符文、精华、宝石、引路石、传奇与白蓝黄装备默认全显示，适合从零自由定制或还原纯净分享版。",
+      "path": "templates/custom-fullshow.hws",
+      "size": 139,
+      "sha256": "c506975ee96e2e016f5b7c43a7519981a96fc3959dd78a7845fd666a1b843730"
+    },
+    {
+      "id": "tpl-campaign-nanny",
+      "name": "开荒保姆全显版",
+      "enName": "Campaign Nanny Full-Guide",
+      "author": "黑小僧官方精选",
+      "tags": [
+        "第 1–6 章",
+        "开荒全显",
+        "防漏工匠/三抗"
+      ],
+      "desc": "适合新赛季剧情 1–6 章拓荒：蜕变、增幅、工匠石与实用白蓝底子全保留，重要通货实底加粗防漏捡。",
+      "path": "templates/campaign-nanny.hws",
+      "size": 765,
+      "sha256": "74f559847988f499d106383d79f155e8c9401bca47f452f21dda1f238d295822"
+    },
+    {
+      "id": "tpl-endgame-solid",
+      "name": "异界搬砖高对比实底版",
+      "enName": "High-Contrast Solid Mapping",
+      "author": "黑小僧官方精选",
+      "tags": [
+        "异界中后期",
+        "全实底不透光",
+        "金币静音"
+      ],
+      "desc": "针对沙漠/雪地等强光地图定制：全档位 96%+ 不透明实心底色，默认关闭满地金币叮当声，长时间刷图不累眼。",
+      "path": "templates/endgame-solid.hws",
+      "size": 1935,
+      "sha256": "c21919afac138caf25502936aa5eeb7c8c8b6707c3bca41174bd6576b2f4eadd"
+    },
+    {
+      "id": "tpl-night-quiet",
+      "name": "深夜护眼暗金安静版",
+      "enName": "Late-Night Warm Gold Quiet",
+      "author": "黑小僧官方精选",
+      "tags": [
+        "深夜护眼",
+        "只报高货",
+        "柔和暖金"
+      ],
+      "desc": "降低刺眼高亮饱和度，屏蔽低档通货与普通装备掉落音，仅神圣石、魔镜、高价值通货保留清晰播报。",
+      "path": "templates/night-quiet.hws",
+      "size": 274,
+      "sha256": "c185aeab47bf1216bf778c2042412c8eac51ae3f5358a20a20db17cefaa64abd"
+    },
+    {
+      "id": "tpl-pinnacle-pure",
+      "name": "终局极简纯高货速刷版",
+      "enName": "Pinnacle Pure High-Value Speed",
+      "author": "黑小僧官方精选",
+      "tags": [
+        "15 阶以上",
+        "极致清屏",
+        "顶档大字"
+      ],
+      "desc": "适合成型号 15 阶以上速刷：隐藏零碎低价通货与普通黄装，地面只留真正值钱的通货、顶阶底子与终局门票。",
+      "path": "templates/pinnacle-pure.hws",
+      "size": 906,
+      "sha256": "db76a7eb0fd6322c0056f0f4420e650b3ed378049212570748e17285ed8c3631"
+    }
+  ],
+  "plugins": []
+}

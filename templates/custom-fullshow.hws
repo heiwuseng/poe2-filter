@@ -1,0 +1,9 @@
+{
+  "format": "hws-profile",
+  "v": 1,
+  "profile": {
+    "name": "自定义全显底板",
+    "stage": "hws-speed",
+    "strict": 1
+  }
+}

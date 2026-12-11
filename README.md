@@ -1,17 +1,35 @@
-# 黑小僧过滤器｜规则、皮肤、翻译
+# Rogue Monk PoE2 Filter / 黑小僧过滤器
 
-《流放之路2》「POE2 正则搜索」工具里过滤器页用的规则、皮肤、界面翻译，全部放在 [`data/`](data/README.md)，按 **CC BY-NC-SA 4.0** 开放：能用、能改、能转发；要署名；不能拿去卖；改了也要同样公开。协议见 [`data/LICENSE.md`](data/LICENSE.md)。
+**Free Visual Loot Filter Customizer for Path of Exile 2 (PoE 2 · 1.0)**
 
-工具打开后会自己来这个仓库看有没有新的规则、皮肤、翻译，有就下载、检查，合格了才换上；拉不到就照用工具自带的。工具程序本身（过滤器引擎、桌面程序、界面）、声音包、图片没有开放。
-
-提意见、投票：抖音、小红书「叛逃的黑武僧」的评论区或私信；会用 GitHub 的可以开 Issue、发 PR，写法见 [`data/CONTRIBUTING.md`](data/CONTRIBUTING.md)。
-
-作者：叛逃的黑武僧
+> **Download v1.0.9 (Windows 10/11 x64):** [GitHub Releases](https://github.com/heiwuseng/poe2-filter/releases)
 
 ---
 
-# Little Black Monk Filter · Rules, Skins, Translations
+## English / Global Edition (`Rogue Monk PoE2 Filter`)
 
-The rules, skins and interface translations behind the loot filter page of the "POE2 Filter Regex" tool for Path of Exile 2 live in [`data/`](data/README.en.md), licensed under **CC BY-NC-SA 4.0** (see [`data/LICENSE.md`](data/LICENSE.md)). The tool checks this repository for new versions and falls back to its bundled data if it can't reach it. The tool itself, sound packs and images are not open.
+- **Download:** Grab `RogueMonk_PoE2_Filter_v1.0.9_win-x64.zip` from [GitHub Releases](https://github.com/heiwuseng/poe2-filter/releases/latest).
+- **Self-Contained:** Includes the .NET 8 desktop runtime — extract the full folder and double-click `RogueMonkPoE2Filter.exe`.
+- **5 Built-in UI Languages:** Switch anytime in the top bar between `English` / `日本語` / `한국어` / `繁體中文` / `简体中文`.
+- **Zero-Hide Custom Mode & Visual Preview:** Stage 6 `Custom` hides 0 items by default; double-click items directly on the simulated ground to hide or highlight, adjust item-level cutoffs, 12 label themes, 6-tier drop sound volume sliders, and install native `.filter` files into PoE 2 in one click.
+- **Native `.filter` Files Only:** Core loot filter generation and Regex Search only produce standard plain-text `.filter` files locally — no process injection and no game memory access.
 
-Feedback and pull requests are welcome: see [`data/CONTRIBUTING.en.md`](data/CONTRIBUTING.en.md).
+---
+
+## 简体中文｜双服通用版（`黑小僧过滤器`）
+
+- **下载地址**：前往 [GitHub Releases](https://github.com/heiwuseng/poe2-filter/releases/latest)
+  - **推荐下载（自带环境）**：`Heixiaoseng_PoE2_Filter_v1.0.9_CN_Full_Recommended.zip`（国服 / 国际服 Steam / 独立端双服通用，全部解压后双击 `黑小僧过滤器.exe` 即可使用）
+  - **轻量版**：`Heixiaoseng_PoE2_Filter_v1.0.9_CN_Lite.zip`（适合已安装 .NET 8 桌面运行时的玩家）
+- **在线热更新**：工具启动后支持拉取本仓库的 1.0 规则库、道具目录与官方精选模板，无需每次重下安装包。
+
+---
+
+## Open-Source Data (`data/` & `templates/`)
+
+Filter rules, item catalogs, starter templates, skins, and interface translations in [`data/`](data/README.en.md) and [`templates/`](templates/index.json) are licensed under **CC BY-NC-SA 4.0** (see [`data/LICENSE.md`](data/LICENSE.md)): free to use, modify, and share with attribution for non-commercial purposes under the same license.
+
+Feedback, bug reports, and pull requests are welcome via GitHub Issues / PRs (see [`data/CONTRIBUTING.en.md`](data/CONTRIBUTING.en.md) / [`data/CONTRIBUTING.md`](data/CONTRIBUTING.md)).
+
+- YouTube (English): **Rogue Monk**
+- 抖音 / B站 / 小红书：**叛逃的黑武僧**

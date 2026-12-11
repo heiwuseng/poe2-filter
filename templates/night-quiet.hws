@@ -1,0 +1,19 @@
+{
+  "format": "hws-profile",
+  "v": 1,
+  "profile": {
+    "name": "深夜护眼安静版",
+    "stage": "mid",
+    "strict": 3,
+    "sound": {
+      "muteRoles": [
+        "A4",
+        "A5",
+        "GOLD_COIN"
+      ],
+      "mute": [
+        "金币"
+      ]
+    }
+  }
+}

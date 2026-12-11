@@ -1,0 +1,63 @@
+{
+  "format": "hws-profile",
+  "v": 1,
+  "profile": {
+    "name": "终局极简速刷版",
+    "stage": "pinnacle",
+    "strict": 5,
+    "fontOffset": 2,
+    "classicBeam": true,
+    "roleOverrides": {
+      "A0": {
+        "tx": [
+          255,
+          45,
+          35,
+          255
+        ],
+        "bk": [
+          255,
+          248,
+          235,
+          252
+        ],
+        "bd": [
+          235,
+          45,
+          35,
+          255
+        ]
+      },
+      "A1": {
+        "tx": [
+          24,
+          18,
+          12,
+          255
+        ],
+        "bk": [
+          246,
+          192,
+          66,
+          250
+        ],
+        "bd": [
+          255,
+          242,
+          190,
+          255
+        ]
+      }
+    },
+    "sound": {
+      "muteRoles": [
+        "A4",
+        "A5",
+        "GOLD_COIN"
+      ],
+      "mute": [
+        "金币"
+      ]
+    }
+  }
+}

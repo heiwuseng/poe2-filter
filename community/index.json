@@ -1,0 +1,37 @@
+{
+  "format": "hws-community",
+  "formatVersion": 1,
+  "updatedAt": "2026-12-10T18:08:00Z",
+  "rotateEveryDays": 5,
+  "nextRotateDate": "2026-12-15",
+  "wechatExpiresDate": "2026-12-15",
+  "qqGroup": "1134949651",
+  "qqJoinUrl": "https://qm.qq.com/q/bfMj5FBbPi",
+  "qqGroups": [
+    {
+      "id": "qq1",
+      "label": "QQ 水友 1群",
+      "number": "1134949651",
+      "status": "open",
+      "badge": "推荐可进",
+      "joinUrl": "https://qm.qq.com/q/bfMj5FBbPi",
+      "qr": {
+        "path": "community/qq-qr.jpg",
+        "size": 67988,
+        "sha256": "e8a9394de3ed961b71377897521db8e5fe70e309feead7ea46a404de9273e6ee"
+      }
+    }
+  ],
+  "docsUrl": "https://docs.qq.com/doc/DWEtKaWhwdmJzRU9q",
+  "wechatNote": "每 5 天云端自动换新图（本期有效至 12 月 15 日）",
+  "wechatQr": {
+    "path": "community/wechat-qr.png",
+    "size": 258095,
+    "sha256": "ce4ffd91d855c20da65a3f0a8d8b8505f6e5a4b88d86c45c625762b596f0d5a4"
+  },
+  "qqQr": {
+    "path": "community/qq-qr.jpg",
+    "size": 67988,
+    "sha256": "e8a9394de3ed961b71377897521db8e5fe70e309feead7ea46a404de9273e6ee"
+  }
+}
