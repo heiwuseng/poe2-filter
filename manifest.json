@@ -1,9 +1,9 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-11T11:35:48Z",
+  "generated": "2026-12-11T18:11:00Z",
   "app": {
-    "version": "1.0.10",
+    "version": "1.0.12",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases"
   },
   "data": [
