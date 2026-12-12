@@ -1,0 +1,2 @@
+window.POE2_NO_BUILTIN_ART=true;
+window.POE2_BUNDLED_SKIN={...window.RegexAppearance.preset('sunset'),name:'黑小僧过滤器'};
