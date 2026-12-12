@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-12T08:17:28.251Z",
+  "generated": "2026-12-12T09:05:04.141Z",
   "app": {
-    "version": "1.0.18",
+    "version": "1.0.19",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "安全加固：移除测试用验签入口",
-      "zh-TW": "安全強化：移除測試用驗簽入口",
-      "en": "Security: removed test signature trust",
-      "ja": "安全性向上：テスト用署名の受け入れを廃止",
-      "ko": "보안 강화: 테스트 서명 허용 제거"
+      "zh-CN": "修复：游戏改名后旧过滤器读取失败，更新后自动重装",
+      "zh-TW": "修正：物品改名致舊過濾器失效，更新後自動重裝",
+      "en": "Auto-reinstall fixes filters after item renames",
+      "ja": "改名で読めないフィルターを更新後に自動再導入",
+      "ko": "이름 변경으로 깨진 필터, 업데이트 후 자동 재설치"
     },
     "update": {
-      "version": "1.0.18",
+      "version": "1.0.19",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.18-zh.json",
+          "path": "app/index-1.0.19-zh.json",
           "size": 116454,
-          "sha256": "0510249dd55e9bd557eba55d3730daadd371639e4b48eadbc360b1d2748dff6e",
-          "sig": "app/index-1.0.18-zh.sig"
+          "sha256": "cd8071891492fdb64a776f4ceb8ec78d419374ddf4976346a41251dc909c60de",
+          "sig": "app/index-1.0.19-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.18-global.json",
+          "path": "app/index-1.0.19-global.json",
           "size": 115881,
-          "sha256": "0443ddbbbfa7675bb3daacf107548b64dbc1c86329d6f2f3e9c8d6ca2dcdf793",
-          "sig": "app/index-1.0.18-global.sig"
+          "sha256": "9795733d266f45384fbbc5b369886150eb476fe27d15ad3b78849b3f35bb440d",
+          "sig": "app/index-1.0.19-global.sig"
         }
       },
       "download": {
-        "zh": 5858464,
-        "global": 5859635
+        "zh": 5972913,
+        "global": 5975987
       }
     }
   },
