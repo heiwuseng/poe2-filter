@@ -1,0 +1,3929 @@
+{
+  "format": "hws-app-index",
+  "formatVersion": 1,
+  "version": "1.0.19",
+  "minHost": 1,
+  "package": "zh",
+  "files": [
+    {
+      "rel": "HwsApp.dll",
+      "size": 434688,
+      "sha256": "51b27e58c110410e4e28be9211c2b155d1ae6002504bc59ef90a1560bcbb89ca",
+      "gz": {
+        "size": 178345
+      }
+    },
+    {
+      "rel": "Microsoft.Web.WebView2.Core.dll",
+      "size": 589376,
+      "sha256": "a5878dec68ba65280d0bb450b1029dad9bb380b9f24cdac4503ee6a919581e56",
+      "gz": {
+        "size": 131425
+      }
+    },
+    {
+      "rel": "Microsoft.Web.WebView2.WinForms.dll",
+      "size": 38464,
+      "sha256": "ddbec1edb9d94319101a7bd2e40bb27827d42814feb964587b35f24435f093fa",
+      "gz": {
+        "size": 19862
+      }
+    },
+    {
+      "rel": "WebView2Loader.dll",
+      "size": 165440,
+      "sha256": "9468470d6a4d11179ec179183d130465a380e0dedfdbe1fc2ab404c86c45a85e",
+      "gz": {
+        "size": 84891
+      }
+    },
+    {
+      "rel": "wwwroot/app.js",
+      "size": 39535,
+      "sha256": "fe62eddd4276544d3e523130eb76f255c4bd6b0e790c1918139fc9a982c93535",
+      "gz": {
+        "size": 12950
+      }
+    },
+    {
+      "rel": "wwwroot/appearance.js",
+      "size": 6285,
+      "sha256": "2828530b0487d721851db29a0510ae0a3a01581d4441eb1f36366b3d1e105166",
+      "gz": {
+        "size": 2862
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/fonts/EnamelDisplay-OFL.txt",
+      "size": 4800,
+      "sha256": "43a1e13a6e2a039de42e8fca9ce4561734d26d8ca02185c324428563e2ce2939",
+      "gz": {
+        "size": 2233
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/fonts/EnamelDisplay.woff2",
+      "size": 39968,
+      "sha256": "f2b5ec0977d77b6f374ac3189a9166719a89eb834d146963dc1ddbd9b15fa7d7"
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/enamel-panel.webp",
+      "size": 37140,
+      "sha256": "c2ef7a661ebbe414d606f0c1de30a68cf0722015e15e6f903f571bc51fd8275c"
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/frieze.webp",
+      "size": 38388,
+      "sha256": "e8247846374b11d74f2439e2d8e0e19a6e9d075c5c60844d3ef6a17b440f3ce2"
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/monk-badge.svg",
+      "size": 9252,
+      "sha256": "a5af6c98b48946da0bd0d0e511b523688d12faad92da5dfe1fda9ca80cd73be1",
+      "gz": {
+        "size": 6566
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/monk-divine-shrine.svg",
+      "size": 30050,
+      "sha256": "31ba5e63d6090bf8e17fc8e0c2904f82537984d206962ef7d8f1f15862455642",
+      "gz": {
+        "size": 21799
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/monk-t16-vault.svg",
+      "size": 45498,
+      "sha256": "3b0a64bf865cae91a57b79afc6abd0fb8557235db3c71699285b7acb23445933",
+      "gz": {
+        "size": 33842
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/stud-bl.svg",
+      "size": 377,
+      "sha256": "3c6768f195b312e3ad4130a27fa6a070f76d5b6e70924e11c6f5d104515b47e2",
+      "gz": {
+        "size": 226
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/stud-br.svg",
+      "size": 380,
+      "sha256": "e29ba3d66ebd7ea6e94eeaed329f31e9b65b0a3b9bee3b13e5a6bb912ae357fe",
+      "gz": {
+        "size": 225
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/stud-tl.svg",
+      "size": 376,
+      "sha256": "f570258414db9c9114be106e0aab0ff72634573340c4f1b101a992eece50063e",
+      "gz": {
+        "size": 230
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/img/stud-tr.svg",
+      "size": 379,
+      "sha256": "6772ab11cd5edc1020c1b8f3bcd8bc548cf3adf1d0786248df60c5ae6b48da8a",
+      "gz": {
+        "size": 233
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/pack.css",
+      "size": 49622,
+      "sha256": "403f65f3417734d848966a73301734f333a7ec8ce2b3540d08016400bdfef598",
+      "gz": {
+        "size": 7889
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/enamel/pack.json",
+      "size": 1070,
+      "sha256": "e57d90723bee923d270a2a3f83e8d44cf96f6fbfc3a8d21460ff9f119cb0d50b",
+      "gz": {
+        "size": 500
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/fonts/OFL.txt",
+      "size": 4346,
+      "sha256": "d22243fd15a67de5bf63ddb77bd5d3443ae542970f878fc9008f2be7104320d7",
+      "gz": {
+        "size": 1961
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/fonts/silk_title.woff2",
+      "size": 50932,
+      "sha256": "ae3daa03eb1b8218a678c5222f13e83f2f5a4f413cfebd5c09ed01353e63e767"
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/img/badge.webp",
+      "size": 2678,
+      "sha256": "bf8bcd0664ed38d58a173c2301b3cc5886f71b6a6916f6d016c5630259917689"
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/img/hem.svg",
+      "size": 515,
+      "sha256": "d7549b1201b6f34dc440189f0250f7cba07727b2dfef4f14c6dd4ff98eb60d0f",
+      "gz": {
+        "size": 325
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/img/metamorphosis.svg",
+      "size": 2134,
+      "sha256": "2ef2a793daced46223f77329566709bd8319aedf9f884367a80ca9dc74d75216",
+      "gz": {
+        "size": 770
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/img/monk.webp",
+      "size": 177442,
+      "sha256": "c1513b4e96625828af35f9a2e33dc31bb072994fae03eb9d0d3d9b0b66fb99f6",
+      "gz": {
+        "size": 177388
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/img/sprig.svg",
+      "size": 2203,
+      "sha256": "16ed5799924051843db4758c1fc615c6e54aff66ee959b2237ff3980c02f0cbd",
+      "gz": {
+        "size": 765
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/img/stitched_index.svg",
+      "size": 2943,
+      "sha256": "169fb6c543fae675e14848fabd2a377436cff8a90d9ee69393f2ba89fd1d812a",
+      "gz": {
+        "size": 798
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/img/weave.png",
+      "size": 8924,
+      "sha256": "b40f3340e6d71c4f7e744bf7906261e61a482cd3b5dae1928b84a5666a2f6c4f"
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/pack.css",
+      "size": 30790,
+      "sha256": "2845d68ab396255362677b0134b49e7ce2f92491d5ff3fbcf6b9f23bbad5a989",
+      "gz": {
+        "size": 5552
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/moth-robe/pack.json",
+      "size": 987,
+      "sha256": "25af23fe55ec40c1eb30ec58c71b61e963a8c9ee3397029f97008c5ce0b1075b",
+      "gz": {
+        "size": 454
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/OFL-LICENSES.txt",
+      "size": 751,
+      "sha256": "f17279fd56eee230d988d467679cca1fda4806208c0c1c07df379224edf49ef3",
+      "gz": {
+        "size": 509
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/fonts/BlackSugar-Subset.woff2",
+      "size": 457588,
+      "sha256": "23fbe816108cff463182e2bcfeed2c9296da91608aecc1032b17218bdd50adf9"
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/fonts/BlackSugarPlumCandy-OFL.txt",
+      "size": 4608,
+      "sha256": "bd529458197177935d8b4a36d6ba5a0a35fb4b7863fcb3b3bc2af5129ada6ff8",
+      "gz": {
+        "size": 2080
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/fonts/GeistMono-OFL.txt",
+      "size": 4386,
+      "sha256": "12830b8bb762f75e155cd65e82e68169de596bd32a424ce084e2e84075a77fc4",
+      "gz": {
+        "size": 1976
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/fonts/GeistMono-Subset.woff2",
+      "size": 11888,
+      "sha256": "f8ee682f981cbf1e6412c587e413f3422f069a62924eee4e5cb895067f3d6839"
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/img/neon-badge.svg",
+      "size": 3837,
+      "sha256": "6f25a6e745cfb60702fa21fbc2ae11de8bdb783cd2f077baaa2fb28f17ab44c7",
+      "gz": {
+        "size": 2673
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/img/neon-monk.svg",
+      "size": 23774,
+      "sha256": "99f9972ebc8d833ed7ba3bc44bed1e22b9e989188d2b774566a543d144a414cb",
+      "gz": {
+        "size": 17450
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/pack.css",
+      "size": 44452,
+      "sha256": "da79b1de856d4510c75b9c0acfb8c0750e235690f8dd79dd247c91e9ff908bff",
+      "gz": {
+        "size": 6900
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/neon-dojo/pack.json",
+      "size": 1187,
+      "sha256": "24b97823bc33a6e5dc8ab2f5eec5d1f08546173603625761a996acf987846f88",
+      "gz": {
+        "size": 516
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/packs.js",
+      "size": 5714,
+      "sha256": "d1553d7a28cc88222f0a4a8c6ae395ddeddeb9cccd3330829e22d5ca4e2ee14e",
+      "gz": {
+        "size": 1953
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/fonts/TrailDisplay-OFL.txt",
+      "size": 4422,
+      "sha256": "9401f4050f1b66c26b6ccdc8b0e14a3c1cc37aac122eda84386f25854a9bec72",
+      "gz": {
+        "size": 2014
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/fonts/TrailDisplay.woff2",
+      "size": 19456,
+      "sha256": "ba4cbdcde1a2839a260320a8612a4521a1244367987721f3eb8ea66541f989d8"
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/img/beads.svg",
+      "size": 678,
+      "sha256": "5c81af01bee087739b3197cf7ccb8dda6110cbc1a1dcb0880762ee572181f4a5",
+      "gz": {
+        "size": 345
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/img/plate.webp",
+      "size": 165760,
+      "sha256": "0e8d5dc7453cb5edf0a4c25ee8d2122932eefa64c7cf3338ec06c25600f58802"
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/img/stages.svg",
+      "size": 4401,
+      "sha256": "8cb532a7c5dfefa227a9d4cee9e2e404d38eeae682ba70e87e096c6730972b3c",
+      "gz": {
+        "size": 1152
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/img/suits.svg",
+      "size": 1629,
+      "sha256": "772f283375a922fad8c73f58efac468415e0521c30348085d04cb4433c0803bf",
+      "gz": {
+        "size": 648
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/pack.css",
+      "size": 29926,
+      "sha256": "f3217a971e63df492a57e7b5e4b19f790a4f19f43557e91d853d519d7776f0b0",
+      "gz": {
+        "size": 5434
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/pilgrim/pack.json",
+      "size": 996,
+      "sha256": "2105f06fb25bafddc836312d74ac9d584f815d3eec186601357c640a7f398110",
+      "gz": {
+        "size": 451
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/radio/fonts/OFL.txt",
+      "size": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "gz": {
+        "size": 1972
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/radio/fonts/receiver.woff2",
+      "size": 14496,
+      "sha256": "b56130a5adcafa06bc215bb0f2a2b4da71811d725f8d75e1f79ef9428aee654c"
+    },
+    {
+      "rel": "wwwroot/appearance/radio/img/badge.webp",
+      "size": 1758,
+      "sha256": "c9d614f2f7ac0d3e2df5f090105de3222a75c4370f7e5ac6e0d8a47fb3ba8816"
+    },
+    {
+      "rel": "wwwroot/appearance/radio/img/driver.svg",
+      "size": 1537,
+      "sha256": "b81aa864562b7632b1376b09b9d214423511d369ab3db2026b9ccb35b3ef63bd",
+      "gz": {
+        "size": 561
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/radio/img/matrix_icons.svg",
+      "size": 6851,
+      "sha256": "a183fbc9b229827c1c586dcb1c9b8ecb590814e10076a7d9e23daddf161bf36d",
+      "gz": {
+        "size": 667
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/radio/img/monk.webp",
+      "size": 71994,
+      "sha256": "5dba4b942c67a15b3c888e3560de363b12b4db026a8303d85b860d5421239ea8"
+    },
+    {
+      "rel": "wwwroot/appearance/radio/img/signals.svg",
+      "size": 8437,
+      "sha256": "8d16f3e45bd3962a32a952c5cc2031b5c9ff90088efdcf130ce6931f11c65264",
+      "gz": {
+        "size": 2125
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/radio/pack.css",
+      "size": 28931,
+      "sha256": "1fe1d1484aa89700f5d21618c7c65ff012f2702c1f93f48ebffffaf179d237da",
+      "gz": {
+        "size": 5506
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/radio/pack.json",
+      "size": 986,
+      "sha256": "6048a0f29809f4108137dd7647d015e7920151f4f248a96da3f03ae864855868",
+      "gz": {
+        "size": 464
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/OFL-LICENSES.txt",
+      "size": 729,
+      "sha256": "f49b74002f3cc511d0e9538a1855ebfea7e274b3f4cab525df6740e140607fed",
+      "gz": {
+        "size": 495
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/fonts/GeistMono-OFL.txt",
+      "size": 4386,
+      "sha256": "12830b8bb762f75e155cd65e82e68169de596bd32a424ce084e2e84075a77fc4",
+      "gz": {
+        "size": 1976
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/fonts/GeistMono-Subset.woff2",
+      "size": 11888,
+      "sha256": "f8ee682f981cbf1e6412c587e413f3422f069a62924eee4e5cb895067f3d6839"
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/fonts/GlassKai-Subset.woff2",
+      "size": 629920,
+      "sha256": "338ef490c42fdd1bc74e47c7b9f94b8da143d460b1246672eee4539938a5e811"
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/fonts/Yozai-OFL.txt",
+      "size": 4497,
+      "sha256": "86b3a0b5162848503241d80ea9a309a6459690ba7dc547940758a6a689a53b02",
+      "gz": {
+        "size": 2038
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/img/monk-window.svg",
+      "size": 27304,
+      "sha256": "84eeb1db176930ef9bb4c9e8093de3a267eb3883e2ca78076c204b430319ac0e",
+      "gz": {
+        "size": 20182
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/img/pane-amber.svg",
+      "size": 831,
+      "sha256": "2ee3da68ce1d820fd7588350a33cec273b3f9fc34215f551f60edbea0b12163b",
+      "gz": {
+        "size": 329
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/img/pane-cobalt.svg",
+      "size": 1494,
+      "sha256": "c0ce1a6a367088789b3dd95e6b6e780082b383a92c6c9c90afc22efc64716525",
+      "gz": {
+        "size": 442
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/img/pane-ruby.svg",
+      "size": 1193,
+      "sha256": "933090cae87414b54db69294f39bdd55ff864684421d7c8393e7b8588041cc5a",
+      "gz": {
+        "size": 391
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/img/rose-emblem.svg",
+      "size": 7266,
+      "sha256": "5ead4993d76c79631446701e7b00f83adb86b7e752572dc5630c2773ed23be45",
+      "gz": {
+        "size": 5181
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/pack.css",
+      "size": 44632,
+      "sha256": "b8c6f0b842d924510d6f7a4f827e78234d06f24064fc29374c2a30f3757d3b60",
+      "gz": {
+        "size": 6701
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/stained-glass/pack.json",
+      "size": 1178,
+      "sha256": "9bff71bb8ea2c31c5e9f090df941a2a041dd9c14f25eba6bc633dc63ef401587",
+      "gz": {
+        "size": 514
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/fonts/BlackSugarPlumCandy-Bold-subset_CC.woff2",
+      "size": 200180,
+      "sha256": "f55faa47b6c0bdabea6f70b717d4ce5f224768c51699e181f7803f39f5add2fd"
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/fonts/BlackSugarPlumCandy-OFL.txt",
+      "size": 4608,
+      "sha256": "bd529458197177935d8b4a36d6ba5a0a35fb4b7863fcb3b3bc2af5129ada6ff8",
+      "gz": {
+        "size": 2080
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/fonts/ZCOOLKuaiLe-OFL.txt",
+      "size": 4398,
+      "sha256": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+      "gz": {
+        "size": 1979
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/fonts/ZCOOLKuaiLe-subset_CC.woff2",
+      "size": 11060,
+      "sha256": "d1d3343a48a623c5e13c2d048fd8dc1b01c6c4d24da9ae3c92cd37d49fa8eb0f"
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/img/kraft_CC.webp",
+      "size": 11396,
+      "sha256": "63d68ccb4c25a8d068063f7ed033b4e60479673a521499a06b10d90a6e826666"
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/img/monk_divine_CC.webp",
+      "size": 71416,
+      "sha256": "eda6eaa8925da3a3bec9d3a68292a8288ad29e2bcde9b92b1945d166538166b5"
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/img/monk_guide_CC.webp",
+      "size": 58188,
+      "sha256": "d34dbe290c334344f0d007c979a9df3ffb0c47e76ad113124a74fffcb8d3bc63"
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/img/monk_peek_CC.webp",
+      "size": 54834,
+      "sha256": "6845bcec8aaf19b50291fd0755fc76ed0020aebc29806953064b120a0a6e2af9"
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/img/monk_think_CC.webp",
+      "size": 43524,
+      "sha256": "a3a58202de041c7b28ee103ed7535b32029073a2351aa0b81a3a7afe0eee4189"
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/pack.css",
+      "size": 640339,
+      "sha256": "26daf992db7e84e3a68edd99fe910cfc67f82f664cbd2e3e2c14302ff70e5533",
+      "gz": {
+        "size": 38126
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/sticker/pack.json",
+      "size": 1153,
+      "sha256": "5e712d7387af3e3cf69375eb9456321559a56f91dc89c0de0ef23aca316a23a6",
+      "gz": {
+        "size": 500
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/fonts/NotoSerifCJK-OFL.txt",
+      "size": 4346,
+      "sha256": "d22243fd15a67de5bf63ddb77bd5d3443ae542970f878fc9008f2be7104320d7",
+      "gz": {
+        "size": 1961
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/fonts/NotoSerifSC-Black-subset.woff2",
+      "size": 291516,
+      "sha256": "91a345e0b84fd0ed847996400d26ff23daa221c670165e21600db2304e7d5a00"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/brand.webp",
+      "size": 26282,
+      "sha256": "36ffd440f474a240c738440c0a7f9ba5fd591b113ad9b08cf7e0117a11637321"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/desk.webp",
+      "size": 62690,
+      "sha256": "a0cd670b24efea3699a6c8b436fe68da79a6842138ca5cd985555106706c4044"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/paper.webp",
+      "size": 122158,
+      "sha256": "5ada26cd8fa3846051ed0b6380862fc8d030b74754e8740cf6e06b98b1d0c53c"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-btn.webp",
+      "size": 2732,
+      "sha256": "9c817c9eeb4c8f3a8475f50fc835476330bf651095f9146199fe84d5dfdaf29f"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-cats.png",
+      "size": 6361,
+      "sha256": "d27596fd677698fdc1728637358b7cae12c43a47f22b4f7418143ab88f6a62e7"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-looks.png",
+      "size": 5707,
+      "sha256": "2712e6a9c2ff2e7e9862e180b8d0632102ef4449eb5eca8a157ed5449274d5bd"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-mods.png",
+      "size": 5578,
+      "sha256": "e872766678dbc84c92c32e5a08cd6df631cec13847cde734f198a6d988e4a4e0"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-numeric.png",
+      "size": 7144,
+      "sha256": "eaa4aa3068e23f783ed7324629a6e93222b037122fd4b610902673f80cbe40c2"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-plans.png",
+      "size": 6297,
+      "sha256": "a4e45ff370591290f72b079e3594dafb4f8de63c602d157d3f0373e24578c8cf"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-prices.png",
+      "size": 5777,
+      "sha256": "427d5fa9ac8cfe902e53ffbf754e713a14510ecb8a83390c1fd012984a86f586"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-rewards.png",
+      "size": 5932,
+      "sha256": "cb48a50ab37468019add78f16ef55409ac371469f7c754c6a2655bf1f214cce6"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-search.png",
+      "size": 6313,
+      "sha256": "b86530711e70926de5296f8c6230d968b9f3bd4b6760282d18ef5749c27db9d7"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-sound.png",
+      "size": 5201,
+      "sha256": "2f8ac0a715ce36284383c56c0cf1f7e6f939e9c4776ce8b760da56a059bbfb1e"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-stars.png",
+      "size": 5363,
+      "sha256": "b3b59ce01621a4df2b77b70122283de39b8ca975f3c65f2a4d3198895113b82c"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-tune.png",
+      "size": 5995,
+      "sha256": "abac239a9d5e851574e78d57f569ff0d70dfa59bd0dcd28e602f50617aac39c0"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/seal-use.png",
+      "size": 4969,
+      "sha256": "2ad580edb13f8bd40df60d0717384dec96f2dd0521138b7de028a1d56156d576"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/img/wood.webp",
+      "size": 103842,
+      "sha256": "7cb2f91a314f53ac4c62221758e7a81d574a0bbd64ac79610fc3d8459f8cb38c"
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/pack.css",
+      "size": 52835,
+      "sha256": "1c0a8e405ce07acdd5814e5b960f5fc3335b765fe8ac16728e379d0c9a4525b9",
+      "gz": {
+        "size": 8026
+      }
+    },
+    {
+      "rel": "wwwroot/appearance/wuseng/pack.json",
+      "size": 899,
+      "sha256": "c0364062d58a4ef5960347e9dd5351b91b49121e07df91df05f317ed909bc52a",
+      "gz": {
+        "size": 452
+      }
+    },
+    {
+      "rel": "wwwroot/assets/community/docs-guide-qr.png",
+      "size": 201369,
+      "sha256": "2ec1410c51bff2a2a979c1a92b02a9141d16468437a57815bad29f5bbf2ac3da"
+    },
+    {
+      "rel": "wwwroot/assets/community/qq-group-qr.jpg",
+      "size": 67988,
+      "sha256": "e8a9394de3ed961b71377897521db8e5fe70e309feead7ea46a404de9273e6ee",
+      "gz": {
+        "size": 66751
+      }
+    },
+    {
+      "rel": "wwwroot/assets/community/wechat-group-qr.png",
+      "size": 258095,
+      "sha256": "ce4ffd91d855c20da65a3f0a8d8b8505f6e5a4b88d86c45c625762b596f0d5a4"
+    },
+    {
+      "rel": "wwwroot/assets/fonts/JetBrainsMono-OFL.txt",
+      "size": 4399,
+      "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697",
+      "gz": {
+        "size": 1967
+      }
+    },
+    {
+      "rel": "wwwroot/assets/fonts/JetBrainsMono-Regular.ttf",
+      "size": 114904,
+      "sha256": "b6b1ff4ddefe36d7f2a6174e1d001cab374e594519ee9049af028d577b64c5f5",
+      "gz": {
+        "size": 54184
+      }
+    },
+    {
+      "rel": "wwwroot/assets/fonts/NotoSansMonoCJKsc-OFL.txt",
+      "size": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "gz": {
+        "size": 1929
+      }
+    },
+    {
+      "rel": "wwwroot/assets/fonts/NotoSansMonoCJKsc-Regular.subset.woff2",
+      "size": 3162096,
+      "sha256": "48c9bdae8ead929df59272934dac6e5110dfbbbb381b27a6533a443dbd2f14db"
+    },
+    {
+      "rel": "wwwroot/assets/fonts/NotoSansSC-OFL.txt",
+      "size": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "gz": {
+        "size": 1972
+      }
+    },
+    {
+      "rel": "wwwroot/assets/fonts/NotoSansSC-Variable.subset.woff2",
+      "size": 2385464,
+      "sha256": "480feeea1c8e3705a60ba6d21398d0a4dd012e22acd14f303fcdd71cc921ec16"
+    },
+    {
+      "rel": "wwwroot/assets/qiandao-logo.png",
+      "size": 5524,
+      "sha256": "65ec19fb581eba198236a86127beb471643e7469e0a39a57697021ef65735de4"
+    },
+    {
+      "rel": "wwwroot/assets/waystone.webp",
+      "size": 91432,
+      "sha256": "a72ea9c9708e681dc8a66319d71171d78f9db2341d788f1204c56cc42fbde83a"
+    },
+    {
+      "rel": "wwwroot/brand.js",
+      "size": 130,
+      "sha256": "63698cc98f9bff43d98a579414b829f34d4aa52b1a9214c69c5d4f38090f35d4"
+    },
+    {
+      "rel": "wwwroot/core.js",
+      "size": 46878,
+      "sha256": "baa4171eb4be888c3168eecdca574e41c5d08ed3fac6a6bcd2a7eb14e63596be",
+      "gz": {
+        "size": 14997
+      }
+    },
+    {
+      "rel": "wwwroot/data/catalogue-v04.js",
+      "size": 1083674,
+      "sha256": "79ad73b3ab15e53b97439aa038cdc9f1d5091da2bc84411363aebda08ec72847",
+      "gz": {
+        "size": 77869
+      }
+    },
+    {
+      "rel": "wwwroot/data/gear-v08.js",
+      "size": 673310,
+      "sha256": "802bccc2650cffff26d8f21089f76f115d7ab7035a85aace93ab818f856f793a",
+      "gz": {
+        "size": 182656
+      }
+    },
+    {
+      "rel": "wwwroot/data/jewels-v05.js",
+      "size": 489912,
+      "sha256": "54b10ba334954f0e1c0c1c49e4bd63fc3b64624d0cc5d1b6e12dcb1e78f42e5f",
+      "gz": {
+        "size": 34427
+      }
+    },
+    {
+      "rel": "wwwroot/data/pack.js",
+      "size": 1286,
+      "sha256": "1123c0b801d8df50738976a3aedbc5440ff5d44af75fffe05e026bd871d0a768",
+      "gz": {
+        "size": 962
+      }
+    },
+    {
+      "rel": "wwwroot/experience.css",
+      "size": 6053,
+      "sha256": "4dddf2004655c1cbaf1716975f086017d5f57c66cf7cc216e80b649f1b625821",
+      "gz": {
+        "size": 2117
+      }
+    },
+    {
+      "rel": "wwwroot/experience.js",
+      "size": 14830,
+      "sha256": "0aca32f86a66033ea845e2128e9f813d4ef4ac0a43cb026b102ef40e5d0430be",
+      "gz": {
+        "size": 5645
+      }
+    },
+    {
+      "rel": "wwwroot/filter/assets/ground-dark.webp",
+      "size": 186322,
+      "sha256": "bf4d7eccc666c97d4c13a6a654e2d543772cd810593f0bac9dc74df898bd2b8a"
+    },
+    {
+      "rel": "wwwroot/filter/assets/ground-light.webp",
+      "size": 354412,
+      "sha256": "8ef0637075528e19f89b6bc08413576e6b6ca0028b80b56fb916143ebf67a404"
+    },
+    {
+      "rel": "wwwroot/filter/assets/ground-mid.webp",
+      "size": 288040,
+      "sha256": "b0d1cda2d81ff94c12bc37beb22f521496de35aca51c333ebba1a68183607464"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/vaal_sunlit_hero_AG.webp",
+      "size": 340770,
+      "sha256": "a1c11a53c25e6af0c82ac510bf1e5dc9169643a49981c120c60105ece40fda75"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/vaal_sunlit_tile_AG.webp",
+      "size": 51028,
+      "sha256": "65f8a131da9154483f5572363fa805edab0fbb8cc02b21e4d62c755c2a963cae"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/棕土_CC.webp",
+      "size": 292638,
+      "sha256": "508e60c2d5ef781092e59436e8652f9b5b1df7640492b09d83fed232bbeac64f"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/白沙草丛_CC.webp",
+      "size": 268944,
+      "sha256": "afbc64e296713c3be8ec8d6c43b9bc3efcc4cdefd50a9dbe4590dd069abbe65c"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/白沙青苔_CC.webp",
+      "size": 353064,
+      "sha256": "7b6f276b53426cc3dacae98adef2ea98ca20f6b506a452ee09d68e1467c88170"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/白沙高草_CC.webp",
+      "size": 328694,
+      "sha256": "dc19da8cde2139f354871706f18ec77e82f6c397e4c9985dfe1f163e5c2c97af"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/红沙_CC.webp",
+      "size": 404534,
+      "sha256": "1f51ecd10b9dcdc35ae6bca6026635f5612917a5aaef4c14f01a25820fb22880"
+    },
+    {
+      "rel": "wwwroot/filter/assets/grounds/红沙二_CC.webp",
+      "size": 453868,
+      "sha256": "413e1a039180b81c65913f47c6f47e68f2dd575e680915bf5a0da911363b471c"
+    },
+    {
+      "rel": "wwwroot/filter/assets/来源.txt",
+      "size": 450,
+      "sha256": "63d77b20576512545a0651286e0e919de40e8865026e71b4e82f23a8be87673e",
+      "gz": {
+        "size": 399
+      }
+    },
+    {
+      "rel": "wwwroot/filter/compile.browser.js",
+      "size": 404459,
+      "sha256": "d29dd9ef61fb862c9b57d2b5f3b04ec823850d9b93ddcf9debb9773d74eacbe4",
+      "gz": {
+        "size": 123503
+      }
+    },
+    {
+      "rel": "wwwroot/filter/data/hws-data.js",
+      "size": 3312175,
+      "sha256": "47616556d86bd7525c81ff3ac668b09f4f6ee77790471248746b2c786eee3cd5",
+      "gz": {
+        "size": 383960
+      }
+    },
+    {
+      "rel": "wwwroot/filter/data/price-patch-config.json",
+      "size": 2735,
+      "sha256": "71ff12d0d95e51ea2ab5c8a37542a400577b1fbcbcbda01faf3a152505d8090c",
+      "gz": {
+        "size": 1478
+      }
+    },
+    {
+      "rel": "wwwroot/filter/data/samples.js",
+      "size": 5337,
+      "sha256": "9a5957bc836f38a0109175518bf146860a123cdf66acb05625a69c2db76ae885",
+      "gz": {
+        "size": 2387
+      }
+    },
+    {
+      "rel": "wwwroot/filter/diy.css",
+      "size": 59544,
+      "sha256": "d76d66056f96ad4fa8c1ea76ac056155f7919243aa889f4c357ea99f3ea592dc",
+      "gz": {
+        "size": 12207
+      }
+    },
+    {
+      "rel": "wwwroot/filter/diy.js",
+      "size": 148706,
+      "sha256": "03dddaabfe32e00e8af457a848d928d95e9cbe3e419d60f9826fe0446c622cb4",
+      "gz": {
+        "size": 49595
+      }
+    },
+    {
+      "rel": "wwwroot/filter/filter.css",
+      "size": 54537,
+      "sha256": "86b1b35e9af4eaee15d810e34560c88f087f9d2297d86b9f96a925f3d8816c9b",
+      "gz": {
+        "size": 13437
+      }
+    },
+    {
+      "rel": "wwwroot/filter/importer.js",
+      "size": 38494,
+      "sha256": "56138361264586774448c5181241d155b9c1368712ee0cfa30326c40f12e2ce6",
+      "gz": {
+        "size": 11682
+      }
+    },
+    {
+      "rel": "wwwroot/filter/page.js",
+      "size": 308329,
+      "sha256": "61a0c7edc0a5e909f27fb1a40831825bbd1a9fd195801b441a99d5c3225af5d5",
+      "gz": {
+        "size": 115458
+      }
+    },
+    {
+      "rel": "wwwroot/filter/price-patch-confirm.js",
+      "size": 6816,
+      "sha256": "d28bf051b80add96e9cdeacdcc38c4e0c4e8f649c943eed294c281aa6ccadfe1",
+      "gz": {
+        "size": 3039
+      }
+    },
+    {
+      "rel": "wwwroot/filter/price-patch-labels.js",
+      "size": 4385,
+      "sha256": "db0bcd522fc987f8a8a2d010cc14e872dd76dcc6df26ae03aa781e6334569875",
+      "gz": {
+        "size": 2073
+      }
+    },
+    {
+      "rel": "wwwroot/filter/pricecheck.js",
+      "size": 10090,
+      "sha256": "e59a5cb9052ddd332a00d0b3f47dfff8662f8b06edaa31c337854b6c1899cc28",
+      "gz": {
+        "size": 5070
+      }
+    },
+    {
+      "rel": "wwwroot/filter/prices.js",
+      "size": 25908,
+      "sha256": "113cd6c799b1fe974a795d0b0a505e3e79dc6b2bc07788b5b89fea2d8894ec63",
+      "gz": {
+        "size": 9648
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sim.js",
+      "size": 9044,
+      "sha256": "3300ab7d686af70bf10b3254607c211e7a4870f3b3895e4dfd8a164999e47d59",
+      "gz": {
+        "size": 4267
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/coin_t0.mp3",
+      "size": 16173,
+      "sha256": "f69811e3e91408155dd6f9ae65ec38a6e20a2afd291a375c57f96697749fa78c",
+      "gz": {
+        "size": 15408
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/coin_t1.mp3",
+      "size": 12141,
+      "sha256": "3e066709be1de3f64350db67f66706a8d170e976a8d6219bd475ba64d6b44955",
+      "gz": {
+        "size": 11364
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/coin_t2.mp3",
+      "size": 8109,
+      "sha256": "5da25226fb6335010bcaca96a83a0a6eaacd56a10c447a6a2c96a6ff649e1fba",
+      "gz": {
+        "size": 7553
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/coin_t3.mp3",
+      "size": 6381,
+      "sha256": "9e227fbbfe1eea3fb5684f88a34a3b26757c859afe36f3fe31e5758eef870880",
+      "gz": {
+        "size": 5601
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/coin_t4.mp3",
+      "size": 5229,
+      "sha256": "d870693c6621a0f72f3faa92178aa417e69c392862c20df4e852f1b3ad44e28e",
+      "gz": {
+        "size": 4445
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/crystal_t0.mp3",
+      "size": 16749,
+      "sha256": "8f5c0d01ec5dc5640a844f4320e0ea68a67044feeb2145da5a056ac9753b14fd",
+      "gz": {
+        "size": 15755
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/crystal_t1.mp3",
+      "size": 12717,
+      "sha256": "6fa9e98d00bdfaabfee990b03666fabb059cff72fb295878f9b9316f131a2db1",
+      "gz": {
+        "size": 11684
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/crystal_t2.mp3",
+      "size": 8685,
+      "sha256": "06dbb6bb80e69a18c75e9c80de46caf460e0476518d020fc1ec6da5b07ecd5e9",
+      "gz": {
+        "size": 7648
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/crystal_t3.mp3",
+      "size": 6381,
+      "sha256": "8975fc7507fecdb610ce50bed0b6745c2f48eac835f49a43bec8c930e584a490",
+      "gz": {
+        "size": 5830
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/crystal_t4.mp3",
+      "size": 4653,
+      "sha256": "5b5bdedd1c8a01c7b67027ff98358fa093733a6505536ce813934d7ff3873913",
+      "gz": {
+        "size": 3879
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/glass_t0.mp3",
+      "size": 16173,
+      "sha256": "ed6983511082b70aeb4148cd7acb409ca6d874ecd8ad81dff20d52d7635975cb",
+      "gz": {
+        "size": 15126
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/glass_t1.mp3",
+      "size": 12717,
+      "sha256": "9eced43e02b7bf6cdc5f5e8856907975a224e3c66c329471618807d3688a5f6a",
+      "gz": {
+        "size": 11666
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/glass_t2.mp3",
+      "size": 8685,
+      "sha256": "48a09be2af89555b8f3519682f779f996e19dcad2345ad57d615914c5fcc1b8b",
+      "gz": {
+        "size": 7614
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/glass_t3.mp3",
+      "size": 6381,
+      "sha256": "f957ef531ed9ce04dd8be482847ed827460439c85ae5afd631633952730def2f",
+      "gz": {
+        "size": 5575
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/glass_t4.mp3",
+      "size": 4653,
+      "sha256": "80f78ca3a6e13d09c7c3b0f2818c620357680fdecc8b92219cdbfe21a2a18cd3",
+      "gz": {
+        "size": 3626
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/jewel_t0.mp3",
+      "size": 17325,
+      "sha256": "a5e00791c973e15612874a40b99d79234988d663fa1564e41bc78df79fe55090",
+      "gz": {
+        "size": 16039
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/jewel_t1.mp3",
+      "size": 12717,
+      "sha256": "1baf53dd9309b5443c7be5e772e84202500ccbff4a9ab7533dac7f2ab11e4882",
+      "gz": {
+        "size": 11678
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/jewel_t2.mp3",
+      "size": 8685,
+      "sha256": "b01f2e5c92557fd7559235c1678c2e0243ff1374218a6afadf65c45f094612d8",
+      "gz": {
+        "size": 7493
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/jewel_t3.mp3",
+      "size": 6381,
+      "sha256": "fec103c01dade899d548f8f4c38b21455fc898e18ccf88d627b583475c09751b",
+      "gz": {
+        "size": 5187
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/jewel_t4.mp3",
+      "size": 4653,
+      "sha256": "0c2e9e209ca8f78843256afeac4d016251b9413d3863ab28c9a2e666b8957049",
+      "gz": {
+        "size": 3652
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/metal_t0.mp3",
+      "size": 18477,
+      "sha256": "92ed6eca82f3a7f7554ffc4ea7bd988721a5f944bf47c55c5c4c1c8cb948ada3",
+      "gz": {
+        "size": 17461
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/metal_t1.mp3",
+      "size": 13869,
+      "sha256": "5a1c749e4ecc42d3ff4712f6a7f69f2c6568546dbe848eba25dc391a6cd6403d",
+      "gz": {
+        "size": 12858
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/metal_t2.mp3",
+      "size": 9261,
+      "sha256": "fe9531327784f0abf986d7fbd2578670639b4ed7c7345a3861e40792312dd7af",
+      "gz": {
+        "size": 8211
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/metal_t3.mp3",
+      "size": 6957,
+      "sha256": "90cfa368c222a9a5f8c296818a6851b8a4b229e2ee9ef7b0b5819c8c62b683cf",
+      "gz": {
+        "size": 5877
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/metal_t4.mp3",
+      "size": 4653,
+      "sha256": "64632af6b62f34240da6c73191361398079b1a7ca48c257141e73a9f09fba7c3",
+      "gz": {
+        "size": 3852
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/orb_t0.mp3",
+      "size": 20205,
+      "sha256": "c7237925c608ec147b04d3cbcfcf407b1d900f17d85a83963fc1d32f58de2e5e",
+      "gz": {
+        "size": 18981
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/orb_t1.mp3",
+      "size": 13869,
+      "sha256": "d3d6fbcb9109a77293037a6a84e44ca8cfdb6da8d432f68cbe5fe430e497f377",
+      "gz": {
+        "size": 13120
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/orb_t2.mp3",
+      "size": 9261,
+      "sha256": "18171a5531b1e208f21ebc1b80e3d6cf46fe0f72b503aca902c0c964357c2454",
+      "gz": {
+        "size": 8427
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/orb_t3.mp3",
+      "size": 6957,
+      "sha256": "296df0f793276368436cb70d906d3bc3613870aa6021a47f466953564c7cc1ca",
+      "gz": {
+        "size": 5928
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/orb_t4.mp3",
+      "size": 4653,
+      "sha256": "fb1aa2a194eb7abeee494523e127e3b9d1718211e9c24b3d36a3979786bcf95d",
+      "gz": {
+        "size": 3884
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/slate_t0.mp3",
+      "size": 17901,
+      "sha256": "14c29868a5f1cd2cbac74d150ffd9658460b2b3ee8b0f1613219eead96cd959d",
+      "gz": {
+        "size": 17143
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/slate_t1.mp3",
+      "size": 13869,
+      "sha256": "24f7bc320abded874cfff4217a35b6b229adc6395a9ff5a13455c7d86222fb02",
+      "gz": {
+        "size": 12790
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/slate_t2.mp3",
+      "size": 9261,
+      "sha256": "49b31290d46bfefdf704bcc254d1308e688e9a051301975e37f3d6fc58086c61",
+      "gz": {
+        "size": 8164
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/slate_t3.mp3",
+      "size": 6381,
+      "sha256": "5978b3d16af9a7051037d7991be474715c4f078ce93be3ec36f1669ccfd17591",
+      "gz": {
+        "size": 5821
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/slate_t4.mp3",
+      "size": 4653,
+      "sha256": "cb0d44a926834317d48d9a48fa77f74ae053821f7327b214629cc98d905bb323",
+      "gz": {
+        "size": 3815
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/stone_t0.mp3",
+      "size": 16749,
+      "sha256": "e5956d4a54621a6e3bf479ab90d6ddf82cd98d91c85f4f00fce2327294822fd1",
+      "gz": {
+        "size": 15760
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/stone_t1.mp3",
+      "size": 12717,
+      "sha256": "6910a6822496fe31abb56450af92257ddbfafc3b9472e834ac8d3a49d0956c35",
+      "gz": {
+        "size": 11946
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/stone_t2.mp3",
+      "size": 8685,
+      "sha256": "0620d5919547b84b962352f0078919e3e8bbc3b7852f0c30520765ab34a45926",
+      "gz": {
+        "size": 7318
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/stone_t3.mp3",
+      "size": 6381,
+      "sha256": "d3dfd15e21b0943c2f17dcd7fc2236b40ff9826026da511cb641d40f34c5cf31",
+      "gz": {
+        "size": 5217
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_8bit/stone_t4.mp3",
+      "size": 4653,
+      "sha256": "b77fd6b50208d40db53f7e971af35c7f2e8a6d4d346f0511cb991c3c7065ff63",
+      "gz": {
+        "size": 3605
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/coin_t0.mp3",
+      "size": 82989,
+      "sha256": "c3ed7732d175a6ba6695982579975fe9d86b150b67c97c2f32767cae910e170f",
+      "gz": {
+        "size": 81359
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/coin_t1.mp3",
+      "size": 31149,
+      "sha256": "4b7dcb413fe66cc33358baadc5dac1b889f06e3d8d9413bbec79b2f3e96060d8",
+      "gz": {
+        "size": 29840
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/coin_t2.mp3",
+      "size": 19629,
+      "sha256": "ecd9ddcf37e6495bc830651350fb2e1ef40ba4067936c0303698d7475635565b",
+      "gz": {
+        "size": 18380
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/coin_t3.mp3",
+      "size": 12141,
+      "sha256": "30f02e15f288a6a59f4b3cc96e987dbb153b5526a2b20a6d1306fae9cd39be41",
+      "gz": {
+        "size": 10853
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/coin_t4.mp3",
+      "size": 11565,
+      "sha256": "66c46f1012e8664c606947c07f392b237b9c72b22e07de0d6227d097da4af047",
+      "gz": {
+        "size": 10618
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/crystal_t0.mp3",
+      "size": 82989,
+      "sha256": "17ae49d54cce056c3686aa7f937ab850edf6bc6cbbc98a35cd15995803d825b7",
+      "gz": {
+        "size": 80329
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/crystal_t1.mp3",
+      "size": 81837,
+      "sha256": "191d5b32ea1f2763b48cdd9e5846da9c547a12e3e0ddea43baa8718927e6be9e",
+      "gz": {
+        "size": 80004
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/crystal_t2.mp3",
+      "size": 75501,
+      "sha256": "6b1fd03566f5cae8d1d5fed70f156d38df903b9ad87b4257bd253fd63775a329",
+      "gz": {
+        "size": 73872
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/crystal_t3.mp3",
+      "size": 45549,
+      "sha256": "43c7ff307ced1f54293518b0aa0a302c3a8bdb5516c5d69e98f5bd2a9e382179",
+      "gz": {
+        "size": 44087
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/crystal_t4.mp3",
+      "size": 34605,
+      "sha256": "ee0aded0a5f48093826bfa6820213a36a0fa0f0ea655df72cf830fbf31d7b7b9",
+      "gz": {
+        "size": 33589
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/glass_t0.mp3",
+      "size": 82989,
+      "sha256": "c7a4c759e3ebee6aa61a2e8b5a9d1e9bbacfd9fb2393acc69edb161977c94476",
+      "gz": {
+        "size": 80228
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/glass_t1.mp3",
+      "size": 34605,
+      "sha256": "6fa4c5bbbf569d5143ed7a9680bcb05ae2df5c3fac3e6e8553908e3f2c78d6e4",
+      "gz": {
+        "size": 33096
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/glass_t2.mp3",
+      "size": 25965,
+      "sha256": "9871ac539d614a44df1624c1fde3b5d3cfaccf5cdd26ddb908c823ae2eb18b02",
+      "gz": {
+        "size": 24722
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/glass_t3.mp3",
+      "size": 15597,
+      "sha256": "e337dcf8f5ca1fd9e4bd761334e3a2d7f846b6059968be02f8fcdca8f2836b25",
+      "gz": {
+        "size": 14291
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/glass_t4.mp3",
+      "size": 11565,
+      "sha256": "7a884af55564a7675d86f606e3992288a5e8256d429030bcd7a5e4b67538d0d4",
+      "gz": {
+        "size": 10513
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/jewel_t0.mp3",
+      "size": 82989,
+      "sha256": "9ff31f9059e9da5a5d95a83df0df6c508f1af612d25609ba287f5891091e6119",
+      "gz": {
+        "size": 79906
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/jewel_t1.mp3",
+      "size": 81837,
+      "sha256": "03393bdea9e2971619357e485d3da7267e98745efd184faf0b3d88b16138035e",
+      "gz": {
+        "size": 79874
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/jewel_t2.mp3",
+      "size": 80685,
+      "sha256": "b922c764dbeb6d97381eb6ab0b2a4f286e0ae4da0f07be6a288a62e9b3c31b72",
+      "gz": {
+        "size": 78803
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/jewel_t3.mp3",
+      "size": 57645,
+      "sha256": "4554dca743f6852fc7ac7fb5e3ec81a258e290a5c764091d11b6b2bf8553a697",
+      "gz": {
+        "size": 56483
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/jewel_t4.mp3",
+      "size": 43821,
+      "sha256": "4f4a48af944e1060c8cbfebbf96dea9e4870411de223d72d9e403ae30a7e6a9a",
+      "gz": {
+        "size": 42561
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/metal_t0.mp3",
+      "size": 82989,
+      "sha256": "0849a4fc27eea71a97e1ef1bccf4166ceec9ebaba2caaed6062165681c0394a7",
+      "gz": {
+        "size": 80195
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/metal_t1.mp3",
+      "size": 57645,
+      "sha256": "9ec53871eb83f533a7286e3cab7676575b8fe7be65bf62e0955d0d0ebb9145db",
+      "gz": {
+        "size": 56300
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/metal_t2.mp3",
+      "size": 50157,
+      "sha256": "ec08224f5dba3adcd363a88005c0302029133322ef2bfa93641bdf5a26e80e0e",
+      "gz": {
+        "size": 47612
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/metal_t3.mp3",
+      "size": 28269,
+      "sha256": "b692c4e87201cac3035540ea5ebaa64b009ae203391f4dfeec9917a55dd3e638",
+      "gz": {
+        "size": 26890
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/metal_t4.mp3",
+      "size": 22509,
+      "sha256": "8c921e06bb3fe6b543150a6ab58df4fd66ad421f81c1fdc5f7df3defbb6a0ca8",
+      "gz": {
+        "size": 20658
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/orb_t0.mp3",
+      "size": 78957,
+      "sha256": "aaddc06adac5ec11ae4af585adf094b21532a3f4f6c72597a8cd8c24e711d78d",
+      "gz": {
+        "size": 76603
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/orb_t1.mp3",
+      "size": 46125,
+      "sha256": "a1d95117ffa12390941fb3392aed64fd6b95fa6b45a85e77bcc883f35b2840d2",
+      "gz": {
+        "size": 44762
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/orb_t2.mp3",
+      "size": 16749,
+      "sha256": "a3c705127402e3a5f67a0b45fbc0a78202ad644cc5ada5a5da1ba7fcf84b877d",
+      "gz": {
+        "size": 15376
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/orb_t3.mp3",
+      "size": 10989,
+      "sha256": "3c973fe7d28780f8059c06a3750bfec3e14cfcd56086aa8dfd738e204922e515",
+      "gz": {
+        "size": 9924
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/orb_t4.mp3",
+      "size": 8685,
+      "sha256": "459c3c1bcdd1070182f42974b1da7f034ad98ef2e416cb70eeb2263b6003b369",
+      "gz": {
+        "size": 7438
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/slab_t0.mp3",
+      "size": 82989,
+      "sha256": "646951692daa0305460fa3d682635c14767aaa615ba4414f490aef5042597ca0",
+      "gz": {
+        "size": 80181
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/slab_t1.mp3",
+      "size": 20781,
+      "sha256": "5fbcbd7428cde1ff3d86cd85486afd31add2e000c33c5a36866ac36c9bd75f7d",
+      "gz": {
+        "size": 19806
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/slab_t2.mp3",
+      "size": 15021,
+      "sha256": "5329acadfec6ab7c751dda5f208b10a0e3346281883e46b98d164627f5d43305",
+      "gz": {
+        "size": 13717
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/slab_t3.mp3",
+      "size": 9837,
+      "sha256": "55322201eaedf039c369ae45a91002d21fa86a52e7ffeefaea46f71eb42424e4",
+      "gz": {
+        "size": 8584
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/slab_t4.mp3",
+      "size": 7533,
+      "sha256": "8470801f00f8b313460877712031349c57b29bdcead450359b6d208bfd03c72e",
+      "gz": {
+        "size": 6455
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/stone_t0.mp3",
+      "size": 82989,
+      "sha256": "f0695a3a4ea14c0612423754bd0de5ca626248b0bf2fb5419fc25d477e3005a3",
+      "gz": {
+        "size": 79892
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/stone_t1.mp3",
+      "size": 20781,
+      "sha256": "af61f0b1769a77539b5c7bf767073b6be350f40866b55cde4ae4a7ae84569f44",
+      "gz": {
+        "size": 19500
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/stone_t2.mp3",
+      "size": 12141,
+      "sha256": "1400c1d6079c5bfe4e9a66c649b0cc95efca76705cd5cb124fdec93aab0ab401",
+      "gz": {
+        "size": 10827
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/stone_t3.mp3",
+      "size": 6381,
+      "sha256": "edb841f42196f267b46aa71e711e89d85602873e0323a705a9a80fbacd445f47",
+      "gz": {
+        "size": 5668
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/hws_drop/stone_t4.mp3",
+      "size": 6381,
+      "sha256": "bdb5dc1ef06ca49aace76657dc2e6c33173600e68fe03b59726e644f7202c507",
+      "gz": {
+        "size": 5785
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/三耀之火.mp3",
+      "size": 21992,
+      "sha256": "d36f9463f8e29a82e4258a76425779331f3b46188240389d5b8bf9f037219386",
+      "gz": {
+        "size": 21048
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/不朽之皮.mp3",
+      "size": 25754,
+      "sha256": "5d69f2525269aa9263b8fa95b41b857e228a1889720ae9f58f204c09b8093586",
+      "gz": {
+        "size": 25269
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/中级符文.mp3",
+      "size": 20739,
+      "sha256": "ed7a9e39fdeba1a323609c5e6eb4cd2ca76ef31c500efb44fb324502a9c5690a",
+      "gz": {
+        "size": 20222
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/任务物品.mp3",
+      "size": 44562,
+      "sha256": "e7bd45e8906408d401328fb630101fee418d4107371487265f01d4b041f5bb6e",
+      "gz": {
+        "size": 43457
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/传奇先驱石板.mp3",
+      "size": 21992,
+      "sha256": "ff6df78ce80c3295fff6d366337b771a55fbb143eb91385c22666287797d9c1c",
+      "gz": {
+        "size": 20836
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/传奇咒符.mp3",
+      "size": 21992,
+      "sha256": "676da23bf1445f847b0d187954a242a581607682f514fa3042c6e148ec4263fd",
+      "gz": {
+        "size": 21060
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/传奇珠宝.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/传奇药剂.mp3",
+      "size": 32023,
+      "sha256": "6d3cece056d3628704a03db0156f7bd560232c88aeb39716e7ce1bceb12ee2af",
+      "gz": {
+        "size": 29471
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/传奇装备.mp3",
+      "size": 21992,
+      "sha256": "88dfcaf5b1a3b3b05e70f3e39e418caf6134494cb510520d3fea3d1859c53a19",
+      "gz": {
+        "size": 21046
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/传奇遗物.mp3",
+      "size": 18231,
+      "sha256": "87dacf0009d7ff7f7b3966229cc95723a6ccb905c510debdd20ff1cfacae1ed1",
+      "gz": {
+        "size": 17358
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/低等工匠石.mp3",
+      "size": 20981,
+      "sha256": "3d74fbd69e50f7cf9b7a909c361c9defb732a9062cf550093211f5fdbb84a5f7",
+      "gz": {
+        "size": 19337
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/低阶精华.mp3",
+      "size": 24500,
+      "sha256": "b3182d2a81e79426ce1d5eaf6f302838a89956c783fdb22ff31dbc742f96c43a",
+      "gz": {
+        "size": 22237
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/催化剂.mp3",
+      "size": 18231,
+      "sha256": "87dacf0009d7ff7f7b3966229cc95723a6ccb905c510debdd20ff1cfacae1ed1",
+      "gz": {
+        "size": 17358
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/先驱石板.mp3",
+      "size": 17604,
+      "sha256": "7471cfcacc09922ddfcff02365ca9c810227d8574fbaaf7bcb816abf0c272845",
+      "gz": {
+        "size": 16618
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/剥离石.mp3",
+      "size": 48945,
+      "sha256": "21b163c53e610fd5d6b76328689fbe218d01f61001f1838eefceed18db549026",
+      "gz": {
+        "size": 25608
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/卓越传奇.mp3",
+      "size": 42715,
+      "sha256": "fd4c817bbb0e5e5c642835f7644f00ac872ddbc1a3e35fa7a1938dd8bef268a3",
+      "gz": {
+        "size": 40808
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/卓越维金.mp3",
+      "size": 20739,
+      "sha256": "6f02ea10cd243b263362858c8ca09cf624c043ec13efae062434ee4e79b01248",
+      "gz": {
+        "size": 20390
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/卓越装备.mp3",
+      "size": 21992,
+      "sha256": "42ce9f0ab30e3cb33aeef3c62e7d77631b1b1cc1d66b8f7311058b936bae27c4",
+      "gz": {
+        "size": 20899
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/卡兰德的魔镜.mp3",
+      "size": 109339,
+      "sha256": "9001f69ad08b2f0c8566ac167eea97c759792509f01e2ac54bf9fa5e47f03133",
+      "gz": {
+        "size": 106734
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/卡古兰宝石.mp3",
+      "size": 23873,
+      "sha256": "82f8e85fdeeda248106414405d51be5c9c17f65a07b38995bcf9eec3b2133bbb",
+      "gz": {
+        "size": 22799
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/原生血石.mp3",
+      "size": 27008,
+      "sha256": "439073b4e97d7262ff95512541706ca903806d345d447a80fd98f309980efe4d",
+      "gz": {
+        "size": 26584
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/双瓦传奇装备.mp3",
+      "size": 28869,
+      "sha256": "c05d69357e3305a7a1b179ce3025837832019cc32cc7bf47a13aa5b23e793bd1",
+      "gz": {
+        "size": 27927
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/双瓦装备.mp3",
+      "size": 22619,
+      "sha256": "26e3c1fcf748d193041e6af63614c9d9c3b79c03a284a695e1d344e15dd88423",
+      "gz": {
+        "size": 22003
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/合金.mp3",
+      "size": 16977,
+      "sha256": "2aa6692bf0d38d5bd2c3e4d2aab7fe340e402edd07d00e9f9853f8d8978252a6",
+      "gz": {
+        "size": 16311
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/君王之铁.mp3",
+      "size": 20112,
+      "sha256": "d2ad49faea72019e52153b22d901fb61b1e70db72c833cedd2b68cf99a766121",
+      "gz": {
+        "size": 19450
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/圆环徽记.mp3",
+      "size": 21992,
+      "sha256": "96eb36e47b7c2ac6b3fbed5944a3530ab0c9c42659515557ead31a0f1a3dc83e",
+      "gz": {
+        "size": 20927
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/圣杯徽记.mp3",
+      "size": 24500,
+      "sha256": "906098b2d8b5b4694abac804191239bf028c572aaf6dfc136969ab96d1467cfc",
+      "gz": {
+        "size": 23820
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/地图.mp3",
+      "size": 16350,
+      "sha256": "8ecc896674c136e7834629adf3b2297f8fecf373953bea1b817b1326e76f878e",
+      "gz": {
+        "size": 14933
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/地图碎片.mp3",
+      "size": 20112,
+      "sha256": "01b384497e2ba53a3c5e0b775735df25c7986c74d43f846d927012a0cac36d84",
+      "gz": {
+        "size": 18127
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/塞维拉血瓶.mp3",
+      "size": 28262,
+      "sha256": "ac2107b6e9a6675af3b1638005530438461c0cddfe00e2d073f9c990825d84ec",
+      "gz": {
+        "size": 27637
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/增幅石.mp3",
+      "size": 24500,
+      "sha256": "33c4ed875231ad3cd499825064c82dedc66b0981e76cf9868f5d728ed59fd01f",
+      "gz": {
+        "size": 23211
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/天神之音.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/太阳徽记.mp3",
+      "size": 20739,
+      "sha256": "54e37485f570aec8e67d00043b192f9a2c674bbf47a0595164cc26e22d112713",
+      "gz": {
+        "size": 19634
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/失落珠宝.mp3",
+      "size": 24500,
+      "sha256": "05b1786e54f52c7d673808eba05716f61201904078c434ff70acf36a49fbeedb",
+      "gz": {
+        "size": 23397
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/奥术师的铭刻.mp3",
+      "size": 26381,
+      "sha256": "3b51398c3084aa270ee79fe317f593bce1db3f67805eea1ca2d29574fd04dccb",
+      "gz": {
+        "size": 25420
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/孕育赠礼.mp3",
+      "size": 20739,
+      "sha256": "c53a46c0831e39819a5b2b18594c71ad45c55f4d0f409ee0912258fe6508d31b",
+      "gz": {
+        "size": 19781
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/完美增幅石.mp3",
+      "size": 28262,
+      "sha256": "dd176c5098859700abfc059088201a0160a3901bb3a689d965d0255f73073d21",
+      "gz": {
+        "size": 27111
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/完美富豪石.mp3",
+      "size": 30770,
+      "sha256": "119378d45368f1f2300928c454721931865af81e4ab79a016f421e39d7984649",
+      "gz": {
+        "size": 29047
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/完美崇高石.mp3",
+      "size": 187504,
+      "sha256": "986a61caa741d746bbfb0f48b7ddbcde5d8289283c63a329c6e34c080f62ffac",
+      "gz": {
+        "size": 185348
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/完美工匠石.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/完美混沌石.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/完美溶剂.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/完美蜕变石.mp3",
+      "size": 28262,
+      "sha256": "ecbe083592cfc60a1519d32fe7f6edce98248fb0dfc08c8cc4c1e58a7ae73eb0",
+      "gz": {
+        "size": 27535
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/宝库钥匙.mp3",
+      "size": 25754,
+      "sha256": "3bae1fad2802557a3ef35fb392fb0747956de62b8ae62e633d67f26ba8c6160e",
+      "gz": {
+        "size": 24377
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/宝石匠的棱镜.mp3",
+      "size": 22619,
+      "sha256": "f0c3e65ceef459c14a558d762c36e199158cff2984a79c69bedce60c0028534a",
+      "gz": {
+        "size": 21725
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/富豪石.mp3",
+      "size": 23873,
+      "sha256": "ddd667a8c91d836abebdcd0bcf3da23d335d1fbc7c69f554e9437edd749376cc",
+      "gz": {
+        "size": 21941
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/崇高石.mp3",
+      "size": 25754,
+      "sha256": "3bae1fad2802557a3ef35fb392fb0747956de62b8ae62e633d67f26ba8c6160e",
+      "gz": {
+        "size": 24377
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/巧匠石.mp3",
+      "size": 26381,
+      "sha256": "3b51398c3084aa270ee79fe317f593bce1db3f67805eea1ca2d29574fd04dccb",
+      "gz": {
+        "size": 25420
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/巨灵之币.mp3",
+      "size": 25754,
+      "sha256": "df8f1143346c74b0674ed54a3efb564062340de69c1c9f4c3c6339141eb56f4e",
+      "gz": {
+        "size": 24655
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/希拉斯印记.mp3",
+      "size": 26381,
+      "sha256": "323985f2ecc5d2d80f4dd633a9050bccb150c13ad440d1f36bfb660555be429c",
+      "gz": {
+        "size": 25554
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/异域铸币.mp3",
+      "size": 23873,
+      "sha256": "c7e94c6b836564b9d39e0f45157dea6557f74f11cb829c03afff78ebed0bb587",
+      "gz": {
+        "size": 21626
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/技能宝石.mp3",
+      "size": 24500,
+      "sha256": "0b42d1c6d05e6c1f9aea408d66c84de85efd65d8c69615f8b0f93a409404f170",
+      "gz": {
+        "size": 22954
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/护甲片.mp3",
+      "size": 26381,
+      "sha256": "3b51398c3084aa270ee79fe317f593bce1db3f67805eea1ca2d29574fd04dccb",
+      "gz": {
+        "size": 25420
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/拟像裂片.mp3",
+      "size": 22619,
+      "sha256": "0e00ba69c8b852045f858c5efa2207e80dcf195425dd228ba34bedbf94827276",
+      "gz": {
+        "size": 21936
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/无愈之皮.mp3",
+      "size": 25754,
+      "sha256": "759b821fba3196e2245a45c339f83d7914c8689e606151a9c86892026415539b",
+      "gz": {
+        "size": 24543
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/星辉矿石.mp3",
+      "size": 26381,
+      "sha256": "ba10eaf38c9e4287ba76b13c5aae7c60e59629a030678ed187c3107ff5e78142",
+      "gz": {
+        "size": 25515
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/普洛斯硬币.mp3",
+      "size": 22619,
+      "sha256": "c9d6be49fd7b35d5a43f9c86f7edcc62e06ba4d94d6ca07d2da63238d099f40f",
+      "gz": {
+        "size": 21629
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/机会石.mp3",
+      "size": 36412,
+      "sha256": "dcc0b62d251457b0754968ee971c4a55f9432fd7ebf55314cd03e1ac5c0a957e",
+      "gz": {
+        "size": 34425
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/永恒之金.mp3",
+      "size": 25127,
+      "sha256": "fe7983b039c0a49771b36894d2c22540c00c1cceded3e5684261800adc38bc4a",
+      "gz": {
+        "size": 23758
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/活动通货.mp3",
+      "size": 18858,
+      "sha256": "802a3af7e9d5fde0d3ce9eb16e10e58a7890b3d25cc2abb852f0ac2bd7c6360d",
+      "gz": {
+        "size": 17955
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/液化通货.mp3",
+      "size": 25754,
+      "sha256": "3bae1fad2802557a3ef35fb392fb0747956de62b8ae62e633d67f26ba8c6160e",
+      "gz": {
+        "size": 24377
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/混沌石.mp3",
+      "size": 16977,
+      "sha256": "4bd3dbf55d0fc63515de353464445b892a8f24fdbae80d15a260ae7cd7faa38c",
+      "gz": {
+        "size": 14666
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/溶剂.mp3",
+      "size": 15723,
+      "sha256": "7bbe6231a30d13b6de186f48724c2859241859a12955a1840e257bd341a8eb7d",
+      "gz": {
+        "size": 14802
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/灵核.mp3",
+      "size": 26381,
+      "sha256": "a939e6837815c428c79cddc4e0b8d26d0340215a45e776329ab2445b0e25103d",
+      "gz": {
+        "size": 25477
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/点金石.mp3",
+      "size": 28262,
+      "sha256": "24518b7d1c4a47b9c2fd8782b48af8466d9b1df38f1b214d4a5ccb611a123d21",
+      "gz": {
+        "size": 26106
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/猩红之皮.mp3",
+      "size": 26381,
+      "sha256": "e6cf5e84a056ccc554eb1bcd6a2544c4ad8c8226e7e13c8606887abdccfb236b",
+      "gz": {
+        "size": 26192
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/玻璃弹珠.mp3",
+      "size": 26381,
+      "sha256": "3b51398c3084aa270ee79fe317f593bce1db3f67805eea1ca2d29574fd04dccb",
+      "gz": {
+        "size": 25420
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/珠宝.mp3",
+      "size": 23873,
+      "sha256": "5ec5c214a43aec643cac9840e76220039befea8e9237b0cb6134e3bd45b13ea2",
+      "gz": {
+        "size": 21913
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/瓦尔传奇装备.mp3",
+      "size": 25754,
+      "sha256": "2300163a1eef03867c5f80fca5777fb53c0300022858859b2f94e998c67f3d43",
+      "gz": {
+        "size": 24518
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/瓦尔宝珠.mp3",
+      "size": 20739,
+      "sha256": "f16e6ab39f015b7dd5712e9d515c6655e9b06cdadd0b347faf9fc7b4488f3ee2",
+      "gz": {
+        "size": 20525
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/破溃宝珠.mp3",
+      "size": 39547,
+      "sha256": "91f5b9488745642321f8c6c3ce14cb6bbe34a0e0fb5ecc44024a2ecde0111b92",
+      "gz": {
+        "size": 38732
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/磨刀石.mp3",
+      "size": 26381,
+      "sha256": "3b51398c3084aa270ee79fe317f593bce1db3f67805eea1ca2d29574fd04dccb",
+      "gz": {
+        "size": 25420
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/神圣石.mp3",
+      "size": 125848,
+      "sha256": "a96a0c1af6eb55217ae6d505c9555baff95e3fae430ccc7d0dfc443d8fb1b559",
+      "gz": {
+        "size": 124143
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/神庙通货.mp3",
+      "size": 20739,
+      "sha256": "5c306d38d7ca3c0893a48be6c79816b3eca6526736227c8c26bcfbd2c7a0da02",
+      "gz": {
+        "size": 20433
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/神秘钥匙.mp3",
+      "size": 23873,
+      "sha256": "f855f0f14855ec8a024c08e0f4d47250e8de0b8862a4857cdd1ec45817850734",
+      "gz": {
+        "size": 22769
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/科马基血瓶.mp3",
+      "size": 26381,
+      "sha256": "d3de5fc82e54470faa86aa0b7aae7bccc6263c5708e1e0a35b5771b327c5c5d9",
+      "gz": {
+        "size": 26184
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/秘术溶剂.mp3",
+      "size": 18858,
+      "sha256": "947d19f552513067522e0c9d93bacb19deab29d3f3e83fb20a25c91300b70f01",
+      "gz": {
+        "size": 17802
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/符文.mp3",
+      "size": 21992,
+      "sha256": "9ff1cae0086e03b075fdc81ef01471884c7044589806a872bb15aee958806b93",
+      "gz": {
+        "size": 19624
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/符文碎片.mp3",
+      "size": 24500,
+      "sha256": "c1d995ae2422913b3b27204596ef23d82fceca7efda180f8fdaddd9d920067d2",
+      "gz": {
+        "size": 22850
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/精华.mp3",
+      "size": 18858,
+      "sha256": "36a94b5d69d08966f04bc79c3af339d06de6c38d3a0e0c11cd8890ea8cef553b",
+      "gz": {
+        "size": 17385
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/精神宝石.mp3",
+      "size": 28262,
+      "sha256": "612da190cf77bf4c06caa728ef5a3e50634646b893cdae5e01afe8d6a8551b68",
+      "gz": {
+        "size": 26896
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/纯黄之金.mp3",
+      "size": 25127,
+      "sha256": "6e20e7bbb80288d80eaeb62788302aceb12f970a3b9386332121347a02942002",
+      "gz": {
+        "size": 24163
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/终局地图.mp3",
+      "size": 183743,
+      "sha256": "ba84532ebfb6d441f3254bec642ea66123befc6063ad644918751ebff4e01822",
+      "gz": {
+        "size": 177733
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/维金.mp3",
+      "size": 16350,
+      "sha256": "85490c234a317438381927dcddc1b8091aa71f6ca5a9f31a9389a1d9b7ed02d6",
+      "gz": {
+        "size": 15625
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/艾德拉血瓶.mp3",
+      "size": 27635,
+      "sha256": "b6e39acaca4a56d4ba59151ad0bf2072b62f30cd546639a4c54445164a325c7a",
+      "gz": {
+        "size": 26821
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/蜕变石.mp3",
+      "size": 26381,
+      "sha256": "3b51398c3084aa270ee79fe317f593bce1db3f67805eea1ca2d29574fd04dccb",
+      "gz": {
+        "size": 25420
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/血脉宝石.mp3",
+      "size": 18231,
+      "sha256": "87dacf0009d7ff7f7b3966229cc95723a6ccb905c510debdd20ff1cfacae1ed1",
+      "gz": {
+        "size": 17358
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/血色之铁.mp3",
+      "size": 25754,
+      "sha256": "7871413fc8aa7bfca964e3a135de63525d0c0818dd667283ecc635bf8c49e9aa",
+      "gz": {
+        "size": 24830
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/裂隙石.mp3",
+      "size": 21992,
+      "sha256": "ddaa2c975d7441aab96419ef299ef979fdbd9bee1a79f69e2cb8403b73f541ed",
+      "gz": {
+        "size": 21271
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/裂隙碎片.mp3",
+      "size": 21992,
+      "sha256": "e105b70e453b5e39459a2809534e459ab7e1fb5b29f637e9ee1e7385b57c648b",
+      "gz": {
+        "size": 21228
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/请愿碎片.mp3",
+      "size": 20739,
+      "sha256": "2200eb1ca6ec2713830c4985d4e0a33f39162cd17f9a2535ad527b7c86e6eb1d",
+      "gz": {
+        "size": 20453
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/贪婪战书.mp3",
+      "size": 24500,
+      "sha256": "7b8eb5a46de18240441e55784243798b073aa420f4ca42045d9ac1fb5561ce33",
+      "gz": {
+        "size": 23467
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/赤红之金.mp3",
+      "size": 24500,
+      "sha256": "aa6d359fc06f15e8fbf848793271e442f60e084ab285eefb8cce9a52fa180393",
+      "gz": {
+        "size": 23580
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/赤红之铁.mp3",
+      "size": 23246,
+      "sha256": "842ad6611c673b0c26c1b934f483e2ca0a2b381c25c4e27b4b958eff00fadfb4",
+      "gz": {
+        "size": 22102
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/赤红之铜.mp3",
+      "size": 22619,
+      "sha256": "d4da3d6a530806516d467109db91085ec84c30985e34e3533dbb6b47817f5abd",
+      "gz": {
+        "size": 21967
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/赤红之银.mp3",
+      "size": 25754,
+      "sha256": "817af3bc2ecd7ae3700de7668571092aec20bf907e9d23e9cbdd3215abf85347",
+      "gz": {
+        "size": 24503
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/赤红之革.mp3",
+      "size": 22619,
+      "sha256": "6f63d45cacbfc7f660fc7ae1761e53ff66343ac2fe26224b15f08f910c29fd24",
+      "gz": {
+        "size": 21528
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级传奇.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级传奇咒符.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级液化通货.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级灵核.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级神庙通货.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级符文.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级血脉宝石.mp3",
+      "size": 187504,
+      "sha256": "986a61caa741d746bbfb0f48b7ddbcde5d8289283c63a329c6e34c080f62ffac",
+      "gz": {
+        "size": 185348
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级雕像.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级预兆.mp3",
+      "size": 187504,
+      "sha256": "986a61caa741d746bbfb0f48b7ddbcde5d8289283c63a329c6e34c080f62ffac",
+      "gz": {
+        "size": 185348
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/超级骨骸.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/辅助宝石.mp3",
+      "size": 24500,
+      "sha256": "60020c78098bd42446eb98f638d01509c5645c3cc933d2943c2371d11e6b252d",
+      "gz": {
+        "size": 23750
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/辛格拉的发辫.mp3",
+      "size": 55213,
+      "sha256": "266462f5f68b243aeaab1685ba82d6a2af8f7a5d61d784e843a5bbdaaa1589f7",
+      "gz": {
+        "size": 52813
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/过滤该更新了.mp3",
+      "size": 22619,
+      "sha256": "dda23dd7122d29d00d31c92286bd1a21a590a9a2999d01cc15bd182bdb0518b9",
+      "gz": {
+        "size": 22056
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/迷宫钥匙.mp3",
+      "size": 22619,
+      "sha256": "e61062afe7fedbf3adc5af90a0e71969edadf89a702f4a7a6f94678c348e804b",
+      "gz": {
+        "size": 21855
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/通货碎片.mp3",
+      "size": 20739,
+      "sha256": "49ccbb9f7a2620fc63fd8fe1cdf51fa7cf0c727afe3abf13e6f5df7c2718f7fb",
+      "gz": {
+        "size": 20569
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/遗产符文.mp3",
+      "size": 24500,
+      "sha256": "eef41462b0576df46653694a69d53d15f116f5337490ea6896198fcdb4d94b1d",
+      "gz": {
+        "size": 23562
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/遗物.mp3",
+      "size": 26381,
+      "sha256": "1dcc06bfc408879d0b73cb209534aea93e0bc281ab190e0a5169969c5186802d",
+      "gz": {
+        "size": 25682
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/里斯瓦血瓶.mp3",
+      "size": 27635,
+      "sha256": "5139bffa8d0587148ec2cdd4a1bcadab62364dacd9cc51132d4530749d6d3247",
+      "gz": {
+        "size": 26835
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/金色传说.mp3",
+      "size": 49193,
+      "sha256": "1a1f0b271e1960300ff8a2740d354a56c4063c89ad7d48cfbab23505226de503",
+      "gz": {
+        "size": 47244
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/金色史诗.mp3",
+      "size": 23873,
+      "sha256": "e3fb953115e0acb46a8dd2132d91affe0cc5c00a65e62d38dec170ffd1d2e36a",
+      "gz": {
+        "size": 22747
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/镰刀徽记.mp3",
+      "size": 21992,
+      "sha256": "465e45950cdb66e0b3af82e2c1c0a72405a13dbbd79f079590223bcf66bdcab0",
+      "gz": {
+        "size": 21102
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/附魔地图.mp3",
+      "size": 28262,
+      "sha256": "4944387fa75bb8c79111f158a3c13293ab17ee12c4b8153974d0400e692f96df",
+      "gz": {
+        "size": 26353
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/雕像.mp3",
+      "size": 15723,
+      "sha256": "c0b4909ec22b9e72b8ae39b3a6330770429966e698c98ec8babccb1c7b49d8cb",
+      "gz": {
+        "size": 14871
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/预兆.mp3",
+      "size": 13842,
+      "sha256": "1578c1aec178fa3d52ee4011735f5cc3699306a892e5ae08d0042213dcd332e2",
+      "gz": {
+        "size": 12983
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/骨骸.mp3",
+      "size": 26381,
+      "sha256": "baf137207858346956b539cea43f130820e0f3e6d67093546c3609f69a27b74f",
+      "gz": {
+        "size": 25822
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高等工匠石.mp3",
+      "size": 25754,
+      "sha256": "3bae1fad2802557a3ef35fb392fb0747956de62b8ae62e633d67f26ba8c6160e",
+      "gz": {
+        "size": 24377
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级催化剂.mp3",
+      "size": 38293,
+      "sha256": "bbb52e88b96baeeca94435c3506cd6fd9674fe15b7c5fbe2f92160c26636c5b0",
+      "gz": {
+        "size": 37172
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级先祖密藏日志.mp3",
+      "size": 25754,
+      "sha256": "251ddf56fcaa59db7ebf37a789333a29c14661b8ee2260e15eab512aec3d90db",
+      "gz": {
+        "size": 24886
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级合金.mp3",
+      "size": 23873,
+      "sha256": "46f3b1e5d9f1dce59aba602f68891afc220bd302ce363afe1895aa2e619956a5",
+      "gz": {
+        "size": 21993
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级地图.mp3",
+      "size": 25754,
+      "sha256": "3bae1fad2802557a3ef35fb392fb0747956de62b8ae62e633d67f26ba8c6160e",
+      "gz": {
+        "size": 24377
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级增幅石.mp3",
+      "size": 25754,
+      "sha256": "485c53ec8444ac80172717fc559dada002bc81ab0eb9104c747e8b8b963cc082",
+      "gz": {
+        "size": 24920
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级富豪石.mp3",
+      "size": 31396,
+      "sha256": "39360062e35a49ee5519bf08863b8a14bcf9b49df36ef40f1462d9788f61b5ea",
+      "gz": {
+        "size": 30779
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级崇高石.mp3",
+      "size": 95971,
+      "sha256": "93bb7bf33bed8ae77425fea33390a11543ead78db4faf4dd74b8553bc440abad",
+      "gz": {
+        "size": 94502
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级星辉矿石.mp3",
+      "size": 29516,
+      "sha256": "97a47c17ac35b5a0ba6ff554db2c600eddd7fc5987801aeb62d7fc9bdd4611f9",
+      "gz": {
+        "size": 28259
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级液化通货.mp3",
+      "size": 25754,
+      "sha256": "a14271d19c86fc170196c609170abd6033b92751a117fed1d3a48809bcd5e94e",
+      "gz": {
+        "size": 24918
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级混沌石.mp3",
+      "size": 33904,
+      "sha256": "052332f79e746c3199a23f1d993995bef6f9a1f0bdf48b340c362a2b0e5aa294",
+      "gz": {
+        "size": 31097
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级灵核.mp3",
+      "size": 23873,
+      "sha256": "8646e1816560f1fdfe4b4ed18dd0aae1c1d94e36fb928e934a8b7793e2ba34ac",
+      "gz": {
+        "size": 22876
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级神庙通货.mp3",
+      "size": 25754,
+      "sha256": "8e965c364cd19aefaef15934a38468a2fabd6e3db079c663092d9420ca1c4a18",
+      "gz": {
+        "size": 25085
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级符文.mp3",
+      "size": 16977,
+      "sha256": "bcb0b2600ca714da7bac44d5abe3876cb2b85cee647d7e7614318dee7cbbfb6a",
+      "gz": {
+        "size": 16482
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级精华.mp3",
+      "size": 23873,
+      "sha256": "e7e5ca389ec010fcfec809c85a85f21e51393b3e9dcc822f2758852df1acb737",
+      "gz": {
+        "size": 23029
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级蜕变石.mp3",
+      "size": 33277,
+      "sha256": "2111bacd4175c1c4e913ff2a2c0676c7a3a2eaaa3221eb7cd70b442715534202",
+      "gz": {
+        "size": 29857
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级血脉宝石.mp3",
+      "size": 18231,
+      "sha256": "87dacf0009d7ff7f7b3966229cc95723a6ccb905c510debdd20ff1cfacae1ed1",
+      "gz": {
+        "size": 17358
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级雕像.mp3",
+      "size": 20112,
+      "sha256": "54e38689ff87b064f8e93a7721dfeb91ae8695236d8a34b383c11f1c3eda5043",
+      "gz": {
+        "size": 19032
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级预兆.mp3",
+      "size": 21992,
+      "sha256": "ebf2f4b2e7f0bd7f977d9db8f66f2703d6c91249af8dc5561b01e60f8ac58da2",
+      "gz": {
+        "size": 20921
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高级骨骸.mp3",
+      "size": 30770,
+      "sha256": "73e88b65402ca8469109086dc9ea71ec3b18f56124a32ace0c3dc18ea47cef90",
+      "gz": {
+        "size": 29821
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高阶咒符.mp3",
+      "size": 25754,
+      "sha256": "69eb7bb3193be058b8f6fc1457a1493fd5db4d0b17abed198015ec0ff17c07c0",
+      "gz": {
+        "size": 23914
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_呆拿哈/高阶药剂.mp3",
+      "size": 22619,
+      "sha256": "6a71a59cf2ba8e39d20a4950d8bcc4f120aa3de62a9870134163db5a50e2f7fb",
+      "gz": {
+        "size": 21833
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/二十级技能宝石.mp3",
+      "size": 40941,
+      "sha256": "d04e7aa30eb9bd99bd2bbc94abe7c05a0f7aba7bad5fedae14fa54a473f01e29",
+      "gz": {
+        "size": 39418
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/二十级精魂宝石.mp3",
+      "size": 39213,
+      "sha256": "fe983751d46dfe322c88dc30a304512680d547832202dead116f7406a6f231b4",
+      "gz": {
+        "size": 37568
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/任务物品.mp3",
+      "size": 23661,
+      "sha256": "2d844f80711fbed98cdb7a2f54e355f65ccd031ae5c26895f41993fbd3bdfbc4",
+      "gz": {
+        "size": 21920
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/传奇.mp3",
+      "size": 17901,
+      "sha256": "ddc080c21aa578064e2ec482f1561f8bfe66861c7a0ee049bd70602809062476",
+      "gz": {
+        "size": 16339
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/传奇图.mp3",
+      "size": 21933,
+      "sha256": "90b929113a85cdde695e69395940c10dda6c56023b3283c63a7f5412b727e9f3",
+      "gz": {
+        "size": 20874
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/传奇石板.mp3",
+      "size": 28845,
+      "sha256": "606aa799a451f618454bd6c222603b34be05d2911538c48d243e9d6ff5dcceab",
+      "gz": {
+        "size": 27303
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/低等工匠石.mp3",
+      "size": 32301,
+      "sha256": "279bd35e93d5447cf23b6316ab196d9f4c93790d98bf6d7d15318c4be9c2c889",
+      "gz": {
+        "size": 30668
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/催化剂.mp3",
+      "size": 20205,
+      "sha256": "dc509a7b289f8f7193944b54b6fcf8d7b57de20bad88cc621359f803446ff791",
+      "gz": {
+        "size": 19150
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/先祖秘藏日志.mp3",
+      "size": 45549,
+      "sha256": "726d74c37a57a9fa369cc3f24f5c72c431035f24c3c4d0942c1958cfa653a6cf",
+      "gz": {
+        "size": 42718
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/先祖秘藏石板.mp3",
+      "size": 36333,
+      "sha256": "da7332a81ac0851f656d8f771e1cc3ef4d842edbf115090f50843a1f355c74ce",
+      "gz": {
+        "size": 35040
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/剥离石.mp3",
+      "size": 22509,
+      "sha256": "2deb59cd8038dd32ea148e8a97003be6c20706cd9e215fd3e529db16a423435b",
+      "gz": {
+        "size": 20945
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/十五阶图.mp3",
+      "size": 27693,
+      "sha256": "c074d5906198d9ed88ad89c1541127596b9b6c66f7df10226a23de5373ce4479",
+      "gz": {
+        "size": 26384
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/十六阶图.mp3",
+      "size": 25965,
+      "sha256": "693fa608d31d6330e37ca1d92d6b388ead3400f4edefa2c6cef63e5d2ea731f9",
+      "gz": {
+        "size": 24479
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/卓越传奇.mp3",
+      "size": 29421,
+      "sha256": "205f54a4c109f2d5db58a65332eead2c7c0dad7dfc4f4c2aef986f7b91503392",
+      "gz": {
+        "size": 27661
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/卓越底子.mp3",
+      "size": 24813,
+      "sha256": "14b6e4e258bcb761b370daea44c15402cda8cae3e1eb101973212f0cd714d8f1",
+      "gz": {
+        "size": 23546
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/卡兰德的魔镜.mp3",
+      "size": 32301,
+      "sha256": "4b47ba71e2e8852abe1522577c8b6ff7c5f4512b8e57403d176c21aa96ebf765",
+      "gz": {
+        "size": 30803
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/合金.mp3",
+      "size": 15597,
+      "sha256": "fae550fe24de1a186ad512d61a9e6083d0e81fc6d1b8f9987eadab67e343110b",
+      "gz": {
+        "size": 14247
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/增幅石.mp3",
+      "size": 24237,
+      "sha256": "042d447766e77758b51c9a0c028dc66dc88ef043578314fdc82799aee9802395",
+      "gz": {
+        "size": 22740
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/奥术师的铭刻.mp3",
+      "size": 32877,
+      "sha256": "3d4a2d29b482372c3e23854d364f401cc9d71aec550dfa4b767539b6c131f387",
+      "gz": {
+        "size": 31180
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/孕育赠礼.mp3",
+      "size": 25389,
+      "sha256": "5fcf33f9198472354699b696d6fd91a30120d7b62ec23ebf627bfd81f0249811",
+      "gz": {
+        "size": 24076
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/完美增幅石.mp3",
+      "size": 29997,
+      "sha256": "aede8780cc6663a10211346943c14e3ed5c0024e5648d80ef85bc32429374e85",
+      "gz": {
+        "size": 28510
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/完美富豪石.mp3",
+      "size": 33453,
+      "sha256": "816a33f318641cbca6de892c688d0c91ffb2ceca32681aa75d9fa78c406d3227",
+      "gz": {
+        "size": 31776
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/完美崇高石.mp3",
+      "size": 39789,
+      "sha256": "054960542be404f8a8cb097635d4f9e570523c2726fe1ce056aa58ff5966189d",
+      "gz": {
+        "size": 37865
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/完美工匠石.mp3",
+      "size": 36909,
+      "sha256": "2ba3ef2035364f4754a600045b1a9be976cef60adb3629abcd1b4a9e5e4d6861",
+      "gz": {
+        "size": 35494
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/完美混沌石.mp3",
+      "size": 31149,
+      "sha256": "c4af1e3a454dfac602032152ca1751e503b4b6ee880115495e85beb83e3e0119",
+      "gz": {
+        "size": 29701
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/完美溶剂.mp3",
+      "size": 24237,
+      "sha256": "425caa3ab5c1d7098a54db3b760d96075a2923a7ab99555c206c327595649084",
+      "gz": {
+        "size": 22889
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/完美蜕变石.mp3",
+      "size": 33453,
+      "sha256": "0553c1a9ef342052256483cacdbd329791a37964bca59b5846bc360696c9203d",
+      "gz": {
+        "size": 32071
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/宝库钥匙.mp3",
+      "size": 24813,
+      "sha256": "4fa3722451d92b81e945ee4149b1e059d86c41902cd711b8cdcced90f4c13a4b",
+      "gz": {
+        "size": 23481
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/宝石匠的棱镜.mp3",
+      "size": 32301,
+      "sha256": "e3b5564b858d8dc60af47abf5d4c6d60a38b20cff49dfe58b6c974cad7e8bf2d",
+      "gz": {
+        "size": 30911
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/富豪石.mp3",
+      "size": 20781,
+      "sha256": "59fbf3a42dd78b7d71d0d8d0a052ecaefa9e6204370bcd242db69d0bef90878f",
+      "gz": {
+        "size": 19191
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/崇高石.mp3",
+      "size": 23085,
+      "sha256": "0b1322c4b77a4dda32a8f4b358d8ab2aaa119f830e4d4101ead2c154e31fa13e",
+      "gz": {
+        "size": 21790
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/巧匠石.mp3",
+      "size": 25389,
+      "sha256": "924d8b9378b9baaca15f9e52996a51028229b30a1797bc8fddd619a71a3637e0",
+      "gz": {
+        "size": 23758
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/巨灵之币.mp3",
+      "size": 25389,
+      "sha256": "3d0f76a75e106f9e1434723d47bb6430a3144ad8cbe0ed5801e3586677456d8e",
+      "gz": {
+        "size": 23867
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/建筑师宝珠.mp3",
+      "size": 39789,
+      "sha256": "d14131a353cc20d93b644d2cd1cd1b1cd7da86b850f7b64a0a38f1b2041da5d6",
+      "gz": {
+        "size": 38222
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/惊悸迷雾石板.mp3",
+      "size": 43821,
+      "sha256": "fac5071974ae2bfeb87382732daca7c355d0ded24e09815a6184c172750de2a5",
+      "gz": {
+        "size": 41922
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/技能宝石.mp3",
+      "size": 32301,
+      "sha256": "9180caa08808c3ab9831739a9fef85d38cd6126ee26520be20282b4228ea7660",
+      "gz": {
+        "size": 31013
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/护甲片.mp3",
+      "size": 21933,
+      "sha256": "7ee81c275db398ad6ac82adff31190455a3e9a1a9e7bde9c8f4a8e8f5c20abfc",
+      "gz": {
+        "size": 19730
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/新物品.mp3",
+      "size": 21933,
+      "sha256": "1adcaf764c1cb3a3df6c591f4c4e8dcab5193fabd1abad9269c86e88272c24d7",
+      "gz": {
+        "size": 20981
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/新通货.mp3",
+      "size": 20781,
+      "sha256": "562eda43414d16486d673c48c9b8f7bdfacf2fc2180d315402c09da74ecb1904",
+      "gz": {
+        "size": 19487
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/机会石.mp3",
+      "size": 24813,
+      "sha256": "b8c1ee62c0f6397dcbc49fa2201800c87066187f11e152873b546b18989c44e2",
+      "gz": {
+        "size": 23439
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/梦魇拟像.mp3",
+      "size": 25965,
+      "sha256": "29df76d77af11b1c290b06c14060e3f89e73cfc61d57577f7fcff3b7b165116e",
+      "gz": {
+        "size": 24459
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/梦魇拟像裂片.mp3",
+      "size": 42669,
+      "sha256": "dfb6449adf3b2f57935e26e9655b9d5bfa6fb0ef112b41f781b56af9dd035b20",
+      "gz": {
+        "size": 41043
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/液化情感.mp3",
+      "size": 27117,
+      "sha256": "9083d9f9681de0c7ba2af1ec4ee1514f5e12bdb62d019df0ab409a19a2998ef4",
+      "gz": {
+        "size": 25446
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/深渊石板.mp3",
+      "size": 27117,
+      "sha256": "f1bba5ac46f2d349baa14bff5afd871d61e9d2281532ae2acf4ba509c6e99592",
+      "gz": {
+        "size": 25428
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/深渊骨骸.mp3",
+      "size": 26541,
+      "sha256": "bac6ad5a1f852a52966a6b0dcb7efcaa6f46f3d9b98b63aa9d04d769ed61c228",
+      "gz": {
+        "size": 24794
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/混沌石.mp3",
+      "size": 20205,
+      "sha256": "fe87aeb4993c86495f250aa40a391ecb751364771f2d426e776aa20aa55f0741",
+      "gz": {
+        "size": 18935
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/溶剂.mp3",
+      "size": 17325,
+      "sha256": "88d8ba73bc92df95917b3e202c76c2fbfbb78e53104a8ce7d09b849389834e00",
+      "gz": {
+        "size": 16192
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/灵核.mp3",
+      "size": 18477,
+      "sha256": "716c6690831b71da55fe3e7ddf7310e473265d06f545f63f37270a70cd8a662b",
+      "gz": {
+        "size": 16900
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/点金石.mp3",
+      "size": 24237,
+      "sha256": "7f8871dfb227f2eb7dbf4ddd9663bb97938e6a23f46a183163cbd3de628076ad",
+      "gz": {
+        "size": 22820
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/玻璃弹珠.mp3",
+      "size": 23085,
+      "sha256": "f065d11ba67fdb5f5d0c632d8883dad648e04cbb419cd1f2328ed399de2f3e6c",
+      "gz": {
+        "size": 22206
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/珠宝.mp3",
+      "size": 16749,
+      "sha256": "1cb6644ca02d0923f525e3e8637b1c427dfe6f0ffb34ab6bc1d03e89d975e327",
+      "gz": {
+        "size": 15236
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/瓦尔宝珠.mp3",
+      "size": 23661,
+      "sha256": "537a918d5266e389a849964dc1e552eb780f2cee73975f409b3d0df5c684bf52",
+      "gz": {
+        "size": 22422
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/石板.mp3",
+      "size": 17901,
+      "sha256": "d1eaec7ac6b9daded273230c74010bef6798607c197f973e5a71b54b88f7d0cf",
+      "gz": {
+        "size": 16560
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/破溃宝珠.mp3",
+      "size": 28269,
+      "sha256": "023dd802828df811a116b35432106524cf5e11a187e79e1aeb137e1ef2b27115",
+      "gz": {
+        "size": 26636
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/磨刀石.mp3",
+      "size": 22509,
+      "sha256": "9e726e54a4e370dea18828c96c4164f10db7a0982d99898aeddb75c3d5e791e8",
+      "gz": {
+        "size": 21362
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/神圣石.mp3",
+      "size": 23085,
+      "sha256": "5aef6e2d5b2d946acd46c11a74b0f865df8b05bb3be48bb1f8b352e1879f0108",
+      "gz": {
+        "size": 21529
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/神庙石板.mp3",
+      "size": 29421,
+      "sha256": "7e2a362bb56b9c3366d2fabfaba4d702e6bc252cb29a759f153edafe18da3ae6",
+      "gz": {
+        "size": 28085
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/神庙通货.mp3",
+      "size": 24237,
+      "sha256": "bea37339fc128d44c143c93bd2a9c431890a3cb61cf0fd2ca04f35a73a992436",
+      "gz": {
+        "size": 23041
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/神秘钥匙.mp3",
+      "size": 24813,
+      "sha256": "a158d1f109d86398758549eaba11743a0af7eb2766332b97922a655f69252903",
+      "gz": {
+        "size": 23378
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/符文.mp3",
+      "size": 18477,
+      "sha256": "692d715749e1a688980a36a35d1b430af6018391582cf172ef358cf72957e346",
+      "gz": {
+        "size": 17275
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/符文碎片.mp3",
+      "size": 27117,
+      "sha256": "ec63003ed0e692b494a5f413e75d03708fc04bbfffafb2d898bcf30ab8b92e37",
+      "gz": {
+        "size": 25606
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/精华.mp3",
+      "size": 18477,
+      "sha256": "fe98398fa6425b91b805433c4f170522e58d3d014dcb3d1ff4a4f8c9c6d2b466",
+      "gz": {
+        "size": 16715
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/精魂宝石.mp3",
+      "size": 28269,
+      "sha256": "72c3bb8ed96b782fc48e0c7bb98f01ca00efd23ad62177fd9b2845eba2811ccd",
+      "gz": {
+        "size": 26476
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/结晶腐化.mp3",
+      "size": 25965,
+      "sha256": "0bf83adab5b5471a71ca78a2a2e1d31bbd3f3d58fe863da7874a0c2290875bc1",
+      "gz": {
+        "size": 24433
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/能量辐照石板.mp3",
+      "size": 41517,
+      "sha256": "c61032e310778ab3f35b069818ca9452fa875fe7763df42164ea4603a0880d4d",
+      "gz": {
+        "size": 39998
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/蜕变石.mp3",
+      "size": 24237,
+      "sha256": "dd08a5ad830824338cb866c6d48ad33e401570763fb4ca4e611e47cfed59480e",
+      "gz": {
+        "size": 22558
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/血脉宝石.mp3",
+      "size": 28269,
+      "sha256": "0724d443ae03538f8c8873ce97799b183edd7bd3415515751d189f1a8c68958c",
+      "gz": {
+        "size": 26810
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/裂隙石.mp3",
+      "size": 21357,
+      "sha256": "45c85ee017ccfa95d22f7ed705d26f52d3700c2de2ae9999338e3c9b2d123be4",
+      "gz": {
+        "size": 20086
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/裂隙石板.mp3",
+      "size": 27117,
+      "sha256": "b8e47b4c59ce403356a61a1fba86e2523c98cc7c745a0cc680125e57b8f2c111",
+      "gz": {
+        "size": 25836
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/裂隙碎片.mp3",
+      "size": 23661,
+      "sha256": "b67c24affb3dbfe731931f3dd92f5096190f63935f1a11c7f3bbb41ae09d4d82",
+      "gz": {
+        "size": 22460
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/试炼硬币.mp3",
+      "size": 24237,
+      "sha256": "6295967b7845d19e10a53729f180dd7ea1b6d2c9a5afa9b517de74108e206e7e",
+      "gz": {
+        "size": 22553
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/请愿碎片.mp3",
+      "size": 24813,
+      "sha256": "5d83a4f188c9e31fa88b316f3fa0da5df3362e8e3951e44ff294d644f3ee5505",
+      "gz": {
+        "size": 23267
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/贪婪战书.mp3",
+      "size": 31725,
+      "sha256": "e856e043ee5ec545dda3469e6bcab442bd5903ee998387a7d281520095a5cc96",
+      "gz": {
+        "size": 30242
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/辅助宝石.mp3",
+      "size": 25389,
+      "sha256": "4e2364be51adaa0e5e60320ad9993a3b99a0b92719b580894a00297f2ef6b5f2",
+      "gz": {
+        "size": 24035
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/辛格拉的发辫.mp3",
+      "size": 36333,
+      "sha256": "fa5cf13d7761dd5c8a56b8c2048affe91184fdcaba5c744b038dc867fbe2843b",
+      "gz": {
+        "size": 34130
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/通货.mp3",
+      "size": 16173,
+      "sha256": "aff8fa74e4a1ba25038ac791c030a0a03554e1a729514c9e599c87e61ea8cc18",
+      "gz": {
+        "size": 15020
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/镶嵌物.mp3",
+      "size": 23085,
+      "sha256": "3976f4e6c128cc3cb905b381ef0aa91821f92c01f7755349ac891765ad4e9727",
+      "gz": {
+        "size": 21668
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/门票.mp3",
+      "size": 16749,
+      "sha256": "3b533f0b985677a4b077b1c342aea84e0914f23c779592934f5d17a76eedb20d",
+      "gz": {
+        "size": 15481
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/雕像.mp3",
+      "size": 16749,
+      "sha256": "a3adbe5184d6dd9e8f37359e3d379997357fb95f431fe2d820857740751ed5fe",
+      "gz": {
+        "size": 15265
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/霸主石板.mp3",
+      "size": 25965,
+      "sha256": "30fe0c025af78969b28cc5d58d6c277c451a16743106b7ab3e7ba0fe45e6bdf6",
+      "gz": {
+        "size": 24591
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/预兆.mp3",
+      "size": 15021,
+      "sha256": "9ba1bcd7d75873ca8261de7b353f06daa17aa866ca5db00097042db01f7ae2cd",
+      "gz": {
+        "size": 13512
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/驱灵仪式石板.mp3",
+      "size": 36909,
+      "sha256": "765309325caf94548e5550a5c791e52a28b9a3dd02b0b49b44ce61b9c9c16dc5",
+      "gz": {
+        "size": 35432
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高品护符.mp3",
+      "size": 25389,
+      "sha256": "6efea9068b86c812d49141c00834779959c0e6cc6137f33dc197fa87652289c7",
+      "gz": {
+        "size": 23721
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高品药剂.mp3",
+      "size": 23661,
+      "sha256": "482253e49fd08511869e6a731b203325fdad7f7b3a17a3f63512be6d28313955",
+      "gz": {
+        "size": 22331
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高等工匠石.mp3",
+      "size": 32877,
+      "sha256": "6babcbbdecf8b583f3fa3ae41d33d82ed6f983d8c0f602e2733ad1c41a19357f",
+      "gz": {
+        "size": 31391
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高级增幅石.mp3",
+      "size": 31149,
+      "sha256": "76f636af099db783ddefb71badb0ad42b681c6e3d1003befd4e957dc653a991a",
+      "gz": {
+        "size": 29434
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高级富豪石.mp3",
+      "size": 29421,
+      "sha256": "d2c7db6df630d57dbdffa473ee97a9c2e8c806b988944cf1843ddada82c70e7c",
+      "gz": {
+        "size": 27889
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高级崇高石.mp3",
+      "size": 41517,
+      "sha256": "abfb3382ef07839cecf3d4b982ceac596e2915e920bf394c4de3dd03369daae5",
+      "gz": {
+        "size": 39291
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高级混沌石.mp3",
+      "size": 29421,
+      "sha256": "c93c4816cbdc6ec25e00c7f587a46cc047d7ac97f506b6afba0b3792717206cd",
+      "gz": {
+        "size": 27653
+      }
+    },
+    {
+      "rel": "wwwroot/filter/sounds/黑武僧音效_女声_念名字/高级蜕变石.mp3",
+      "size": 32877,
+      "sha256": "3fcc3a88d8a6d31ebaeb38d9e8297f4b8d367779dfb7ee0473505a25fbacfe00",
+      "gz": {
+        "size": 31091
+      }
+    },
+    {
+      "rel": "wwwroot/i18n.js",
+      "size": 20141,
+      "sha256": "da072d45b20c56e642c894a7972d2107f834ea7da5cec6ee6f1149798af60058",
+      "gz": {
+        "size": 8618
+      }
+    },
+    {
+      "rel": "wwwroot/index.html",
+      "size": 30322,
+      "sha256": "6fbd7c00761ccbe0aff6ebf5eb29dc681f2b44efded4d4870cf02a9917a2fc72",
+      "gz": {
+        "size": 9346
+      }
+    },
+    {
+      "rel": "wwwroot/lang/lang.js",
+      "size": 6440,
+      "sha256": "39a7207a7b42c4f2953341521245f8c8424aace7063452bc826fd8a89c2de127",
+      "gz": {
+        "size": 3299
+      }
+    },
+    {
+      "rel": "wwwroot/lang/names.js",
+      "size": 563893,
+      "sha256": "aca358c0bfcf506c5cd4a9ccb307563ab167c92557d072bec18bb9044c243b07",
+      "gz": {
+        "size": 169397
+      }
+    },
+    {
+      "rel": "wwwroot/lang/package.js",
+      "size": 421,
+      "sha256": "e5efc0d88f92bd09c69e1e2ab08cc34290633df9f264264304c5433a37b2ae86",
+      "gz": {
+        "size": 339
+      }
+    },
+    {
+      "rel": "wwwroot/lang/packs.js",
+      "size": 495753,
+      "sha256": "11552779bfa2761496506480811e0483191ecebc345ebbeefb19b24a735a32ff",
+      "gz": {
+        "size": 166819
+      }
+    },
+    {
+      "rel": "wwwroot/model.js",
+      "size": 4997,
+      "sha256": "4fc92612348b4007cb2c2ed9bc243f66bb894b4c43343d0e581b5382de131af2",
+      "gz": {
+        "size": 2172
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/altar.css",
+      "size": 84381,
+      "sha256": "db73dacb6dc66c0f91252f288301060bb0903e5f6116863fe89ac23a59731a0a",
+      "gz": {
+        "size": 15941
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/altar.js",
+      "size": 40055,
+      "sha256": "fa3e060f525c5d65405e5ccd81b63811adbb6572d4d4d90472c5c79d599cd21b",
+      "gz": {
+        "size": 14792
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/fonts/GeistMono-OFL.txt",
+      "size": 4386,
+      "sha256": "12830b8bb762f75e155cd65e82e68169de596bd32a424ce084e2e84075a77fc4",
+      "gz": {
+        "size": 1976
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/fonts/GeistMono-Regular.ttf",
+      "size": 78232,
+      "sha256": "a55c1b51cda4afeab9e471e7947b85a20f7c8831d7e6b1470c1b7fbdc0f0f15e",
+      "gz": {
+        "size": 39414
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/frame-keystone.svg",
+      "size": 1355,
+      "sha256": "5b23a4af7032ff19c06a20fb2358324b27a62bb79de0e1124249f76df3cd013f",
+      "gz": {
+        "size": 535
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/frame-monk-plaque.svg",
+      "size": 1571,
+      "sha256": "394f9311964770ce86a92ae801f84cb510e11cde96208237b01d8b293bef3359",
+      "gz": {
+        "size": 527
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/frame-monolith.svg",
+      "size": 7020,
+      "sha256": "94854d3145fd4bd61f541ac54164b899c884c7eedf73cb05537f5b9e16f50bca",
+      "gz": {
+        "size": 1694
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/frame-panel.svg",
+      "size": 2568,
+      "sha256": "e6115bf3e4fd99cdcf4cbd116d9cdb7334d2829ac358a110feaab27fc3ce2ae4",
+      "gz": {
+        "size": 792
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/frame-seal-done.svg",
+      "size": 1930,
+      "sha256": "4ef473f750784b0c483a270540dea1a3d0a4c287f13341449b34f700bb9b62be",
+      "gz": {
+        "size": 613
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/frame-seal.svg",
+      "size": 2177,
+      "sha256": "b5f9b61a77e84d90657c24f67be46f6132b9ea9af97179ebbd7168d6a787cdb8",
+      "gz": {
+        "size": 774
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/mat-cinnabar.webp",
+      "size": 5964,
+      "sha256": "6485e72f7b0316166153b08f6995499812fe0b91e11761e9564e031efea956d7"
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/mat-verdigris.webp",
+      "size": 36556,
+      "sha256": "f84ab3863a3d85d00a4ac69a58087962dcc55f2a6dcd2dd40b2295540ce3a867"
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/monk-head.webp",
+      "size": 16932,
+      "sha256": "eb689f967318686a5866e37adfc48c3bcacab42040ae3f66f2d6bfbcc91a7634"
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/monk-q-done.webp",
+      "size": 53802,
+      "sha256": "dcd152ba21d421f08d7aff5ba5640c3d078ac8e60c40132cf0c9746efea847b5"
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/monk-q-welcome.webp",
+      "size": 64044,
+      "sha256": "0031a8378250ab611cca04d59e60a163f5abe224a06b836268d5608af53123e3",
+      "gz": {
+        "size": 63958
+      }
+    },
+    {
+      "rel": "wwwroot/skins/altar/img/monolith-stone.webp",
+      "size": 41110,
+      "sha256": "99d5b16843e6da75f14f433b0e16df1cd5382243ecd92d58fdae32b4abce7466"
+    },
+    {
+      "rel": "wwwroot/skins/atlas/atlas.css",
+      "size": 89412,
+      "sha256": "6cd99f115469abae8461db8060b68eaa7b1732d51bf7b3452c06bf6e7a3f0551",
+      "gz": {
+        "size": 17285
+      }
+    },
+    {
+      "rel": "wwwroot/skins/atlas/atlas.js",
+      "size": 36839,
+      "sha256": "1e078d448c00c536aa77da87bbaa2ee76aaeecb5382107608b1ea99af183004b",
+      "gz": {
+        "size": 14992
+      }
+    },
+    {
+      "rel": "wwwroot/skins/atlas/fonts/AtlasSerif-subset.woff2",
+      "size": 473380,
+      "sha256": "de729e61eeb7f67a3d8446552db7c0fabab274f5f141fbab1a39942c32ea4c21"
+    },
+    {
+      "rel": "wwwroot/skins/atlas/fonts/NotoSerifCJK-OFL.txt",
+      "size": 4346,
+      "sha256": "d22243fd15a67de5bf63ddb77bd5d3443ae542970f878fc9008f2be7104320d7",
+      "gz": {
+        "size": 1961
+      }
+    },
+    {
+      "rel": "wwwroot/skins/atlas/img/cloth.webp",
+      "size": 183264,
+      "sha256": "5f789cecd2b5aca581fe331818df67a2f005caca8e6fe2b010938a0a824cfe07"
+    },
+    {
+      "rel": "wwwroot/skins/atlas/img/monk-print.webp",
+      "size": 128182,
+      "sha256": "802302a4f5b7954b9f82133c39c5237038fe325416ea9614f7251ffbbba2625f",
+      "gz": {
+        "size": 128081
+      }
+    },
+    {
+      "rel": "wwwroot/skins/atlas/img/paper.webp",
+      "size": 62298,
+      "sha256": "d8395d792caf8714baee8932aae9d216ee81faff1d37b55fd9b82ebfc2ccbbed"
+    },
+    {
+      "rel": "wwwroot/skins/comic/comic.css",
+      "size": 72110,
+      "sha256": "f15ca63ff4113e876eb371ec364f48df549bacfe75077a56f3a3d84e3ff6db58",
+      "gz": {
+        "size": 15196
+      }
+    },
+    {
+      "rel": "wwwroot/skins/comic/comic.js",
+      "size": 45366,
+      "sha256": "0694f8b3e5caa7d88770a0f99050af7c419a3e2b7369337319dd09fecd0686ae",
+      "gz": {
+        "size": 17398
+      }
+    },
+    {
+      "rel": "wwwroot/skins/comic/fonts/SmileySans-OFL.txt",
+      "size": 4422,
+      "sha256": "9401f4050f1b66c26b6ccdc8b0e14a3c1cc37aac122eda84386f25854a9bec72",
+      "gz": {
+        "size": 2014
+      }
+    },
+    {
+      "rel": "wwwroot/skins/comic/fonts/SmileySans-subset.woff2",
+      "size": 51452,
+      "sha256": "84820e81b9649e0a4b87495cda1427d28fdfb1888d74ce6790b64519f6cf5304"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/head.webp",
+      "size": 16932,
+      "sha256": "eb689f967318686a5866e37adfc48c3bcacab42040ae3f66f2d6bfbcc91a7634"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/hello.webp",
+      "size": 52732,
+      "sha256": "265f4c2e96d07535f9f17ca35a24f8389f20d587c7bc952abd47ebefb671bba5"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/loot.webp",
+      "size": 71416,
+      "sha256": "eda6eaa8925da3a3bec9d3a68292a8288ad29e2bcde9b92b1945d166538166b5"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/ok.webp",
+      "size": 58188,
+      "sha256": "d34dbe290c334344f0d007c979a9df3ffb0c47e76ad113124a74fffcb8d3bc63"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/peek.webp",
+      "size": 54834,
+      "sha256": "6845bcec8aaf19b50291fd0755fc76ed0020aebc29806953064b120a0a6e2af9"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/smug.webp",
+      "size": 54484,
+      "sha256": "49d56d23eb2cb3d3862f93b6599615bd4b1acd8e4ad4b335ac0b0277742b4b4c"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/tea.webp",
+      "size": 89116,
+      "sha256": "6606d723870c579da7bd188738354138a8d9fb0657697dfa35e5a3d3424aa44e"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/think.webp",
+      "size": 43524,
+      "sha256": "a3a58202de041c7b28ee103ed7535b32029073a2351aa0b81a3a7afe0eee4189"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/monk/yay.webp",
+      "size": 98578,
+      "sha256": "530f464152725807384d335581859360a4ea4d08f2b3a66dd145ce70c27d1467"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/tex/ink.webp",
+      "size": 61982,
+      "sha256": "1459ee51b40e0cb077f3a3df0636f96b75abc629ec30d50811fe256bd145de2a"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/tex/paper.webp",
+      "size": 55506,
+      "sha256": "63602c00cedf3d7aff4e19b79e992404c651df11d41f51d95f518a363039b96d"
+    },
+    {
+      "rel": "wwwroot/skins/comic/img/tex/specks.webp",
+      "size": 38794,
+      "sha256": "24ebb2778fb1003b9ce4a3a59589387d0a843d7843df42f6e1891858025db1c8"
+    },
+    {
+      "rel": "wwwroot/skins/feedback.js",
+      "size": 2076,
+      "sha256": "647fd93f70b922632f08732aaec2f49b71a245547f90093456a760db17c255e0",
+      "gz": {
+        "size": 1221
+      }
+    },
+    {
+      "rel": "wwwroot/skins/manager.js",
+      "size": 5072,
+      "sha256": "c8a30261846645f8a0e00ad2399a9db3a501a85eb1d644b4a799a64260e9f41c",
+      "gz": {
+        "size": 2554
+      }
+    },
+    {
+      "rel": "wwwroot/skins/skin-patch.css",
+      "size": 48056,
+      "sha256": "0bb63ad1abe8f1b2bb41d784c9d3fc7be08e798440d88b41421cda5198aa314c",
+      "gz": {
+        "size": 10778
+      }
+    },
+    {
+      "rel": "wwwroot/skins/skins.css",
+      "size": 1481,
+      "sha256": "195c66bf6e9e7f7a51c35891b148defc04badb27697621243c7f937322dfefcb",
+      "gz": {
+        "size": 682
+      }
+    },
+    {
+      "rel": "wwwroot/skins/skins.js",
+      "size": 1874,
+      "sha256": "7b0b8433b0755c870156de91fcaef31f086ddb44a5d2226e2c6bd2485377fcae",
+      "gz": {
+        "size": 1238
+      }
+    },
+    {
+      "rel": "wwwroot/styles.css",
+      "size": 24406,
+      "sha256": "af98c207943cc0f20eec1c41ad226fc4243b7946a0e9e70e19749ef90abdbdf2",
+      "gz": {
+        "size": 6779
+      }
+    },
+    {
+      "rel": "wwwroot/typography.css",
+      "size": 674,
+      "sha256": "eb7835de527a72a5c85dda7df6c3a75894beee2819eafd3dc1b871f6f3d1a3be",
+      "gz": {
+        "size": 338
+      }
+    },
+    {
+      "rel": "wwwroot/update/app.json",
+      "size": 35,
+      "sha256": "e0c4aee269be85bd2c8e000aa3b23d9b743b8c4ad0c41d89a346467137255717"
+    },
+    {
+      "rel": "wwwroot/update/appearance-check.js",
+      "size": 22221,
+      "sha256": "dc064d3c5eaeb80802ac059dc3c28082b42c42e9363dfc9d97787277abb66370",
+      "gz": {
+        "size": 8983
+      }
+    },
+    {
+      "rel": "wwwroot/update/apply.js",
+      "size": 2202,
+      "sha256": "11d0a567481caab64d55ec9769441d5c53c936a3166dd73364d65274803b93be",
+      "gz": {
+        "size": 1224
+      }
+    },
+    {
+      "rel": "wwwroot/update/bundled-manifest.json",
+      "size": 5780,
+      "sha256": "7b8f3c8006bec321172dc27639fc079ffd6be96645c999ce6778c2527f968b5f",
+      "gz": {
+        "size": 1408
+      }
+    },
+    {
+      "rel": "wwwroot/update/checks.js",
+      "size": 14554,
+      "sha256": "93e881da0c0ae7cba9a79c8f753d1689a357455b10662ad59d0cdda1d7f021be",
+      "gz": {
+        "size": 5944
+      }
+    },
+    {
+      "rel": "wwwroot/update/i18n-limits.js",
+      "size": 9682,
+      "sha256": "ba8441284e3afd5e567ac65d9b4f32ab686c7d1b8b58592df5b40afa29015479",
+      "gz": {
+        "size": 4618
+      }
+    },
+    {
+      "rel": "wwwroot/update/update.js",
+      "size": 15208,
+      "sha256": "c3e4f4f4899772672bdf8e76ec14d4a9185ddc847afe98507b657113a2fa7d99",
+      "gz": {
+        "size": 5852
+      }
+    }
+  ]
+}
