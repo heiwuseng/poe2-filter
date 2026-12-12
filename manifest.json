@@ -1,10 +1,39 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-12T02:22:44Z",
+  "generated": "2026-12-12T05:52:09.667Z",
   "app": {
-    "version": "1.0.16",
-    "page": "https://cnb.cool/heixiaoseng/filter/-/releases"
+    "version": "1.0.17",
+    "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
+    "say": {
+      "zh-CN": "程序与数据支持在线更新",
+      "zh-TW": "程式與資料支援線上更新",
+      "en": "App and data updates are available in the tool.",
+      "ja": "アプリとデータを更新できます。",
+      "ko": "프로그램과 데이터를 업데이트할 수 있습니다."
+    },
+    "update": {
+      "version": "1.0.17",
+      "minHost": 1,
+      "index": {
+        "zh": {
+          "path": "app/index-1.0.17-zh.json",
+          "size": 116454,
+          "sha256": "5f0d8fb0d24238dcbcfa99b0d7e1a183b8c8ec4342f1a3aa76192de24b7de80b",
+          "sig": "app/index-1.0.17-zh.sig"
+        },
+        "global": {
+          "path": "app/index-1.0.17-global.json",
+          "size": 115881,
+          "sha256": "61b3b8e189640d7575a5ab6fcec69bdfd32474842d8dd42cbd663b104b7d91c1",
+          "sig": "app/index-1.0.17-global.sig"
+        }
+      },
+      "download": {
+        "zh": 23997630,
+        "global": 23473788
+      }
+    }
   },
   "data": [
     {
