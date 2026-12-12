@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-12T09:05:04.141Z",
+  "generated": "2026-12-12T15:21:24.091Z",
   "app": {
-    "version": "1.0.19",
+    "version": "1.0.20",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "修复：游戏改名后旧过滤器读取失败，更新后自动重装",
-      "zh-TW": "修正：物品改名致舊過濾器失效，更新後自動重裝",
-      "en": "Auto-reinstall fixes filters after item renames",
-      "ja": "改名で読めないフィルターを更新後に自動再導入",
-      "ko": "이름 변경으로 깨진 필터, 업데이트 후 자동 재설치"
+      "zh-CN": "修复：遗物、副本道具、血石、塞维拉印记提示音",
+      "zh-TW": "修正：遺物、副本道具、血石、塞維拉印記提示音",
+      "en": "Fix relic, instance, bloodstone & signet sounds",
+      "ja": "遺物・ダンジョン品・血石・セヴィラの印の音を修正",
+      "ko": "유물·인스턴스 물품·혈석·세비라 인장 소리 수정"
     },
     "update": {
-      "version": "1.0.19",
+      "version": "1.0.20",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.19-zh.json",
+          "path": "app/index-1.0.20-zh.json",
           "size": 116454,
-          "sha256": "cd8071891492fdb64a776f4ceb8ec78d419374ddf4976346a41251dc909c60de",
-          "sig": "app/index-1.0.19-zh.sig"
+          "sha256": "3ced15cf416c91b4ce380e100253f5c347f4ca66071a29d42f92f97ec5b3b202",
+          "sig": "app/index-1.0.20-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.19-global.json",
+          "path": "app/index-1.0.20-global.json",
           "size": 115881,
-          "sha256": "9795733d266f45384fbbc5b369886150eb476fe27d15ad3b78849b3f35bb440d",
-          "sig": "app/index-1.0.19-global.sig"
+          "sha256": "686e142a25f031ab916a2a3eb65d9b13742f6b60ec4f8afe9160b2e64f95d35f",
+          "sig": "app/index-1.0.20-global.sig"
         }
       },
       "download": {
-        "zh": 5972913,
-        "global": 5975987
+        "zh": 6243854,
+        "global": 6244173
       }
     }
   },
@@ -39,7 +39,7 @@
     {
       "kind": "library",
       "id": "hws",
-      "rev": 4,
+      "rev": 5,
       "minApp": "1.0.0",
       "packages": [
         "zh",
@@ -48,14 +48,14 @@
         "ja",
         "ko"
       ],
-      "path": "data/library_r4.json",
-      "size": 2289174,
-      "sha256": "f5ba03962ce5440f1fe8aefb3cba59a8014ee9ef689d4af09babd94de3a5d338"
+      "path": "data/library_r5.json",
+      "size": 2289226,
+      "sha256": "b8a29adfd0147f0bd220695c1520ac48789e0be0ccecd281afd4f3b900b2ebde"
     },
     {
       "kind": "catalog",
       "id": "items",
-      "rev": 4,
+      "rev": 5,
       "minApp": "1.0.2",
       "packages": [
         "zh",
@@ -64,14 +64,14 @@
         "ja",
         "ko"
       ],
-      "path": "data/catalog_r4.json",
-      "size": 1062766,
-      "sha256": "bd21f62ce3845f8ea3ee80710f591d09ce007669230dd5140e4b45071f9919b6"
+      "path": "data/catalog_r5.json",
+      "size": 1062892,
+      "sha256": "43f260f92ac33c1de41b36aaf2c4d79febe58f80281f5640392245c5eb139f08"
     },
     {
       "kind": "prices",
       "id": "snapshot",
-      "rev": 4,
+      "rev": 5,
       "minApp": "1.0.0",
       "packages": [
         "zh",
@@ -80,7 +80,7 @@
         "ja",
         "ko"
       ],
-      "path": "data/prices_r4.json",
+      "path": "data/prices_r5.json",
       "size": 353476,
       "sha256": "f7ccafb88d1c3f26831ff19b232b2c7c23d2b178909296e4ddb22022192ee611"
     }
