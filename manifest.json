@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-13T06:36:43.841Z",
+  "generated": "2026-12-13T16:06:44.926Z",
   "app": {
-    "version": "1.0.22",
+    "version": "1.0.23",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "更正呆哈拿语音包署名",
-      "zh-TW": "更正呆哈拿語音包署名",
-      "en": "Corrected the Daihana voice pack credit",
-      "ja": "Daihana ボイスパックの表記を修正",
-      "ko": "Daihana 음성 팩 이름 수정"
+      "zh-CN": "点「立即更新」后重启，程序和数据分开显示",
+      "zh-TW": "按「立即更新」後重啟，程式與資料分開顯示",
+      "en": "Select Update now, then restart the tool.",
+      "ja": "「今すぐ更新」を押してツールを再起動",
+      "ko": "지금 업데이트 후 도구를 다시 시작하세요"
     },
     "update": {
-      "version": "1.0.22",
+      "version": "1.0.23",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.22-zh.json",
+          "path": "app/index-1.0.23-zh.json",
           "size": 116454,
-          "sha256": "f9b3ab53c65d0dfb33ae3ad7aa6e41748e1e294b22268134c70f1296059f78d5",
-          "sig": "app/index-1.0.22-zh.sig"
+          "sha256": "b64b7f4e407225ffef311316d63b6d154158c68e204d8ae5ab9f607763c2a423",
+          "sig": "app/index-1.0.23-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.22-global.json",
+          "path": "app/index-1.0.23-global.json",
           "size": 115881,
-          "sha256": "02445d69921a3168cf280a51d92a70594bd02ae25522b7b0bf460923a549dfa0",
-          "sig": "app/index-1.0.22-global.sig"
+          "sha256": "b152435546388e0ace482c70e38e343424388c1ae426990c2892a93d975a8a4f",
+          "sig": "app/index-1.0.23-global.sig"
         }
       },
       "download": {
-        "zh": 6410822,
-        "global": 6414395
+        "zh": 6100779,
+        "global": 6101284
       }
     }
   },
