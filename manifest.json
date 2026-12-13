@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-13T05:45:13.178Z",
+  "generated": "2026-12-13T06:36:43.841Z",
   "app": {
-    "version": "1.0.21",
+    "version": "1.0.22",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "剧情开荒现在默认显示所有掉落",
-      "zh-TW": "劇情拓荒現在預設顯示所有掉落",
-      "en": "Campaign now shows all drops by default",
-      "ja": "キャンペーンの初期設定ですべてのドロップを表示",
-      "ko": "캠페인 기본 설정에서 모든 아이템 표시"
+      "zh-CN": "更正呆哈拿语音包署名",
+      "zh-TW": "更正呆哈拿語音包署名",
+      "en": "Corrected the Daihana voice pack credit",
+      "ja": "Daihana ボイスパックの表記を修正",
+      "ko": "Daihana 음성 팩 이름 수정"
     },
     "update": {
-      "version": "1.0.21",
+      "version": "1.0.22",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.21-zh.json",
+          "path": "app/index-1.0.22-zh.json",
           "size": 116454,
-          "sha256": "fea76eb19fabc6819d525346e29e40470123283c51cbc55ccac06e8b8c2eeacd",
-          "sig": "app/index-1.0.21-zh.sig"
+          "sha256": "f9b3ab53c65d0dfb33ae3ad7aa6e41748e1e294b22268134c70f1296059f78d5",
+          "sig": "app/index-1.0.22-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.21-global.json",
+          "path": "app/index-1.0.22-global.json",
           "size": 115881,
-          "sha256": "c16fab2e20eeb202d680a93607e70438c72e729fe43d56bc795342b64c947816",
-          "sig": "app/index-1.0.21-global.sig"
+          "sha256": "02445d69921a3168cf280a51d92a70594bd02ae25522b7b0bf460923a549dfa0",
+          "sig": "app/index-1.0.22-global.sig"
         }
       },
       "download": {
-        "zh": 6482672,
-        "global": 6485405
+        "zh": 6410822,
+        "global": 6414395
       }
     }
   },
@@ -55,7 +55,7 @@
     {
       "kind": "catalog",
       "id": "items",
-      "rev": 6,
+      "rev": 7,
       "minApp": "1.0.2",
       "packages": [
         "zh",
@@ -64,9 +64,9 @@
         "ja",
         "ko"
       ],
-      "path": "data/catalog_r6.json",
+      "path": "data/catalog_r7.json",
       "size": 1062892,
-      "sha256": "7d5f78d4980e89ec7380373c21cc7c583cbde7a235bf8ac68778f47991224585"
+      "sha256": "a93e768f79159b8b71776fda0bc360f2134a56c024ae8f1aa0920c9528577dbf"
     },
     {
       "kind": "prices",
