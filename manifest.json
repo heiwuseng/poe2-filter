@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-14T01:21:09.650Z",
+  "generated": "2026-12-14T03:19:51.498Z",
   "app": {
-    "version": "1.0.25",
+    "version": "1.0.26",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "更新和安装说明已合并到同一窗口。",
-      "zh-TW": "更新與安裝說明已整合至同一視窗。",
-      "en": "Version and setup help in one update window.",
-      "ja": "バージョンと導入手順を更新画面にまとめました。",
-      "ko": "업데이트 창에 버전과 설치 안내를 모았습니다."
+      "zh-CN": "离线分享，输入 82828282 用同款",
+      "zh-TW": "離線分享，輸入 82828282 用同款",
+      "en": "Share offline. Use 82828282 for mapping.",
+      "ja": "オフライン共有。マップ用は 82828282",
+      "ko": "오프라인 공유. 맵 필터는 82828282"
     },
     "update": {
-      "version": "1.0.25",
+      "version": "1.0.26",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.25-zh.json",
-          "size": 116455,
-          "sha256": "0fa4cec8e1e215313d62a115d15bb2e131fe072baca252d5514b37141ac9fca0",
-          "sig": "app/index-1.0.25-zh.sig"
+          "path": "app/index-1.0.26-zh.json",
+          "size": 116921,
+          "sha256": "dd9fb7e847f877557dca0da7053d9531fd537c26e8c100249cbac5f21c5ccb57",
+          "sig": "app/index-1.0.26-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.25-global.json",
-          "size": 115882,
-          "sha256": "fc8aaaca84753e38783f982ee9e661528ded0d1125f33bc25bfb896b02d9cbb8",
-          "sig": "app/index-1.0.25-global.sig"
+          "path": "app/index-1.0.26-global.json",
+          "size": 116348,
+          "sha256": "94bb87921926f15ed39bbec82be5919ad13802e10b4f0825361408580f54e6bb",
+          "sig": "app/index-1.0.26-global.sig"
         }
       },
       "download": {
-        "zh": 6121882,
-        "global": 6123037
+        "zh": 6426586,
+        "global": 6427844
       }
     }
   },
