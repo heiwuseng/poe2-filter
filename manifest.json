@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-13T16:06:44.926Z",
+  "generated": "2026-12-14T00:27:11.764Z",
   "app": {
-    "version": "1.0.23",
+    "version": "1.0.24",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "点「立即更新」后重启，程序和数据分开显示",
-      "zh-TW": "按「立即更新」後重啟，程式與資料分開顯示",
-      "en": "Select Update now, then restart the tool.",
-      "ja": "「今すぐ更新」を押してツールを再起動",
-      "ko": "지금 업데이트 후 도구를 다시 시작하세요"
+      "zh-CN": "补齐轻盈之刃等 21 件装备，支持按武器类型筛选",
+      "zh-TW": "補齊 21 件裝備，可依武器類型篩選",
+      "en": "21 more bases and a weapon type filter",
+      "ja": "装備ベース21種と武器種フィルターを追加",
+      "ko": "장비 21종과 무기 유형 필터 추가"
     },
     "update": {
-      "version": "1.0.23",
+      "version": "1.0.24",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.23-zh.json",
+          "path": "app/index-1.0.24-zh.json",
           "size": 116454,
-          "sha256": "b64b7f4e407225ffef311316d63b6d154158c68e204d8ae5ab9f607763c2a423",
-          "sig": "app/index-1.0.23-zh.sig"
+          "sha256": "2fd53568d8c8af129b16c4b4fa4330bfa3b489ed65a2ce252125785619508998",
+          "sig": "app/index-1.0.24-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.23-global.json",
+          "path": "app/index-1.0.24-global.json",
           "size": 115881,
-          "sha256": "b152435546388e0ace482c70e38e343424388c1ae426990c2892a93d975a8a4f",
-          "sig": "app/index-1.0.23-global.sig"
+          "sha256": "ebf75d758cc5a9c819d63468354a1de8f89f562db35b42793f50615d177a1328",
+          "sig": "app/index-1.0.24-global.sig"
         }
       },
       "download": {
-        "zh": 6100779,
-        "global": 6101284
+        "zh": 6735340,
+        "global": 6737120
       }
     }
   },
@@ -39,7 +39,7 @@
     {
       "kind": "library",
       "id": "hws",
-      "rev": 6,
+      "rev": 8,
       "minApp": "1.0.0",
       "packages": [
         "zh",
@@ -48,14 +48,14 @@
         "ja",
         "ko"
       ],
-      "path": "data/library_r6.json",
-      "size": 2291074,
-      "sha256": "35aaeaef15c877c6d061b6bbf9225392f43a70e54d3cb6996e4ca79694dbc477"
+      "path": "data/library_r8.json",
+      "size": 2296638,
+      "sha256": "9d18b6dcbd7e734e9f8b5d320ca90337dcad8877e1d8958b11f911d583c5bcac"
     },
     {
       "kind": "catalog",
       "id": "items",
-      "rev": 7,
+      "rev": 8,
       "minApp": "1.0.2",
       "packages": [
         "zh",
@@ -64,9 +64,9 @@
         "ja",
         "ko"
       ],
-      "path": "data/catalog_r7.json",
-      "size": 1062892,
-      "sha256": "a93e768f79159b8b71776fda0bc360f2134a56c024ae8f1aa0920c9528577dbf"
+      "path": "data/catalog_r8.json",
+      "size": 1067460,
+      "sha256": "8700817550df59547a2acd29083bdccb32939a3e92bc40b880a0af9dac20568b"
     },
     {
       "kind": "prices",
