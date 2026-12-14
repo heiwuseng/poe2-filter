@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-14T00:27:11.764Z",
+  "generated": "2026-12-14T01:21:09.650Z",
   "app": {
-    "version": "1.0.24",
+    "version": "1.0.25",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "补齐轻盈之刃等 21 件装备，支持按武器类型筛选",
-      "zh-TW": "補齊 21 件裝備，可依武器類型篩選",
-      "en": "21 more bases and a weapon type filter",
-      "ja": "装備ベース21種と武器種フィルターを追加",
-      "ko": "장비 21종과 무기 유형 필터 추가"
+      "zh-CN": "更新和安装说明已合并到同一窗口。",
+      "zh-TW": "更新與安裝說明已整合至同一視窗。",
+      "en": "Version and setup help in one update window.",
+      "ja": "バージョンと導入手順を更新画面にまとめました。",
+      "ko": "업데이트 창에 버전과 설치 안내를 모았습니다."
     },
     "update": {
-      "version": "1.0.24",
+      "version": "1.0.25",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.24-zh.json",
-          "size": 116454,
-          "sha256": "2fd53568d8c8af129b16c4b4fa4330bfa3b489ed65a2ce252125785619508998",
-          "sig": "app/index-1.0.24-zh.sig"
+          "path": "app/index-1.0.25-zh.json",
+          "size": 116455,
+          "sha256": "0fa4cec8e1e215313d62a115d15bb2e131fe072baca252d5514b37141ac9fca0",
+          "sig": "app/index-1.0.25-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.24-global.json",
-          "size": 115881,
-          "sha256": "ebf75d758cc5a9c819d63468354a1de8f89f562db35b42793f50615d177a1328",
-          "sig": "app/index-1.0.24-global.sig"
+          "path": "app/index-1.0.25-global.json",
+          "size": 115882,
+          "sha256": "fc8aaaca84753e38783f982ee9e661528ded0d1125f33bc25bfb896b02d9cbb8",
+          "sig": "app/index-1.0.25-global.sig"
         }
       },
       "download": {
-        "zh": 6735340,
-        "global": 6737120
+        "zh": 6121882,
+        "global": 6123037
       }
     }
   },
