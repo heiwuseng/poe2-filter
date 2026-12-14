@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-14T03:19:51.498Z",
+  "generated": "2026-12-14T06:21:05.845Z",
   "app": {
-    "version": "1.0.26",
+    "version": "1.0.27",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "离线分享，输入 82828282 用同款",
-      "zh-TW": "離線分享，輸入 82828282 用同款",
-      "en": "Share offline. Use 82828282 for mapping.",
-      "ja": "オフライン共有。マップ用は 82828282",
-      "ko": "오프라인 공유. 맵 필터는 82828282"
+      "zh-CN": "千岛行情每小时更新，使用统计可选",
+      "zh-TW": "千島行情每小時更新，使用統計可選",
+      "en": "Hourly CN prices and optional usage stats",
+      "ja": "中国版の時価を毎時更新。利用統計は任意",
+      "ko": "중국 시세 매시간 갱신 및 사용 통계 선택"
     },
     "update": {
-      "version": "1.0.26",
+      "version": "1.0.27",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.26-zh.json",
+          "path": "app/index-1.0.27-zh.json",
           "size": 116921,
-          "sha256": "dd9fb7e847f877557dca0da7053d9531fd537c26e8c100249cbac5f21c5ccb57",
-          "sig": "app/index-1.0.26-zh.sig"
+          "sha256": "cfdb859360a9322bd2a6f1acc9bc1d44df6e49481d58b661901cec2a82b41681",
+          "sig": "app/index-1.0.27-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.26-global.json",
+          "path": "app/index-1.0.27-global.json",
           "size": 116348,
-          "sha256": "94bb87921926f15ed39bbec82be5919ad13802e10b4f0825361408580f54e6bb",
-          "sig": "app/index-1.0.26-global.sig"
+          "sha256": "56bbb0c08c8bede56084c1b4a20d9c26e638199001da32098478cd7c35470b7a",
+          "sig": "app/index-1.0.27-global.sig"
         }
       },
       "download": {
-        "zh": 6426586,
-        "global": 6427844
+        "zh": 5937911,
+        "global": 5939691
       }
     }
   },
