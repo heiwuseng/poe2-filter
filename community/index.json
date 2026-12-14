@@ -1,7 +1,7 @@
 {
   "format": "hws-community",
   "formatVersion": 1,
-  "updatedAt": "2026-12-11T11:55:00Z",
+  "updatedAt": "2026-12-14T06:35:57Z",
   "rotateEveryDays": 5,
   "nextRotateDate": "2026-12-15",
   "wechatExpiresDate": "2026-12-15",
@@ -53,13 +53,14 @@
       "url": "https://qiandao.com/currency/currency-zone?islandId=301000&utm=heiwuseng_promo"
     },
     "priceApi": {
-      "enabled": false,
-      "provider": "千岛实时物价",
-      "cnSummaryUrl": ""
+      "enabled": true,
+      "provider": "千岛",
+      "cnSummaryUrl": "https://hws-filter-private-stats.sixone561214.workers.dev/v1/prices/cn"
     }
   },
   "telemetry": {
-    "enabled": false,
-    "endpoint": ""
+    "enabled": true,
+    "endpoint": "",
+    "eventsUrl": "https://hws-filter-private-stats.sixone561214.workers.dev/v1/event"
   }
 }
