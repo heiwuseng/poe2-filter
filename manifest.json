@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-14T06:21:05.845Z",
+  "generated": "2026-12-16T10:43:18.749Z",
   "app": {
-    "version": "1.0.27",
+    "version": "1.0.28",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "千岛行情每小时更新，使用统计可选",
-      "zh-TW": "千島行情每小時更新，使用統計可選",
-      "en": "Hourly CN prices and optional usage stats",
-      "ja": "中国版の時価を毎時更新。利用統計は任意",
-      "ko": "중국 시세 매시간 갱신 및 사용 통계 선택"
+      "zh-CN": "去掉物价显示，皮肤按种类重配色",
+      "zh-TW": "移除物價顯示，外觀按種類重新配色",
+      "en": "Prices hidden; skins recolored by type",
+      "ja": "価格表示を廃止、スキンを種類別に再配色",
+      "ko": "가격 표시 제거, 스킨 종류별 재배색"
     },
     "update": {
-      "version": "1.0.27",
+      "version": "1.0.28",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.27-zh.json",
-          "size": 116921,
-          "sha256": "cfdb859360a9322bd2a6f1acc9bc1d44df6e49481d58b661901cec2a82b41681",
-          "sig": "app/index-1.0.27-zh.sig"
+          "path": "app/index-1.0.28-zh.json",
+          "size": 117731,
+          "sha256": "0a0d07372b3e269ba8c4eab8855cb69c78a0866fa8a3d77b2390331f90cd4c7c",
+          "sig": "app/index-1.0.28-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.27-global.json",
-          "size": 116348,
-          "sha256": "56bbb0c08c8bede56084c1b4a20d9c26e638199001da32098478cd7c35470b7a",
-          "sig": "app/index-1.0.27-global.sig"
+          "path": "app/index-1.0.28-global.json",
+          "size": 117158,
+          "sha256": "f862955eb1589fa9661e99ca2551dc7a0d066ed5d41e683478802b3f55589970",
+          "sig": "app/index-1.0.28-global.sig"
         }
       },
       "download": {
-        "zh": 5937911,
-        "global": 5939691
+        "zh": 6866149,
+        "global": 6869635
       }
     }
   },
