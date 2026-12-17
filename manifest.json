@@ -1,7 +1,7 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-16T10:43:18.749Z",
+  "generated": "2026-12-17T03:48:09.342Z",
   "app": {
     "version": "1.0.28",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
@@ -36,6 +36,33 @@
     }
   },
   "data": [
+    {
+      "kind": "library",
+      "id": "hws",
+      "rev": 9,
+      "minApp": "1.0.28",
+      "packages": [
+        "zh"
+      ],
+      "path": "data/library_r9_zh.json",
+      "size": 2296388,
+      "sha256": "e2118c31e419858b1bf0e00302dd86a21f4dad1ae32fbcc8b1042cb2852d0c72"
+    },
+    {
+      "kind": "library",
+      "id": "hws",
+      "rev": 9,
+      "minApp": "1.0.28",
+      "packages": [
+        "global",
+        "en",
+        "ja",
+        "ko"
+      ],
+      "path": "data/library_r9.json",
+      "size": 2296388,
+      "sha256": "1b8136197dcd78555d920a3641fc5d853f8d28fb443a5356c10f16f4801dcaac"
+    },
     {
       "kind": "library",
       "id": "hws",
