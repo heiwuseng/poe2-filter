@@ -1,0 +1,1 @@
+{"version":"1.0.30","edition":"global","say":{"zh-CN":"游戏里没有的名字自动跳过，不再整份报错","zh-TW":"遊戲裡沒有的名稱自動略過，不再整份報錯","en":"Unknown item names are skipped, no load errors","ja":"存在しない名前は自動で除外、読込エラーなし","ko":"없는 이름은 자동 제외, 불러오기 오류 없음"}}
