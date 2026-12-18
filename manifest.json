@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-18T03:45:26.504Z",
+  "generated": "2026-12-18T17:42:43.185Z",
   "app": {
-    "version": "1.0.31",
+    "version": "1.0.32",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "同款原样装进游戏也跳过游戏里没有的名字",
-      "zh-TW": "同款原樣裝進遊戲也略過遊戲裡沒有的名稱",
-      "en": "Exact copies also skip unknown item names",
-      "ja": "そのまま導入でも存在しない名前を除外",
-      "ko": "그대로 설치도 없는 이름은 자동 제외"
+      "zh-CN": "默认改为无编号总次数统计，可随时全部关闭",
+      "zh-TW": "預設改為無編號總次數統計，可隨時全部關閉",
+      "en": "Default to ID-less total counts; disable anytime",
+      "ja": "既定をIDなしの合計集計に変更、いつでもオフ可能",
+      "ko": "기본값을 ID 없는 총 횟수 집계로 변경"
     },
     "update": {
-      "version": "1.0.31",
+      "version": "1.0.32",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.0.31-zh.json",
+          "path": "app/index-1.0.32-zh.json",
           "size": 118147,
-          "sha256": "1be60ed01bc87553006385f21b50400d7d86cae1702b6f3b88c9ba99a28921bd",
-          "sig": "app/index-1.0.31-zh.sig"
+          "sha256": "809914870cae76530091a41efdfcf6c9081436b7bba784f8dcbe5f06fd1a8d38",
+          "sig": "app/index-1.0.32-zh.sig"
         },
         "global": {
-          "path": "app/index-1.0.31-global.json",
+          "path": "app/index-1.0.32-global.json",
           "size": 117574,
-          "sha256": "5f93d4eea8e9215505582a8b39b2a70b9ea3298de1e91af8a04ec0b51d0fe1ff",
-          "sig": "app/index-1.0.31-global.sig"
+          "sha256": "2c67e1746bc5bc1c5243d9d714a9179e6c9bb15332552577d1aa6cb2acc31351",
+          "sig": "app/index-1.0.32-global.sig"
         }
       },
       "download": {
-        "zh": 916865,
-        "global": 916336
+        "zh": 406300,
+        "global": 405750
       }
     }
   },
