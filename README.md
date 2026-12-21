@@ -1,26 +1,24 @@
-# Rogue Monk PoE2 Filter
+# 黑小僧过滤器 · Rogue Monk PoE2 Filter
 
-**Free Visual Loot Filter Customizer & Regex Builder for Path of Exile 2 (PoE 2 · 1.0)**
+Free visual item filter editor and regex builder for Path of Exile 2.
 
-> **Download v1.0.12 (Windows 10/11 x64, English Default · 5 Languages Built-in):** [GitHub Releases](https://github.com/heiwuseng/poe2-filter/releases/latest)
+## 中文版 v1.10.12 · 国服、国际服通用
 
----
+[国内下载（CNB）](https://cnb.cool/heixiaoseng/filter/-/releases/tag/v1.10.12) · [备用下载（GitHub）](https://github.com/heiwuseng/poe2-filter/releases/tag/v1.10.12) · [网盘与安装说明](https://docs.qq.com/doc/DWGhZREpaZVJPamFZ)
 
-## Download & Quick Start (`Rogue Monk PoE2 Filter` v1.0.12)
+**这次需要重新下载。** 下载 `HeiXiaoSeng_Filter_v1.10.12_zh_lite.zip`，约 30 MB。网盘里叫「黑小僧过滤器_双服通用_v1.10.12.zip」。任选一份即可。
 
-- **Download:** Grab `RogueMonk_PoE2_Filter_v1.0.12_win-x64.zip` from [GitHub Releases](https://github.com/heiwuseng/poe2-filter/releases/latest).
-- **Self-Contained:** Includes the .NET 8 desktop runtime — extract the full ZIP folder and double-click `RogueMonkPoE2Filter.exe`.
-- **English Default + 5 Built-in Languages:** Launches in **English** by default (both Loot Filter UI and Regex game language). Switch anytime via top-right **⚙ Settings** between `English` / `日本語` / `한국어` / `繁體中文` / `简体中文`.
-- **Infinite Vector Canvas & Pruned UI (v1.0.12):** Zoom smoothly (`32%–240%`) with crisp vector labels over a sunlit Vaal courtyard infinite floor, unobstructed on-canvas hidden-items zone with 1-click Restore All, streamlined Settings menu, and extract-before-launch guard.
-- **PoE 2 `1.0.0.1` Zero-Error Rules:** Full `Tower Shields / Targes / Crest Shields` split + 82 new 1.0 items & 46 new uniques; Stage 6 `Custom` hides 0 items by default; 1-click custom audio filename auto-sync & large sound manager.
-- **100% Native `.filter` Files Only:** Generates standard plain-text `.filter` files locally — zero client-file modification, zero process injection, and zero game memory access.
+1. 保存方案并关闭旧版。保留旧文件夹，把压缩包完整解压到新文件夹。
+2. 双击「黑小僧过滤器.exe」。支持 Windows 10 / 11 x64，缺少 .NET 8 桌面运行时（x64）或 WebView2 时请按提示安装。
+3. 确认方案和声音，点「装进游戏」。在游戏中刷新物品过滤器，选中要用的方案并保存。
 
----
+想让白装和蓝装更醒目，在「正则搜索」右边打开「底材速查」。勾好要捡的底材和最低物等，点「应用到六个阶段」，再装进游戏并刷新。只影响当前方案。光柱用于提醒拾取，价格是国服挂牌参考。
 
-## 中文用户说明
+新用户同意说明并首次成功打开后，工具只发送一次数字 1，统计首次使用次数。不发设备编号，断网不补发，后续使用不再统计。检查更新、浏览社区和刷新行情会另外联网。
 
-- 本 GitHub 仓库发布的 `RogueMonk_PoE2_Filter_v1.0.12_win-x64.zip` 默认界面与正则语言为 **English**，内置五国语言——打开后点右上角 **⚙ Settings** 即可随时切回 **简体中文 / 繁體中文**。
-- 国服 / 国际服中文默认版同步提供于国内网盘分流；规则库、道具目录与精选模板支持软件内一键在线热更新。
+## Multilingual edition · Rogue Monk PoE2 Filter
+
+The latest Chinese release, v1.10.12, has a Simplified Chinese interface. For the multilingual edition, keep your current installation or download [Rogue Monk v1.0.32](https://github.com/heiwuseng/poe2-filter/releases/tag/v1.0.32). Choose `RogueMonk_PoE2_Filter_v1.0.32_win-x64.zip` and extract the complete archive to a new folder. This earlier version has its own usage statistics settings. See its release notes for details.
 
 ---
 
