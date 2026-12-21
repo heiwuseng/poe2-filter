@@ -1,38 +1,16 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-18T17:42:43.185Z",
+  "generated": "2026-12-21T11:46:20.479Z",
   "app": {
-    "version": "1.0.32",
+    "version": "1.10.12",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "默认改为无编号总次数统计，可随时全部关闭",
-      "zh-TW": "預設改為無編號總次數統計，可隨時全部關閉",
-      "en": "Default to ID-less total counts; disable anytime",
-      "ja": "既定をIDなしの合計集計に変更、いつでもオフ可能",
-      "ko": "기본값을 ID 없는 총 횟수 집계로 변경"
-    },
-    "update": {
-      "version": "1.0.32",
-      "minHost": 1,
-      "index": {
-        "zh": {
-          "path": "app/index-1.0.32-zh.json",
-          "size": 118147,
-          "sha256": "809914870cae76530091a41efdfcf6c9081436b7bba784f8dcbe5f06fd1a8d38",
-          "sig": "app/index-1.0.32-zh.sig"
-        },
-        "global": {
-          "path": "app/index-1.0.32-global.json",
-          "size": 117574,
-          "sha256": "2c67e1746bc5bc1c5243d9d714a9179e6c9bb15332552577d1aa6cb2acc31351",
-          "sig": "app/index-1.0.32-global.sig"
-        }
-      },
-      "download": {
-        "zh": 406300,
-        "global": 405750
-      }
+      "zh-CN": "新版已上线，这次请重新下载。关闭旧版，把 v1.10.12 完整解压到新文件夹，双击「黑小僧过滤器.exe」。请先保留旧文件夹。新增底材速查和双色高亮。",
+      "zh-TW": "本次推出簡體中文版，需重新下載。請關閉舊版，把完整壓縮檔解壓到新資料夾。使用國際語言版的玩家可繼續用原版。",
+      "en": "This release is in Simplified Chinese. Download the ZIP separately and extract it into a new folder. For the multilingual edition, please keep your current version.",
+      "ja": "今回は簡体字中国語版のみです。ZIP を再ダウンロードし、新しいフォルダーに展開してください。多言語版をお使いの方は、今のバージョンを引き続きご利用ください。",
+      "ko": "이번 릴리스는 중국어 간체 버전입니다. ZIP을 다시 내려받아 새 폴더에 압축을 풀어 주세요. 다국어 버전은 현재 버전을 계속 사용해 주세요."
     }
   },
   "data": [
