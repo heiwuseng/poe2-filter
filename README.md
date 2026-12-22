@@ -16,9 +16,13 @@ Free visual item filter editor and regex builder for Path of Exile 2.
 
 新用户同意说明并首次成功打开后，工具只发送一次数字 1，统计首次使用次数。不发设备编号，断网不补发，后续使用不再统计。检查更新、浏览社区和刷新行情会另外联网。
 
-## Multilingual edition · Rogue Monk PoE2 Filter
+## Multilingual edition · Rogue Monk PoE2 Filter v1.10.12
 
-The latest Chinese release, v1.10.12, has a Simplified Chinese interface. For the multilingual edition, keep your current installation or download [Rogue Monk v1.0.32](https://github.com/heiwuseng/poe2-filter/releases/tag/v1.0.32). Choose `RogueMonk_PoE2_Filter_v1.0.32_win-x64.zip` and extract the complete archive to a new folder. This earlier version has its own usage statistics settings. See its release notes for details.
+Download **`RogueMonk_PoE2_Filter_v1.10.12_win-x64.zip`** from [GitHub Releases (v1.10.12)](https://github.com/heiwuseng/poe2-filter/releases/tag/v1.10.12) (Windows 10/11 x64, self-contained .NET runtime — extract the full archive to a new folder and double-click `RogueMonkPoE2Filter.exe`).
+
+- **English default + 5 built-in languages**: Switch anytime in **Settings** between **English / 繁體中文 / 日本語 / 한국어 / 简体中文**.
+- **Base Lookup & Dual-Color Highlight**: Browse all **1,091 base items** (58 season picks pre-selected), choose Normal/Magic & min ilvl, customize normal & exceptional beam colors, and apply to all 6 stages.
+- **Custom Sounds & Community Presets**: Supports up to 20 custom MP3/WAV alerts and offline NeverSink presets. No usage count is sent by the global edition.
 
 ---
 
