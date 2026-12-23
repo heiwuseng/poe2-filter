@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-23T03:00:54.559Z",
+  "generated": "2026-12-23T05:55:16.500Z",
   "app": {
-    "version": "1.10.13",
+    "version": "1.10.14",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "独立物价补丁入口改为浏览器一键直接下载压缩包，并附百度网盘备用链接；后续物价补丁发新版时支持云端同步最新直链。",
-      "zh-TW": "獨立物價補丁入口改為瀏覽器一鍵直接下載壓縮檔，並附備用下載入口；後續補丁更新支援雲端同步最新直連。",
-      "en": "The optional price patch button now downloads the ZIP directly via your browser, with a backup mirror link and remote link sync for future patch updates.",
-      "ja": "任意の相場パッチのボタンからブラウザーでZIPを直接ダウンロードできるようになり、予備リンクと将来の自動リンク更新にも対応しました。",
-      "ko": "선택 사항인 시세 패치 버튼에서 브라우저로 ZIP을 바로 다운로드할 수 있도록 개선했으며, 예비 링크와 향후 원격 링크 동기화를 지원합니다."
+      "zh-CN": "底材速查里金光戒指默认从物等 80 开始提示。戒指没有卓越底材，相关提示已去掉。已保存的方案保留原来的物等。",
+      "zh-TW": "底材速查中的金光戒指預設從物等 80 開始提示。戒指沒有卓越底材，相關提示已移除。已儲存的方案保留原本的物等。",
+      "en": "Gold Rings in the base finder are now highlighted from item level 80 by default. Exceptional alerts are removed for rings, which have no Exceptional bases. Saved presets keep their item levels.",
+      "ja": "ベース早見表のゴールドリングは、初期設定でアイテムレベル80から通知します。卓越ベースのない指輪から卓越通知を削除しました。保存済みプリセットのアイテムレベルは変わりません。",
+      "ko": "베이스 찾기의 황금 반지는 이제 기본적으로 아이템 레벨 80부터 표시됩니다. 우수 베이스가 없는 반지에서는 우수 알림을 제거했습니다. 저장된 프리셋의 아이템 레벨은 유지됩니다."
     },
     "update": {
-      "version": "1.10.13",
+      "version": "1.10.14",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.10.13-zh.json",
-          "size": 117309,
-          "sha256": "5d9c33a97e7724208758a1ba728cb9edd0fcea0525d2dc7e5f64f48f9bbe6c9d",
-          "sig": "app/index-1.10.13-zh.sig"
+          "path": "app/index-1.10.14-zh.json",
+          "size": 117310,
+          "sha256": "a5ae30941b16334ae3c4c20e4c23c49f62028726ccdafcf7e5ae4dcc199a11d0",
+          "sig": "app/index-1.10.14-zh.sig"
         },
         "global": {
-          "path": "app/index-1.10.13-global.json",
-          "size": 116736,
-          "sha256": "71f49c48cd2fb27757d13cc3c0a784fbe0367b214b8fb549bb695fe7faca00a6",
-          "sig": "app/index-1.10.13-global.sig"
+          "path": "app/index-1.10.14-global.json",
+          "size": 116737,
+          "sha256": "8808f03e0cec3cd9ae7847c3a98a574e34fe22eead8f8b390e07d934543c2888",
+          "sig": "app/index-1.10.14-global.sig"
         }
       },
       "download": {
-        "zh": 26613726,
-        "global": 26087602
+        "zh": 6236541,
+        "global": 6237078
       }
     }
   },
