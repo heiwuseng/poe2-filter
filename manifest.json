@@ -1,16 +1,38 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-21T11:46:20.479Z",
+  "generated": "2026-12-23T03:00:54.559Z",
   "app": {
-    "version": "1.10.12",
+    "version": "1.10.13",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "新版已上线，这次请重新下载。关闭旧版，把 v1.10.12 完整解压到新文件夹，双击「黑小僧过滤器.exe」。请先保留旧文件夹。新增底材速查和双色高亮。",
-      "zh-TW": "本次推出簡體中文版，需重新下載。請關閉舊版，把完整壓縮檔解壓到新資料夾。使用國際語言版的玩家可繼續用原版。",
-      "en": "This release is in Simplified Chinese. Download the ZIP separately and extract it into a new folder. For the multilingual edition, please keep your current version.",
-      "ja": "今回は簡体字中国語版のみです。ZIP を再ダウンロードし、新しいフォルダーに展開してください。多言語版をお使いの方は、今のバージョンを引き続きご利用ください。",
-      "ko": "이번 릴리스는 중국어 간체 버전입니다. ZIP을 다시 내려받아 새 폴더에 압축을 풀어 주세요. 다국어 버전은 현재 버전을 계속 사용해 주세요."
+      "zh-CN": "独立物价补丁入口改为浏览器一键直接下载压缩包，并附百度网盘备用链接；后续物价补丁发新版时支持云端同步最新直链。",
+      "zh-TW": "獨立物價補丁入口改為瀏覽器一鍵直接下載壓縮檔，並附備用下載入口；後續補丁更新支援雲端同步最新直連。",
+      "en": "The optional price patch button now downloads the ZIP directly via your browser, with a backup mirror link and remote link sync for future patch updates.",
+      "ja": "任意の相場パッチのボタンからブラウザーでZIPを直接ダウンロードできるようになり、予備リンクと将来の自動リンク更新にも対応しました。",
+      "ko": "선택 사항인 시세 패치 버튼에서 브라우저로 ZIP을 바로 다운로드할 수 있도록 개선했으며, 예비 링크와 향후 원격 링크 동기화를 지원합니다."
+    },
+    "update": {
+      "version": "1.10.13",
+      "minHost": 1,
+      "index": {
+        "zh": {
+          "path": "app/index-1.10.13-zh.json",
+          "size": 117309,
+          "sha256": "5d9c33a97e7724208758a1ba728cb9edd0fcea0525d2dc7e5f64f48f9bbe6c9d",
+          "sig": "app/index-1.10.13-zh.sig"
+        },
+        "global": {
+          "path": "app/index-1.10.13-global.json",
+          "size": 116736,
+          "sha256": "71f49c48cd2fb27757d13cc3c0a784fbe0367b214b8fb549bb695fe7faca00a6",
+          "sig": "app/index-1.10.13-global.sig"
+        }
+      },
+      "download": {
+        "zh": 26613726,
+        "global": 26087602
+      }
     }
   },
   "data": [
