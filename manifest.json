@@ -1,37 +1,37 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-24T05:32:12.519Z",
+  "generated": "2026-12-25T08:18:59.823Z",
   "app": {
-    "version": "1.10.15",
+    "version": "1.10.16",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "修复国际服 1.0.1 补丁后勾选全部底材时过滤器读取报错。补上新出的浓郁项链、符文锻造装备、两种新精华、四件新传奇，以及孕育赠礼、秘术溶剂等以前搜不到的道具。国服、国际服通用。默认方案的分享码需对方也更新到本版。点「重启生效」后如果没自动打开，再双击一次就是新版。",
-      "zh-TW": "修復國際服 1.0.1 更新後勾選全部底材時過濾器讀取報錯。補上新出的濃郁項鍊、符文鍛造裝備、兩種新精華、四件新傳奇，以及以前搜尋不到的胎贈等道具。預設方案的分享碼需對方也更新到本版。點「重啟生效」後若沒自動開啟，再雙擊一次即為新版。",
-      "en": "Fixed the filter load error that appeared after patch 1.0.1 when every base was selected. Added the new Enriched amulets, Runeforged gear, two new essences, four new uniques, and items that could not be found before, such as Wombgifts. To read a code for a default preset, the other player also needs this version.",
-      "ja": "パッチ1.0.1以降、すべてのベースを選択するとフィルターの読み込みエラーになる問題を修正しました。新しいEnrichedアミュレット、Runeforged装備、新エッセンス2種、新ユニーク4種、これまで検索できなかった母胎ギフトなどを追加しました。初期プリセットの共有コードは、相手側もこのバージョンが必要です。",
-      "ko": "1.0.1 패치 이후 모든 베이스를 선택하면 필터를 불러오지 못하던 오류를 수정했습니다. 새로운 Enriched 목걸이, Runeforged 장비, 새 에센스 2종, 새 고유 아이템 4종과 이전에 검색되지 않던 생명의 결실 등을 추가했습니다. 기본 프리셋의 공유 코드는 상대방도 이 버전이 필요합니다."
+      "zh-CN": "跟上国服 1.0.1：蝠影雕像、血誓精华、凝血赤红项链等新道具改用国服正式名称，旧叫法也能搜到。近 50 件传奇的中文名按国服校正，其中 38 件以前显示英文。血兽精华、血誓精华现在可以单独隐藏。国服、国际服通用。默认方案的分享码需对方也更新到本版。点「重启生效」后如果没自动打开，再双击一次就是新版。",
+      "zh-TW": "配合陸服 1.0.1 更新：簡體介面的新道具與傳奇改用陸服正式名稱。兩種新精髓現在可以單獨隱藏。預設方案的分享碼需對方也更新到本版。點「重啟生效」後若沒自動開啟，再雙擊一次即為新版。",
+      "en": "Updated for patch 1.0.1 on all servers. New items are now matched by exact name. Essence of the Sanguar and Bloodbound Essence can now be hidden on their own. To read a code for a default preset, the other player also needs this version.",
+      "ja": "全サーバーのパッチ1.0.1に対応しました。新アイテムを正確な名前で判定するようになり、Essence of the SanguarとBloodbound Essenceを個別に非表示にできます。初期プリセットの共有コードは、相手側もこのバージョンが必要です。",
+      "ko": "모든 서버의 1.0.1 패치에 맞췄습니다. 새 아이템을 정확한 이름으로 구분하며, Essence of the Sanguar와 Bloodbound Essence를 따로 숨길 수 있습니다. 기본 프리셋의 공유 코드는 상대방도 이 버전이 필요합니다."
     },
     "update": {
-      "version": "1.10.15",
+      "version": "1.10.16",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-1.10.15-zh.json",
+          "path": "app/index-1.10.16-zh.json",
           "size": 117311,
-          "sha256": "f16502620264c082aa5adb58739aeb2ad33f5b567f6816c236ca7f32fd93a1ba",
-          "sig": "app/index-1.10.15-zh.sig"
+          "sha256": "dff4aefd7f14aa35cb111f1128524217d5a4bd86cb592da6e84cf5703f9ee79c",
+          "sig": "app/index-1.10.16-zh.sig"
         },
         "global": {
-          "path": "app/index-1.10.15-global.json",
+          "path": "app/index-1.10.16-global.json",
           "size": 116738,
-          "sha256": "d029a6aab0968ee59d399509bd221e93e41a2db4496ce638be98b0cda55c53d2",
-          "sig": "app/index-1.10.15-global.sig"
+          "sha256": "460f6a3d60f9dc3a1849c7aeb8f2bdda0ec85744e95a91263c0b6a94398f6e6b",
+          "sig": "app/index-1.10.16-global.sig"
         }
       },
       "download": {
-        "zh": 9984846,
-        "global": 9985424
+        "zh": 11074871,
+        "global": 11074116
       }
     }
   },
