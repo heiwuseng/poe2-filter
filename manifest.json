@@ -89,5 +89,28 @@
       "size": 353476,
       "sha256": "f7ccafb88d1c3f26831ff19b232b2c7c23d2b178909296e4ddb22022192ee611"
     }
-  ]
+  ],
+  "sevenApp": {
+    "version": "2.19.1",
+    "say": {
+      "zh-CN": "修复自用底材低于最低物等仍显示、部分首饰设为全部显示仍被隐藏的问题。更新后请核对物等，重新安装当前槽位，再到游戏内重载过滤器。",
+      "en": "Fixed equipment level thresholds and hidden jewellery. Check your settings, reinstall the selected slot and reload the filter in game."
+    },
+    "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
+    "update": {
+      "version": "2.19.1",
+      "minHost": 1,
+      "index": {
+        "zh": {
+          "path": "app/index-2.19.1-zh.json",
+          "sig": "app/index-2.19.1-zh.sig",
+          "sha256": "9318866e59de89c3ee8ca1f68e1ac43b3cdec82166dc6848015684c55631a6df",
+          "size": 244772
+        }
+      },
+      "download": {
+        "zh": 46395755
+      }
+    }
+  }
 }
