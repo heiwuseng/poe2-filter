@@ -1,38 +1,16 @@
 {
   "format": "hws-update",
   "formatVersion": 1,
-  "generated": "2026-12-25T08:18:59.823Z",
+  "generated": "2026-12-26T16:14:46.016Z",
   "app": {
-    "version": "1.10.16",
+    "version": "2.18.1",
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "say": {
-      "zh-CN": "跟上国服 1.0.1：蝠影雕像、血誓精华、凝血赤红项链等新道具改用国服正式名称，旧叫法也能搜到。近 50 件传奇的中文名按国服校正，其中 38 件以前显示英文。血兽精华、血誓精华现在可以单独隐藏。国服、国际服通用。默认方案的分享码需对方也更新到本版。点「重启生效」后如果没自动打开，再双击一次就是新版。",
-      "zh-TW": "配合陸服 1.0.1 更新：簡體介面的新道具與傳奇改用陸服正式名稱。兩種新精髓現在可以單獨隱藏。預設方案的分享碼需對方也更新到本版。點「重啟生效」後若沒自動開啟，再雙擊一次即為新版。",
-      "en": "Updated for patch 1.0.1 on all servers. New items are now matched by exact name. Essence of the Sanguar and Bloodbound Essence can now be hidden on their own. To read a code for a default preset, the other player also needs this version.",
-      "ja": "全サーバーのパッチ1.0.1に対応しました。新アイテムを正確な名前で判定するようになり、Essence of the SanguarとBloodbound Essenceを個別に非表示にできます。初期プリセットの共有コードは、相手側もこのバージョンが必要です。",
-      "ko": "모든 서버의 1.0.1 패치에 맞췄습니다. 새 아이템을 정확한 이름으로 구분하며, Essence of the Sanguar와 Bloodbound Essence를 따로 숨길 수 있습니다. 기본 프리셋의 공유 코드는 상대방도 이 버전이 필요합니다."
-    },
-    "update": {
-      "version": "1.10.16",
-      "minHost": 1,
-      "index": {
-        "zh": {
-          "path": "app/index-1.10.16-zh.json",
-          "size": 117311,
-          "sha256": "dff4aefd7f14aa35cb111f1128524217d5a4bd86cb592da6e84cf5703f9ee79c",
-          "sig": "app/index-1.10.16-zh.sig"
-        },
-        "global": {
-          "path": "app/index-1.10.16-global.json",
-          "size": 116738,
-          "sha256": "460f6a3d60f9dc3a1849c7aeb8f2bdda0ec85744e95a91263c0b6a94398f6e6b",
-          "sig": "app/index-1.10.16-global.sig"
-        }
-      },
-      "download": {
-        "zh": 11074871,
-        "global": 11074116
-      }
+      "zh-CN": "旧版已停止更新。新版支持 7 个独立槽位，想装几份就装几份。点「查看安装说明」或打开下方腾讯文档，手动下载 v2.18.1。请保留旧文件夹，解压到新目录后可点「继承旧方案」。\nhttps://docs.qq.com/doc/DWGhZREpaZVJPamFZ",
+      "zh-TW": "舊版已停止更新。新版有 7 個獨立欄位，可單獨安裝。請開啟下方騰訊文件，手動下載 v2.18.1 中文版。保留舊資料夾，解壓到新的資料夾後可複製舊方案。\nhttps://docs.qq.com/doc/DWGhZREpaZVJPamFZ",
+      "en": "Updates for this version have ended. For the Chinese edition of v2.18.1 with seven independent slots, use the Tencent Docs link below. Keep your old folder and extract the new version to a separate folder.\nhttps://docs.qq.com/doc/DWGhZREpaZVJPamFZ",
+      "ja": "旧版の更新は終了しました。7つの独立したスロットを使える中国語版 v2.18.1 は、下記の Tencent Docs からダウンロードできます。旧フォルダーを残し、新しいフォルダーに解凍してください。\nhttps://docs.qq.com/doc/DWGhZREpaZVJPamFZ",
+      "ko": "구버전 지원이 종료되었습니다. 독립 슬롯 7개를 지원하는 중국어판 v2.18.1은 아래 Tencent Docs 링크에서 내려받으세요. 기존 폴더는 그대로 두고 새 폴더에 압축을 풀어 주세요.\nhttps://docs.qq.com/doc/DWGhZREpaZVJPamFZ"
     }
   },
   "data": [
