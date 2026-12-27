@@ -112,5 +112,27 @@
         "zh": 46397264
       }
     }
+  },
+  "sevenGlobalApp": {
+    "version": "2.20.1",
+    "say": {
+      "en": "Seven independently editable filter slots. Set minimum unidentified tiers for Magic and Rare gear separately, including with no item level requirement."
+    },
+    "page": "https://github.com/heiwuseng/poe2-filter/releases",
+    "update": {
+      "version": "2.20.1",
+      "minHost": 1,
+      "index": {
+        "global": {
+          "path": "app/index-2.20.1-global.json",
+          "sig": "app/index-2.20.1-global.sig",
+          "sha256": "2f6e18e6a10e22dc68b883e9885aa080ccffb640582816a07ef0e4fcb3f4ea30",
+          "size": 244470
+        }
+      },
+      "download": {
+        "global": 45485132
+      }
+    }
   }
 }
