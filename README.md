@@ -2,17 +2,21 @@
 
 Free visual item filter editor and regex builder for Path of Exile 2.
 
-**[Download Rogue Monk v2.20.1 for Windows x64 · English / 日本語 / 한국어 / 繁體中文 / 简体中文 · 107 MiB](https://github.com/heiwuseng/poe2-filter/releases/download/v2.20.1/RogueMonk_PoE2_Filter_v2.20.1_win-x64.zip)**
+**[Download Rogue Monk v2.21.0 for Windows x64 · English / 日本語 / 한국어 / 繁體中文 / 简体中文 · 107 MiB](https://github.com/heiwuseng/poe2-filter/releases/download/v2.21.0/RogueMonk_PoE2_Filter_v2.21.0_win-x64.zip)**
 
-## 黑小僧过滤器 v2.20.1 中文版 · 国服、国际服通用
+## 黑小僧过滤器 v2.21.0 中文版 · 国服、国际服通用
 
-**[下载 Windows 中文整包（x64，约 47 MB）](https://github.com/heiwuseng/poe2-filter/releases/download/v2.20.1/HeiXiaoSeng_Filter_v2.20.1_zh_lite.zip)**　·　[更新说明与校验文件](https://github.com/heiwuseng/poe2-filter/releases/tag/v2.20.1)　·　[网盘备用与安装说明](https://docs.qq.com/doc/DWGhZREpaZVJPamFZ)
+**[下载 Windows 中文整包（x64，约 47 MB）](https://github.com/heiwuseng/poe2-filter/releases/download/v2.21.0/HeiXiaoSeng_Filter_v2.21.0_zh_lite.zip)**　·　[更新说明与校验文件](https://github.com/heiwuseng/poe2-filter/releases/tag/v2.21.0)　·　[网盘备用与安装说明](https://docs.qq.com/doc/DWGhZREpaZVJPamFZ)
 
 **已经在用七槽版？** 打开软件按提示更新，或点「设置 → 检查更新」。如果网盘里暂时只看到较早的七槽版，也可以在线升级。
 
+### 导入别人分享的过滤器后没声音？
+
+更新后选中原槽位，即使显示「已安装」，也请再点一次「一键安装」，然后到游戏里刷新并选中这份过滤器。工具会自动找回随包的声音。点「掉落声音」可以换包或恢复原声。没有收到的私人音频可以单独补成标准落地声。
+
 ### 第一次用，或从 1.x 换过来
 
-1. 关闭旧版，保留原文件夹。将下载的 `HeiXiaoSeng_Filter_v2.20.1_zh_lite.zip` 完整解压到新文件夹，双击「黑小僧过滤器.exe」。
+1. 关闭旧版，保留原文件夹。将下载的 `HeiXiaoSeng_Filter_v2.21.0_zh_lite.zip` 完整解压到新文件夹，双击「黑小僧过滤器.exe」。
 2. 选一个槽位。想沿用旧方案，可以从首页或「导入 / 导出」复制旧方案当前阶段的设置，再核对隐藏清单、特殊保护和自定义声音。
 3. 点「一键安装」，进入游戏的物品过滤设置，刷新并选中刚安装的文件。需要一次装多份时，点「批量安装」。
 
@@ -22,13 +26,15 @@ Free visual item filter editor and regex builder for Path of Exile 2.
 
 **修改后保存到当前槽，重新点「一键安装」，再到游戏里刷新。** 更新客户端不会自动重装游戏里的过滤器。
 
-支持 Windows 10 / 11 x64。缺少 .NET 8 桌面运行时（x64）或 WebView2 时，请按启动提示安装。中文版 v2.20.1 不发送使用统计。检查更新、浏览社区和刷新行情会联网。
+支持 Windows 10 / 11 x64。缺少 .NET 8 桌面运行时（x64）或 WebView2 时，请按启动提示安装。中文版 v2.21.0 不发送使用统计。检查更新、浏览社区和刷新行情会联网。
 
-## Rogue Monk PoE2 Filter v2.20.1 · Multilingual edition
+## Rogue Monk PoE2 Filter v2.21.0 · Multilingual edition
 
-Rogue Monk now has **seven independent slots**. Start with one of four presets or build your own filter in slots 05–07. Install just the current slot or select several with **Batch install**.
+**Already using seven slots?** Update on launch or check for updates in Settings. If a shared filter lost its bundled sounds, select the existing slot and click **Install current** again, then refresh the in-game filter list. Use **Drop sounds** to change packs or restore the original sound settings.
 
-1. **Install or upgrade from 1.x.** Download the [Windows ZIP](https://github.com/heiwuseng/poe2-filter/releases/download/v2.20.1/RogueMonk_PoE2_Filter_v2.20.1_win-x64.zip), keep your old folder, and extract the entire archive to a new folder. Run `RogueMonkPoE2Filter.exe`. Windows 10 or 11 x64 and WebView2 are required. The .NET runtime is included.
+Rogue Monk has **seven independent slots**. Start with one of four presets or build your own filter in slots 05–07. Install just the current slot or select several with **Batch install**.
+
+1. **Install or upgrade from 1.x.** Download the [Windows ZIP](https://github.com/heiwuseng/poe2-filter/releases/download/v2.21.0/RogueMonk_PoE2_Filter_v2.21.0_win-x64.zip), keep your old folder, and extract the entire archive to a new folder. Run `RogueMonkPoE2Filter.exe`. Windows 10 or 11 x64 and WebView2 are required. The .NET runtime is included.
 2. **Keep an existing setup.** Use **Copy legacy filters** to copy the active stage from an older international profile into an empty slot. Check your hidden items, protected items and custom sounds.
 3. **Filter by tier.** Go to **Gear → Level / Tier → Edit rules**. Choose separate minimum tiers for unidentified Magic and Rare items. Choose **Any level** to filter by tier alone. For example, T4+ on Rare rings keeps tiers 4 and 5. Explicit pickup and protection rules still apply.
 4. Save your changes and click **Install current**. Refresh the filter list in Path of Exile 2 and select the new filter. Repeat this step after changing rules.
