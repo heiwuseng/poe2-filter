@@ -91,25 +91,25 @@
     }
   ],
   "sevenApp": {
-    "version": "2.19.1",
+    "version": "2.20.1",
     "say": {
-      "zh-CN": "修复自用底材低于最低物等仍显示、部分首饰设为全部显示仍被隐藏的问题。更新后请核对物等，重新安装当前槽位，再到游戏内重载过滤器。",
-      "en": "Fixed equipment level thresholds and hidden jewellery. Check your settings, reinstall the selected slot and reload the filter in game."
+      "zh-CN": "装备页新增「物等 / T 阶」。蓝装、黄装可分别设最低 T 阶，只筛未鉴定装备。选「不限物等」可只按 T 阶筛选。保存后请重新安装当前槽位，在游戏里重载过滤器。若重启时提示资源占用，请稍后重新打开原程序。",
+      "en": "Choose separate minimum tiers for unidentified magic and rare gear. Save, reinstall the slot and reload the filter in game."
     },
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "update": {
-      "version": "2.19.1",
+      "version": "2.20.1",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-2.19.1-zh.json",
-          "sig": "app/index-2.19.1-zh.sig",
-          "sha256": "9318866e59de89c3ee8ca1f68e1ac43b3cdec82166dc6848015684c55631a6df",
-          "size": 244772
+          "path": "app/index-2.20.1-zh.json",
+          "sig": "app/index-2.20.1-zh.sig",
+          "sha256": "8bfa8b272a4b3e96a573a8cc4954d7e5311d9fb9cdffe93825f3b27fe52d7a8b",
+          "size": 244773
         }
       },
       "download": {
-        "zh": 46395755
+        "zh": 46397264
       }
     }
   }
