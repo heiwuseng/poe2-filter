@@ -2,11 +2,13 @@
 
 Free visual item filter editor and regex builder for Path of Exile 2.
 
+**[Download Rogue Monk v2.20.1 for Windows x64 · English / 日本語 / 한국어 / 繁體中文 / 简体中文 · 107 MiB](https://github.com/heiwuseng/poe2-filter/releases/download/v2.20.1/RogueMonk_PoE2_Filter_v2.20.1_win-x64.zip)**
+
 ## 黑小僧过滤器 v2.20.1 中文版 · 国服、国际服通用
 
 **[下载 Windows 中文整包（x64，约 47 MB）](https://github.com/heiwuseng/poe2-filter/releases/download/v2.20.1/HeiXiaoSeng_Filter_v2.20.1_zh_lite.zip)**　·　[更新说明与校验文件](https://github.com/heiwuseng/poe2-filter/releases/tag/v2.20.1)　·　[网盘备用与安装说明](https://docs.qq.com/doc/DWGhZREpaZVJPamFZ)
 
-**已经在用七槽版？** 打开软件按提示更新，或点「设置 → 检查更新」。网盘备用包为 2.18.1，打开后可以在线升级。
+**已经在用七槽版？** 打开软件按提示更新，或点「设置 → 检查更新」。如果网盘里暂时只看到较早的七槽版，也可以在线升级。
 
 ### 第一次用，或从 1.x 换过来
 
@@ -22,13 +24,16 @@ Free visual item filter editor and regex builder for Path of Exile 2.
 
 支持 Windows 10 / 11 x64。缺少 .NET 8 桌面运行时（x64）或 WebView2 时，请按启动提示安装。中文版 v2.20.1 不发送使用统计。检查更新、浏览社区和刷新行情会联网。
 
-## Multilingual edition · Rogue Monk PoE2 Filter v1.10.16
+## Rogue Monk PoE2 Filter v2.20.1 · Multilingual edition
 
-Download **`RogueMonk_PoE2_Filter_v1.10.16_win-x64.zip`** from [GitHub Releases (v1.10.16)](https://github.com/heiwuseng/poe2-filter/releases/tag/v1.10.16) (Windows 10/11 x64, self-contained .NET runtime — extract the full archive to a new folder and double-click `RogueMonkPoE2Filter.exe`).
+Rogue Monk now has **seven independent slots**. Start with one of four presets or build your own filter in slots 05–07. Install just the current slot or select several with **Batch install**.
 
-- **English default + 5 built-in languages**: Switch anytime in **Settings** between **English / 繁體中文 / 日本語 / 한국어 / 简体中文**.
-- **Base Lookup & Dual-Color Highlight**: Browse all **1,091 base items** (58 season picks pre-selected), choose Normal/Magic & min ilvl, customize normal & exceptional beam colors, and apply to all 6 stages.
-- **Custom Sounds & Community Presets**: Supports up to 20 custom MP3/WAV alerts and offline NeverSink presets. No usage count is sent by the global edition.
+1. **Install or upgrade from 1.x.** Download the [Windows ZIP](https://github.com/heiwuseng/poe2-filter/releases/download/v2.20.1/RogueMonk_PoE2_Filter_v2.20.1_win-x64.zip), keep your old folder, and extract the entire archive to a new folder. Run `RogueMonkPoE2Filter.exe`. Windows 10 or 11 x64 and WebView2 are required. The .NET runtime is included.
+2. **Keep an existing setup.** Use **Copy legacy filters** to copy the active stage from an older international profile into an empty slot. Check your hidden items, protected items and custom sounds.
+3. **Filter by tier.** Go to **Gear → Level / Tier → Edit rules**. Choose separate minimum tiers for unidentified Magic and Rare items. Choose **Any level** to filter by tier alone. For example, T4+ on Rare rings keeps tiers 4 and 5. Explicit pickup and protection rules still apply.
+4. Save your changes and click **Install current**. Refresh the filter list in Path of Exile 2 and select the new filter. Repeat this step after changing rules.
+
+English is the default. Switch languages in **Settings**. Some newer controls may still appear in English or Chinese. This edition sends no usage counts.
 
 ---
 
