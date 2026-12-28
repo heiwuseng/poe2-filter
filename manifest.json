@@ -91,47 +91,47 @@
     }
   ],
   "sevenApp": {
-    "version": "2.23.4",
+    "version": "2.23.5",
     "say": {
-      "en": "The app now waits for WebView2 to finish saving on exit and retries if it is busy on restart.",
-      "zh-CN": "退出时等待保存完成。更新重启遇到「请求的资源在使用中」时，工具会自动重试。"
+      "en": "Search all bases using English or Chinese names. The editor highlights rarity, pending edits and the installed filter name.",
+      "zh-CN": "底材搜索支持简繁体和换界石别名。明确显示正在修改的稀有度、未安装状态和游戏里要选的文件。"
     },
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "update": {
-      "version": "2.23.4",
+      "version": "2.23.5",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-2.23.4-zh.json",
-          "sig": "app/index-2.23.4-zh.sig",
-          "sha256": "078a8a222a4ce046fbf0799c9a4f75a8e14acd2fc099dab2c7b23bedc99fc428",
-          "size": 244988
+          "path": "app/index-2.23.5-zh.json",
+          "sig": "app/index-2.23.5-zh.sig",
+          "sha256": "d378d38208dfe143c6ffea9b1034a1637500620b7f93e4967c2232c0187956d4",
+          "size": 245197
         }
       },
       "download": {
-        "zh": 46431182
+        "zh": 46444158
       }
     }
   },
   "sevenGlobalApp": {
-    "version": "2.23.4",
+    "version": "2.23.5",
     "say": {
-      "en": "The app now waits for WebView2 to finish saving on exit and retries if it is busy on restart."
+      "en": "Search all bases using English or Chinese names. The editor highlights rarity, pending edits and the installed filter name."
     },
     "page": "https://github.com/heiwuseng/poe2-filter/releases",
     "update": {
-      "version": "2.23.4",
+      "version": "2.23.5",
       "minHost": 1,
       "index": {
         "global": {
-          "path": "app/index-2.23.4-global.json",
-          "sig": "app/index-2.23.4-global.sig",
-          "sha256": "11259ed75c8715a42c58710c9ac2d66b5109c9ab2a2407dd9e3e9e71b403cdd8",
-          "size": 244644
+          "path": "app/index-2.23.5-global.json",
+          "sig": "app/index-2.23.5-global.sig",
+          "sha256": "2cdaf8aff3f1f028e1a8d90a22101e9c7a686bc0280d07e506a5f91be6319642",
+          "size": 244853
         }
       },
       "download": {
-        "global": 45521617
+        "global": 45535184
       }
     }
   }
