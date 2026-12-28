@@ -1,0 +1,1 @@
+{"version":"2.23.4","edition":"cn","say":{"en":"The app now waits for WebView2 to finish saving on exit and retries if it is busy on restart.","zh-CN":"退出时等待保存完成。更新重启遇到「请求的资源在使用中」时，工具会自动重试。"},"firstUse":false}

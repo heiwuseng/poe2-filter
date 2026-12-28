@@ -1,0 +1,1 @@
+{"version":"2.23.4","edition":"global","say":{"en":"The app now waits for WebView2 to finish saving on exit and retries if it is busy on restart."}}
