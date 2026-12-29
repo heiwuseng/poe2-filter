@@ -91,47 +91,47 @@
     }
   ],
   "sevenApp": {
-    "version": "2.23.6",
+    "version": "2.24.0",
     "say": {
-      "en": "Restored 99 active 1.0.1 uniques in search and the Unique tab. Added backup-and-overwrite recovery when an installed filter file was deleted or edited outside the app.",
-      "zh-CN": "补齐 99 条 1.0.1 活跃传奇与漏译（含囚啸之杖、死神之手等）。修复游戏目录删文件或外改过滤器后无法重装的问题，支持自动备份原文件后覆盖安装。"
+      "zh-CN": "彻底修复标签字号调节（扩至 -12～+18，新增滑块与 5 档快捷按钮、首页直达入口，支持导入过滤器同步缩放）。新增全类统一配色开关；修复批量改外观超 4MB 报错与卡顿；修复 .filter 导出失败；新增画布拖拽直接升档/降档与右键直达 T0–T5。合入正则搜索 1.0、Conquerors of Wraeclast 22 类默认物价，及可选内置物价补丁 v1.2.4（默认关闭）。",
+      "en": "Fixed label font-size scaling across all drop types and imported filters (expanded to -12 to +18 with slider, 5 quick presets, and home quick-jump). Added Unified Colors toggle, fixed 4 MB compile bloat on bulk overrides, fixed .filter file export, and added canvas drag-to-tier & right-click T0-T5 moves. Merged Regex Search 1.0, Conquerors of Wraeclast 22-category price snapshot, and optional built-in Price Patch v1.2.4 (off by default)."
     },
     "page": "https://cnb.cool/heixiaoseng/filter/-/releases",
     "update": {
-      "version": "2.23.6",
+      "version": "2.24.0",
       "minHost": 1,
       "index": {
         "zh": {
-          "path": "app/index-2.23.6-zh.json",
-          "sig": "app/index-2.23.6-zh.sig",
-          "sha256": "ede173d945318ebc9d9489593565000261dd0643f65c9b84c8cd44763b32ee08",
-          "size": 245240
+          "path": "app/index-2.24.0-zh.json",
+          "sig": "app/index-2.24.0-zh.sig",
+          "sha256": "b53d6ab87f77dc6357095e2f1dfd2f05d341f50aa620d9d273985c0c0cb48f10",
+          "size": 250023
         }
       },
       "download": {
-        "zh": 46448862
+        "zh": 46820800
       }
     }
   },
   "sevenGlobalApp": {
-    "version": "2.23.6",
+    "version": "2.24.0",
     "say": {
-      "en": "Restored 99 active 1.0.1 uniques in search and the Unique tab. Added backup-and-overwrite recovery when an installed filter file was deleted or edited outside the app."
+      "en": "Fixed label font-size scaling across all drop types and imported filters (expanded to -12 to +18 with slider, 5 quick presets, and home quick-jump). Added Unified Colors toggle, fixed 4 MB compile bloat on bulk overrides, fixed .filter file export, and added canvas drag-to-tier & right-click T0-T5 moves. Merged Regex Search 1.0, Conquerors of Wraeclast 22-category price snapshot, and optional built-in Price Patch v1.2.4 (off by default)."
     },
     "page": "https://github.com/heiwuseng/poe2-filter/releases",
     "update": {
-      "version": "2.23.6",
+      "version": "2.24.0",
       "minHost": 1,
       "index": {
         "global": {
-          "path": "app/index-2.23.6-global.json",
-          "sig": "app/index-2.23.6-global.sig",
-          "sha256": "85f1c843cb47e1ea58f8455e76526300acc3edbce2677aab9b07ac39cab32a61",
-          "size": 244896
+          "path": "app/index-2.24.0-global.json",
+          "sig": "app/index-2.24.0-global.sig",
+          "sha256": "3db7cc9c77797d54876f4ea08685f4eb1730cd5fde88e1b7acbfe4581f52711a",
+          "size": 248851
         }
       },
       "download": {
-        "global": 45538844
+        "global": 45867055
       }
     }
   }
